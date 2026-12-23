@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T16:41:55.747638+00:00",
-  "total": 1050,
-  "generated_from_news": 947,
+  "updated": "2026-12-23T21:38:11.227824+00:00",
+  "total": 1067,
+  "generated_from_news": 964,
   "questions": [
     {
       "id": "constitution-001",
@@ -11324,24 +11324,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-db74a085a1b02a534b",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — संसद् पुगेका पत्रकारलाई बाहिर पठाइएको घटनाप्रति मिडिया लयर्स एसोसिएसनको आपत्ति",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/613825/media-lawyers-association-objects-to-the-incident-where-journalists-who-had-reached-parliament-were-sent-out",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-db74a085a1b02a534b",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -11391,24 +11373,6 @@
       "source": "https://www.ratopati.com/story/613824/ministry-of-land-management-transfers-6-chief-surveyors",
       "news_source": "Ratopati",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-2910cc3ef2efce3438",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — रास्वपा छानबिन समिति संयोजकलाई प्रश्न- खगेन्द्र सुनारको अडियो प्राविधिक परीक्षण किन गर्नुभएन ?",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2082890/question-to-the-coordinator-of-the-rsvp-investigation-committee-why-didnt-you-conduct-an-audio-technical-test-of-khagendra-sunar",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-date-ebadffdcacfda42347",
@@ -11494,24 +11458,6 @@
       "source": "https://www.onlinekhabar.com/2026/12/2083365/we-came-to-solve-problems-not-to-appear-to-be-trying-to-solve-them-prime-minister",
       "news_source": "OnlineKhabar",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-72c25af43f80edd7be",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — समस्या समाधान गर्न आएका हौं, सल्टाउन खोजेजस्तो देखाउन होइन : प्रधानमन्त्री",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2083365/we-came-to-solve-problems-not-to-appear-to-be-trying-to-solve-them-prime-minister",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-72c25af43f80edd7be",
@@ -11616,24 +11562,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-7a50f62e22b5483d0b",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘बालेन सरकारबाट दुई पटक धोका खाएँ, अब नयाँ सहमति गर्दिनँ’",
-      "options": [
-        "राजनीति तथा शासन",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2083188/i-was-betrayed-twice-by-the-balen-government-i-will-not-make-a-new-agreement-now",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-7a50f62e22b5483d0b",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -11666,24 +11594,6 @@
       "source": "https://www.onlinekhabar.com/2026/12/2082988/why-has-canada-which-has-played-in-the-world-cup-four-times-failed-to-maintain-its-odi-status",
       "news_source": "OnlineKhabar",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-768ee6d2cc7810c9fb",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — चारपटक विश्वकप खेलेको क्यानडा, ओडीआई मान्यता जोगाउन किन असफल ?",
-      "options": [
-        "स्वास्थ्य",
-        "खेलकुद",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2082988/why-has-canada-which-has-played-in-the-world-cup-four-times-failed-to-maintain-its-odi-status",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-768ee6d2cc7810c9fb",
@@ -11754,24 +11664,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-883d20482e10ac83fd",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — लगानीमा बन्देजात्मक व्यवस्था सहित नयाँ आमसञ्चार विधेयक",
-      "options": [
-        "शिक्षा",
-        "अर्थतन्त्र तथा बजेट",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2083165/new-mass-media-bill-with-investment-restrictions",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-883d20482e10ac83fd",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -11804,24 +11696,6 @@
       "source": "https://www.onlinekhabar.com/2026/12/2082632/the-prime-minister-did-not-consider-it-necessary-to-consult-with-the-party-president-and-the-speaker-before-the-special-convention",
       "news_source": "OnlineKhabar",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-244f97340a7ea4a7f7",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विशेष अधिवेशनअघि पार्टी सभापति र सभामुखसँग परामर्श पनि आवश्यक ठानेनन् प्रधानमन्त्रीले",
-      "options": [
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2082632/the-prime-minister-did-not-consider-it-necessary-to-consult-with-the-party-president-and-the-speaker-before-the-special-convention",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-244f97340a7ea4a7f7",
@@ -11890,24 +11764,6 @@
       "source": "https://www.ratopati.com/story/613822/the-prime-minister-said-we-have-come-to-solve-problems-not-to-appear-to-be-trying-to-solve-them",
       "news_source": "Ratopati",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-d782b123df50c80bb2",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — प्रधानमन्त्रीले भने– समस्या समाधान गर्न आएका हौँ, समस्या सल्टाउन खोजेजस्तो देखाउनलाई होइन",
-      "options": [
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/613822/the-prime-minister-said-we-have-come-to-solve-problems-not-to-appear-to-be-trying-to-solve-them",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-d782b123df50c80bb2",
@@ -12216,24 +12072,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-4ea0cdf1e2db2647b8",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शार्क ट्यांकमा ‘प्राइम हाइड्रो क्यास्केड’ ले पायो चार शार्कबाट २ करोड लगानी",
-      "options": [
-        "स्वास्थ्य",
-        "अर्थतन्त्र तथा बजेट",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2083355/prime-hydro-cascade-gets-rs-20-million-investment-from-four-sharks-on-shark-tank",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-4ea0cdf1e2db2647b8",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -12370,24 +12208,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-a73c12c1d6ce62e8ab",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — नास्टलाई प्राज्ञिक स्वायत्तता दिँदै ‘नास्टी’ बनाउने अध्यादेश संसद्‌मा, ७५ प्रतिशत वैज्ञानिक जनशक्ति राख्ने तयारी",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/nast-restructured-into-nasti-ordinance-tabled/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-a73c12c1d6ce62e8ab",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -12420,24 +12240,6 @@
       "source": "https://www.onlinekhabar.com/2026/12/2083341/evon-electric-gets-25-million-rupees-investment-in-shark-tank",
       "news_source": "OnlineKhabar",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-cfb1b48753d246bc81",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘इभोन इलेक्ट्रिक’ ले पायो शार्क ट्यांकमा साढे २ करोड लगानी",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "अर्थतन्त्र तथा बजेट",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2083341/evon-electric-gets-25-million-rupees-investment-in-shark-tank",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-cfb1b48753d246bc81",
@@ -12508,24 +12310,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-09639dde24aa8f3c19",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — स्वास्थ्य बीमा बोर्डको कार्यकारी निर्देशकमा बुद्धकाजी श्रेष्ठ",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/233762",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-09639dde24aa8f3c19",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -12594,24 +12378,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-8e3adc6b1447578447",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — भोटेकोशी बाढीमा बेपत्ता थप ५४१ जना मृत घोषित",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "वातावरण तथा विपद्"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/613816/541-more-people-missing-in-bhotekoshi-floods-declared-dead",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-8e3adc6b1447578447",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -12678,24 +12444,6 @@
       "source": "https://www.ratopati.com/story/613815/ministry-of-labor-prepares-to-establish-remittance-investment-matching-fund",
       "news_source": "Ratopati",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-6ed7ea0b3edbc32fcc",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘विप्रेषण लगानी मिलान कोष’ स्थापना गर्ने श्रम मन्त्रालयको तयारी",
-      "options": [
-        "अर्थतन्त्र तथा बजेट",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/613815/ministry-of-labor-prepares-to-establish-remittance-investment-matching-fund",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-6ed7ea0b3edbc32fcc",
@@ -12834,24 +12582,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-98b7fd0657c86af9c4",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अर्थमन्त्री वाग्लेले प्रतिनिधिसभामा पेस गरे अर्थसम्बन्धी केही नेपाल ऐन संशोधन अध्यादेश",
-      "options": [
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "स्वास्थ्य"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalsamaya.com/detail/148782",
-      "news_source": "Nepal Samaya",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-98b7fd0657c86af9c4",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -12918,24 +12648,6 @@
       "source": "https://khabarhub.com/2026/23/1061290/",
       "news_source": "Khabarhub",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-6e0850c1a95db7dce5",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ठेक्का तोड्ने चेतावनीपछि तित्याङ–भकुण्डे सडक निर्माणले गति लियो",
-      "options": [
-        "स्वास्थ्य",
-        "पूर्वाधार तथा यातायात",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2026/23/1061290/",
-      "news_source": "Khabarhub",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-6e0850c1a95db7dce5",
@@ -13074,24 +12786,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-bae805ff41c7b667ab",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — उद्योग व्यवसायीको पक्षमा प्रदेश सरकार दृढतापूर्वक उभिएको छ : मुख्यमन्त्री आचार्य",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/613812/provincial-government-stands-firmly-in-favor-of-industrialists-chief-minister-acharya",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-bae805ff41c7b667ab",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -13160,24 +12854,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-3b5fbe51a5cadd19e6",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पोखरालाई वातावरणमैत्री पर्यटकीय सहर बनाउन तीनै तहबीच सहकार्य आवश्यक : मुख्यमन्त्री पाण्डे",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2083342/collaboration-between-all-three-levels-is-necessary-to-make-pokhara-an-environmentally-friendly-tourist-city-chief-minister-pandey",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-3b5fbe51a5cadd19e6",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -13210,24 +12886,6 @@
       "source": "https://gorkhapatraonline.com/news/233761",
       "news_source": "गोरखापत्र दैनिक",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-b4515c73a529839528",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — महोत्सवले आर्थिक गतिविधि चलायमान बनाउँछ: मुख्यमन्त्री आचार्य",
-      "options": [
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "विज्ञान तथा प्रविधि",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/233761",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-b4515c73a529839528",
@@ -13298,24 +12956,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-789b8251a003387f44",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ग्राहक तान्न नगद पुरस्कार र चिट्ठा योजना चलाउने टेलिकम र इन्टरनेट सेवा प्रदायकमाथि नियामकको अंकुश",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "विज्ञान तथा प्रविधि"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/nta-bans-cash-prize-lucky-draw-schemes/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-789b8251a003387f44",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -13348,24 +12988,6 @@
       "source": "https://himalpress.com/2026/12/23/the-old-political-forces-are-resurfacing-in-madhesh/",
       "news_source": "Himal Press",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-2e77f8fb222835d9e1",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मधेशमा ब्युतिँदै पुरानै गठबन्धन, कृष्णप्रसाद फेरि मुख्यमन्त्री बन्ने!",
-      "options": [
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/23/the-old-political-forces-are-resurfacing-in-madhesh/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-2e77f8fb222835d9e1",
@@ -13538,24 +13160,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-0bc792fccd15aee8fd",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पोखरामा पुस ११ देखि अन्तर्राष्ट्रिय टेनिस प्रतियोगिता, पाँच देशका खेलाडी सहभागी हुने",
-      "options": [
-        "खेलकुद",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/23/international-tennis-tournament-held-pokhara-december-11/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-0bc792fccd15aee8fd",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -13692,24 +13296,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-2b857b88b495aca778",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विमानस्थलमा बिदेसीनेको लर्को",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "पूर्वाधार तथा यातायात"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/23/foreigners-queue-airport/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-2b857b88b495aca778",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -13810,24 +13396,6 @@
       "source": "https://himalpress.com/2026/12/23/demand-teacher-service-commission-examination-centers-kathmandu/",
       "news_source": "Himal Press",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-31a3708baa92976c70",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शिक्षक सेवा आयोगका परीक्षा केन्द्र काठमाडौँ र हेटौँडामा पनि राख्न माग",
-      "options": [
-        "शिक्षा",
-        "विज्ञान तथा प्रविधि",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/23/demand-teacher-service-commission-examination-centers-kathmandu/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-31a3708baa92976c70",
@@ -14032,24 +13600,6 @@
       "source": "https://www.setopati.com/kinmel/tourism/405543",
       "news_source": "Setopati",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-69d145d26a862b10de",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तीन महिनामा पोखरा विमानस्थलबाट २० हजारभन्दा बढी यात्रुको आवागमन",
-      "options": [
-        "पूर्वाधार तथा यातायात",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.setopati.com/kinmel/tourism/405543",
-      "news_source": "Setopati",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-69d145d26a862b10de",
@@ -14698,24 +14248,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-981d235e0427efcd3f",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — आजका समाचार : संसद्‌मा विभिन्न अध्यादेश पेश, शान्ति सैनिकको शव नेपाल ल्याइयो, कांग्रेस अधिकारिकता माग्दै देउवा पक्ष सर्वोच्चमा र अफगानिस्तानमा पाकिस्तानको आक्रमण",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2026/23/1061262/",
-      "news_source": "Khabarhub",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-981d235e0427efcd3f",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -14782,24 +14314,6 @@
       "source": "https://www.onlinekhabar.com/2026/12/2083306/supreme-court-orders-old-government-vehicles-to-be-managed-within-6-months",
       "news_source": "OnlineKhabar",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-fd740079fa96e6374d",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सर्वोच्चको परमादेश- पुराना सरकारी सवारी साधन ६ महिनाभित्र व्यवस्थापन गर्नू",
-      "options": [
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2083306/supreme-court-orders-old-government-vehicles-to-be-managed-within-6-months",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-fd740079fa96e6374d",
@@ -15006,24 +14520,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-b95ab82853864be4b1",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ऊर्जामन्त्रीको दाबी– पश्चिम सेती जलविद्युत् परियोजना निर्माण प्रक्रिया अघि बढिसक्यो",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "पूर्वाधार तथा यातायात",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2083302/energy-minister-claims-west-seti-hydropower-project-construction-process-has-progressed",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-b95ab82853864be4b1",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -15056,24 +14552,6 @@
       "source": "https://www.onlinekhabar.com/2026/12/2083300/cumin-imports-exceed-1-5-billion-in-five-months",
       "news_source": "OnlineKhabar",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-92c8cfff43fa9a96d6",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पाँच महिनामा डेढ अर्ब बढीको जिरा आयात",
-      "options": [
-        "अर्थतन्त्र तथा बजेट",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2083300/cumin-imports-exceed-1-5-billion-in-five-months",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-92c8cfff43fa9a96d6",
@@ -15246,24 +14724,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-5a083f2591fbc12080",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ठेक्का तोड्ने चेतावनीपछि बागलुङको सडक निर्माणले लियो गति",
-      "options": [
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "पूर्वाधार तथा यातायात"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/613802/baglung-road-construction-gains-momentum-after-threat-of-contract-termination",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-5a083f2591fbc12080",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -15296,24 +14756,6 @@
       "source": "https://www.ratopati.com/story/613798/parties-clash-under-the-leadership-of-the-madhesh-government",
       "news_source": "Ratopati",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-323fc7c4a0ab776b9c",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मधेस सरकारको नेतृत्वमा दलहरूको हानथाप",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/613798/parties-clash-under-the-leadership-of-the-madhesh-government",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-323fc7c4a0ab776b9c",
@@ -15418,24 +14860,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-179b00fff53a64b61f",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सुदूरपश्चिममा ऊर्जा, सिँचाइ र पूर्वाधारलाई प्राथमिकता दिने ऊर्जामन्त्री श्रेष्ठको प्रतिबद्धता",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "पूर्वाधार तथा यातायात",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2083285/energy-minister-shresthas-commitment-to-prioritize-energy-irrigation-and-infrastructure-in-the-far-west",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-179b00fff53a64b61f",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -15468,24 +14892,6 @@
       "source": "https://www.ratopati.com/story/613800/purna-bahadur-khadka-is-unhappy-that-parliament-was-not-suspended-in-mourning-for-mahant-thakur-claiming-that-tradition-has-been-broken",
       "news_source": "Ratopati",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-e49452683ceae1e944",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — महन्थ ठाकुरको शोकमा संसद् नरोकिएकोमा पूर्णबहादुर खड्काको असन्तुष्टि, परम्परा तोडिएको दाबी",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/613800/purna-bahadur-khadka-is-unhappy-that-parliament-was-not-suspended-in-mourning-for-mahant-thakur-claiming-that-tradition-has-been-broken",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-e49452683ceae1e944",
@@ -15726,24 +15132,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-3061aef080ba4577c3",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — बाढी प्रभावितलाई घरवासका सामग्री हस्तान्तरण",
-      "options": [
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "वातावरण तथा विपद्"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/613799/handing-over-housing-materials-to-flood-victims",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-3061aef080ba4577c3",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -15812,24 +15200,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-0194123b16a3d70749",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अध्यादेशको भारी संसद्‌मा",
-      "options": [
-        "राजनीति तथा शासन",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/23/the-parliament-is-burdened-with-ordinances/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-0194123b16a3d70749",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -15862,24 +15232,6 @@
       "source": "https://gorkhapatraonline.com/news/233754",
       "news_source": "गोरखापत्र दैनिक",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-0b3150f27b76781947",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पुराना सरकारी सवारी साधन छ महिनाभित्र व्यवस्थापन गर्न सर्वोच्चको परमादेश",
-      "options": [
-        "राजनीति तथा शासन",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/233754",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-0b3150f27b76781947",
@@ -15984,24 +15336,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-5333590696afb0fdac",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — स्वास्थ्य बीमा बोर्डको कार्यकारी निर्देशकमा बुद्ध काजी श्रेष्ठ नियुक्त",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/23/buddha-kazi-shrestha-appointed-as-executive-director-of-health-insurance-board/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-5333590696afb0fdac",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -16034,24 +15368,6 @@
       "source": "https://nepalnews.com/2026/12/23/jabra-was-taken-to-the-government-attorney-to-verify-his-statement/",
       "news_source": "NepalNews",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-aef6e29b13bcd09a83",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जबरालाई बयान प्रमाणित गर्न सरकारी वकिलकहाँ लगियो",
-      "options": [
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/23/jabra-was-taken-to-the-government-attorney-to-verify-his-statement/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-aef6e29b13bcd09a83",
@@ -16224,24 +15540,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-564b1887f70596c2f5",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘विशेष अधिवेशनको सुरुमै अध्यादेश पेस गरेर सरकारले गलत बाटो अवलम्बन गर्‍यो’",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/23/government-took-wrong-path-presenting-ordinance-beginning/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-564b1887f70596c2f5",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -16276,24 +15574,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-a390d3d2f8e730237a",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — प्रतिपक्षको सहमतिमै संसद्को विशेष अधिवेशनमा अध्यादेश पेस गरिएको रास्वपाको दाबी",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/23/rsp-claims-ordinance-presented-special-session-parliament/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-a390d3d2f8e730237a",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -16326,24 +15606,6 @@
       "source": "https://himalpress.com/2026/12/23/parliament-postponed-4-days-under-pressure-government/",
       "news_source": "Himal Press",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-7a6391e59423821d94",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सरकारकै दबाबमा संसद् ४ दिन सारियो : आङ्देम्बे",
-      "options": [
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/23/parliament-postponed-4-days-under-pressure-government/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-7a6391e59423821d94",
@@ -16584,24 +15846,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-20373db3e32dfe4269",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — नयाँ संसद् भवनको पहिलो बैठकमा ‘इको’ को समस्या, लाइभ भिडिओको क्वालिटी पनि कमजोर",
-      "options": [
-        "समाज तथा संस्कृति",
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/new-parliament-building-echo-issues/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-20373db3e32dfe4269",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -16617,42 +15861,6 @@
       "source": "https://techpana.com/new-parliament-building-echo-issues/",
       "news_source": "Techpana",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-2703e973286b0a90af",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — संसद्को विशेष अधिवेशन [लाइभ]",
-      "options": [
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/23/special-session-parliament-begins/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-546a6019b836e4f1fe",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — किसुनजीको राजनीतिक संस्कार नै मेरो प्रेरणाको स्रोत हो : डा. शशांक कोइराला",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/23/kisunjis-political-culture-my-source-inspiration-dr/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-date-cba10a7a17bdadc3bb",
@@ -16706,24 +15914,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-e424b38efe5bd71218",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — बत्ती जाँदा पनि मोबाइल नेटवर्कमा अवरोध नहुने व्यवस्था गर्न दूरसञ्चार प्राधिकरणको निर्देशन",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/telecom-authority-orders-uninterrupted-mobile-network/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-e424b38efe5bd71218",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -16741,42 +15931,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-72cde9326d23766280",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शान्ति सैनिकको पार्शिव शरीरमा प्रधानमन्त्री बालेनद्वारा श्रद्धाञ्जली",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "राजनीति तथा शासन",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/23/prime-minister-balen-pays-tribute-body-peacekeeper/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-d51e91c95d7a04659e",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — राष्ट्र बैंकले २४ अर्ब रुपैयाँ बराबरको ऋणपत्र जारी गर्ने",
-      "options": [
-        "अर्थतन्त्र तथा बजेट",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/23/nepal-rastra-bank-issue-bonds-worth-rs/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-date-fb0f549423e4f176da",
       "topic": "समाचारको मिति",
       "level": "समसामयिक",
@@ -16792,24 +15946,6 @@
       "source": "https://techpana.com/nepal-data-center-opportunity-risk/",
       "news_source": "Techpana",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-fb0f549423e4f176da",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ठुला डेटा सेन्टर नेपालका लागि अवसर कि जोखिम ? बिजुली, ध्वनि प्रदूषण, ई-वेस्ट र ठाउँको लेखाजोखा",
-      "options": [
-        "वातावरण तथा विपद्",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/nepal-data-center-opportunity-risk/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-fb0f549423e4f176da",
@@ -16846,24 +15982,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-e16e70c3711740ef9b",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — काभ्रेको रिसोर्टबाट स्टारलिंक इन्टरनेट, ल्यापटप र मोबाइलसहित १२ चिनियाँ र २ बंगलादेशीसहित १७ जना पक्राउ",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/chinese-bangladeshi-nationals-arrested-kavre-resort/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-e16e70c3711740ef9b",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -16898,24 +16016,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-843331a1b4fa587f04",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एआई कम्पनीले आफैं साइबर सुरक्षा सङ्कट सिर्जना गरेर त्यसैबाट कमाइ गरिरहेको माइक्रोसफ्ट प्रमुखको आरोप",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "विज्ञान तथा प्रविधि"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/microsoft-accuses-ai-firms-cyber-threats/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-843331a1b4fa587f04",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -16933,24 +16033,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-bfc250d9180310d3a3",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — काठमाडौँ महानगरले उठायो ५अर्ब नौ करोड ५३ हजार रुपैयाँ राजस्व",
-      "options": [
-        "स्वास्थ्य",
-        "अर्थतन्त्र तथा बजेट",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/23/kathmandu-metropolitan-city-collects-rs-5-953/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-date-2ad7128172da5bbe41",
       "topic": "समाचारको मिति",
       "level": "समसामयिक",
@@ -16966,24 +16048,6 @@
       "source": "https://techpana.com/nepal-medical-study-abroad-eligibility-check/",
       "news_source": "Techpana",
       "news_date": "2026-12-23"
-    },
-    {
-      "id": "news-topic-2ad7128172da5bbe41",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — चिकित्सा शिक्षा पढ्न विदेश जाने विद्यार्थीको योग्यता जाँचेर मात्रै प्रक्रिया अघि बढाउन कन्सल्टेन्सीहरूलाई निर्देशन",
-      "options": [
-        "वातावरण तथा विपद्",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "विज्ञान तथा प्रविधि"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/nepal-medical-study-abroad-eligibility-check/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-2ad7128172da5bbe41",
@@ -17037,24 +16101,6 @@
       "news_date": "2026-12-23"
     },
     {
-      "id": "news-topic-386452e2088bd21a85",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — भारतले नबुझेको ईपीजी प्रतिवेदनमाथि संसद्‌मा प्रश्न उठ्नुपर्छ",
-      "options": [
-        "राजनीति तथा शासन",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.himalkhabar.com/145048",
-      "news_source": "Himalkhabar",
-      "news_date": "2026-12-23",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-date-26dfb1b88f0c16d132",
       "topic": "समाचारको मिति",
       "level": "समसामयिक",
@@ -17070,24 +16116,6 @@
       "source": "https://techpana.com/cyber-bureau-new-building-samakhusi/",
       "news_source": "Techpana",
       "news_date": "2026-12-22"
-    },
-    {
-      "id": "news-topic-26dfb1b88f0c16d132",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — दक्षिण कोरियाको सहयोगमा बनेको सुविधासम्पन्न भवनमा सर्‍यो साइबर ब्युरो, अब के-के हुन्छ काम ?",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/cyber-bureau-new-building-samakhusi/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-22",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-26dfb1b88f0c16d132",
@@ -17122,24 +16150,6 @@
       "source": "https://techpana.com/hello-sarkar-desk-government-offices/",
       "news_source": "Techpana",
       "news_date": "2026-12-22"
-    },
-    {
-      "id": "news-topic-7fe899934be7e50ff7",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अब सबै सरकारी कार्यालयमै स्थापना गर्नुपर्ने भयो ‘हेलो सरकार’ को गुनासो सुनुवाइ कक्ष",
-      "options": [
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/hello-sarkar-desk-government-offices/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-22",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-7fe899934be7e50ff7",
@@ -17210,24 +16220,6 @@
       "news_date": "2026-12-22"
     },
     {
-      "id": "news-topic-68d2fe9b1f39f0fe34",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — बत्ती जाँदा कहिलेकाहीँ किन राम्रोसँग काम गर्दैन नेपाल टेलिकमको मोबाइल नेटवर्क ?",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/why-mobile-network-struggles-during-power-outages/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-22",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-68d2fe9b1f39f0fe34",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -17296,24 +16288,6 @@
       "news_date": "2026-12-22"
     },
     {
-      "id": "news-topic-9648ab1e50d06f0c96",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — लिलामीमा नआएको टेलिकमलाई १ वर्ष अस्थायी फ्रिक्वेन्सी, मन्त्रीकै अग्रसरतामा सुरु भएको थियो प्रयोग",
-      "options": [
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/telecom-temporary-frequency-auction/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-22",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-9648ab1e50d06f0c96",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -17346,24 +16320,6 @@
       "source": "https://techpana.com/nepal-telecom-recharge-validity/",
       "news_source": "Techpana",
       "news_date": "2026-12-22"
-    },
-    {
-      "id": "news-topic-811d5110c8fc4d32b0",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — नेपाल टेलिकमका मोबाइल ग्राहकले रिचार्ज भ्यालिडिटीबारे जान्नैपर्ने कुरा",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "विज्ञान तथा प्रविधि",
-        "स्वास्थ्य"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/nepal-telecom-recharge-validity/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-22",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-811d5110c8fc4d32b0",
@@ -17468,24 +16424,6 @@
       "news_date": "2026-12-22"
     },
     {
-      "id": "news-topic-f21cc2a3f0f67d8e57",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विश्वविद्यालयको पढाइसँगै आईटी कम्पनीमा काम पाइने ‘इन्डस्ट्री इन्टिग्रेटेड डिग्री’ सुरु, भर्ना आगामी जुलाईदेखि",
-      "options": [
-        "शिक्षा",
-        "विज्ञान तथा प्रविधि",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/industry-integrated-degree-in-nepal/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-22",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-f21cc2a3f0f67d8e57",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -17518,24 +16456,6 @@
       "source": "https://techpana.com/google-antigravity-coding-app-nepal/",
       "news_source": "Techpana",
       "news_date": "2026-12-22"
-    },
-    {
-      "id": "news-topic-5cd3b73d0b31c0c9a5",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मोबाइलबाटै ‘भाइब कोडिङ’ गर्न गुगलले ल्यायो एन्टिग्राभिटी एप, नेपालमा पनि उपलब्ध",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "विज्ञान तथा प्रविधि"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/google-antigravity-coding-app-nepal/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-22",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-5cd3b73d0b31c0c9a5",
@@ -17640,24 +16560,6 @@
       "news_date": "2026-12-22"
     },
     {
-      "id": "news-topic-62e8ebd5032223fc49",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — हिमाली जिल्लामा एआई डेटा सेन्टर बनाउने हल्ला निराधार, हालसम्म स्थान तय भएको छैन: सरकार",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://techpana.com/ai-datacenter-himalayas-rumors-false/",
-      "news_source": "Techpana",
-      "news_date": "2026-12-22",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-62e8ebd5032223fc49",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -17707,6 +16609,1376 @@
       "source": "https://techpana.com/ai-reduces-hiring-youth-impacted/",
       "news_source": "Techpana",
       "news_date": "2026-12-22"
+    },
+    {
+      "id": "news-date-67f862b269be899430",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — १२ बजे १२ समाचार : कांग्रेसमा नयाँ अनुहारको लहर, चोलेन्द्रले बयानमा के भने ?",
+      "options": [
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२२"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://www.ratopati.com/story/613830/12-news-at-1200-pm",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-source-67f862b269be899430",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — १२ बजे १२ समाचार : कांग्रेसमा नयाँ अनुहारको लहर, चोलेन्द्रले बयानमा के भने ?",
+      "options": [
+        "Nepal Samaya",
+        "गोरखापत्र दैनिक",
+        "Khabarhub",
+        "Ratopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/613830/12-news-at-1200-pm",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-a90706a1ee35453d67",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मन्त्रीदेखि नेपाली फुटबलका स्टेकहोल्डर एउटै मञ्चमा, एनएफएलले देखायो नयाँ आशा",
+      "options": [
+        "ई.सं. २०२६-१२-२२",
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२३"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083379/everyones-interest-in-football-sports-minister-anfa-and-nfl-organizers-on-the-same-stage",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-source-a90706a1ee35453d67",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मन्त्रीदेखि नेपाली फुटबलका स्टेकहोल्डर एउटै मञ्चमा, एनएफएलले देखायो नयाँ आशा",
+      "options": [
+        "OnlineKhabar",
+        "Khabarhub",
+        "NepalNews",
+        "Setopati"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083379/everyones-interest-in-football-sports-minister-anfa-and-nfl-organizers-on-the-same-stage",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-d5731c4a1254c0b774",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — नेपालगन्जमा कृषि, पर्यटन तथा सांस्कृतिक महोत्सव सुरु",
+      "options": [
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२२",
+        "ई.सं. २०२६-१२-२४"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://gorkhapatraonline.com/news/233767",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-topic-d5731c4a1254c0b774",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — नेपालगन्जमा कृषि, पर्यटन तथा सांस्कृतिक महोत्सव सुरु",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य",
+        "विज्ञान तथा प्रविधि"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/233767",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-d5731c4a1254c0b774",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — नेपालगन्जमा कृषि, पर्यटन तथा सांस्कृतिक महोत्सव सुरु",
+      "options": [
+        "Nepal Samaya",
+        "गोरखापत्र दैनिक",
+        "Ratopati",
+        "NepalNews"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/233767",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-209fb6cb566f9aa6ca",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सुनकोशीका तीन ठाउँमा अस्थायी बेलिब्रिज जडान सुरु, पुसभित्रै सञ्चालनमा ल्याइने",
+      "options": [
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२२"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://gorkhapatraonline.com/news/233766",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-source-209fb6cb566f9aa6ca",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सुनकोशीका तीन ठाउँमा अस्थायी बेलिब्रिज जडान सुरु, पुसभित्रै सञ्चालनमा ल्याइने",
+      "options": [
+        "Setopati",
+        "गोरखापत्र दैनिक",
+        "Khabarhub",
+        "NepalNews"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/233766",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-abce23e9f7a6321082",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — समस्या समाधान गर्न आएका हौँ, देखाउनका लागि होइन: प्रधानमन्त्री शाह",
+      "options": [
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२२"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://nepalnews.com/2026/12/23/we-are-here-to-solve-problems-not-to-show-off-prime-minister-shah/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-topic-abce23e9f7a6321082",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — समस्या समाधान गर्न आएका हौँ, देखाउनका लागि होइन: प्रधानमन्त्री शाह",
+      "options": [
+        "राजनीति तथा शासन",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "शिक्षा"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2026/12/23/we-are-here-to-solve-problems-not-to-show-off-prime-minister-shah/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-abce23e9f7a6321082",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — समस्या समाधान गर्न आएका हौँ, देखाउनका लागि होइन: प्रधानमन्त्री शाह",
+      "options": [
+        "NepalNews",
+        "Nepal Samaya",
+        "Ratopati",
+        "Khabarhub"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/23/we-are-here-to-solve-problems-not-to-show-off-prime-minister-shah/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-3924a86e4553c2fd49",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आईजीपीबाट हटाइएका कार्कीको रिटमा पुस १७ गते सुनुवाइ",
+      "options": [
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२२",
+        "ई.सं. २०२६-१२-२४"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://nepalnews.com/2026/12/23/hearing-on-karkis-writ-petition-against-removal-from-igp-to-be-held-on-poush-3/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-source-3924a86e4553c2fd49",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आईजीपीबाट हटाइएका कार्कीको रिटमा पुस १७ गते सुनुवाइ",
+      "options": [
+        "OnlineKhabar",
+        "Setopati",
+        "Khabarhub",
+        "NepalNews"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/23/hearing-on-karkis-writ-petition-against-removal-from-igp-to-be-held-on-poush-3/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-79fab5ce0089087b01",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — एनएफएल नेपाली फुटबलको नयाँ युगको सुरुआत हो : मन्त्री पोखरेल",
+      "options": [
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२२",
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://gorkhapatraonline.com/news/233765",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-source-79fab5ce0089087b01",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — एनएफएल नेपाली फुटबलको नयाँ युगको सुरुआत हो : मन्त्री पोखरेल",
+      "options": [
+        "Himalkhabar",
+        "गोरखापत्र दैनिक",
+        "Ratopati",
+        "Khabarhub"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/233765",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-004f312414bb787785",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — चोलेन्द्रले बयानमा भने– ‘म इनमलाई चिन्दिनँ’",
+      "options": [
+        "ई.सं. २०२६-१२-२२",
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२३"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://www.ratopati.com/story/613829/cholendra-said-in-his-statement-i-dont-know-inam",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-source-004f312414bb787785",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — चोलेन्द्रले बयानमा भने– ‘म इनमलाई चिन्दिनँ’",
+      "options": [
+        "Setopati",
+        "Himal Press",
+        "Ratopati",
+        "Himalkhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/613829/cholendra-said-in-his-statement-i-dont-know-inam",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-3ac4eedf0b2129929c",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — हेटौँडा अवैध तास कारखानाबाट को- को पक्राउ परे ?",
+      "options": [
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२२"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://www.ratopati.com/story/613828/who-was-arrested-from-the-illegal-card-factory-in-hetauda",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-source-3ac4eedf0b2129929c",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — हेटौँडा अवैध तास कारखानाबाट को- को पक्राउ परे ?",
+      "options": [
+        "NepalNews",
+        "Ratopati",
+        "Khabarhub",
+        "OnlineKhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/613828/who-was-arrested-from-the-illegal-card-factory-in-hetauda",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-e170ca0b46a96bfb8c",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — पत्रकार महासंघका अध्यक्ष र महासचिव संसद् भवन परिसरबाट निकालिए [भिडियो]",
+      "options": [
+        "ई.सं. २०२६-१२-२२",
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://nepalsamaya.com/detail/148788",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-topic-e170ca0b46a96bfb8c",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पत्रकार महासंघका अध्यक्ष र महासचिव संसद् भवन परिसरबाट निकालिए [भिडियो]",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "राजनीति तथा शासन",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalsamaya.com/detail/148788",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-e170ca0b46a96bfb8c",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — पत्रकार महासंघका अध्यक्ष र महासचिव संसद् भवन परिसरबाट निकालिए [भिडियो]",
+      "options": [
+        "Ratopati",
+        "Nepal Samaya",
+        "गोरखापत्र दैनिक",
+        "Khabarhub"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/148788",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-410af0c5b63bc45ec6",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — विपद् व्यवस्थापन र बेपत्ताको मृत्यु दर्तासम्बन्धी अध्यादेश गृहमन्त्री गुरुङद्वारा प्रतिनिधिसभामा पेस [भिडियो]",
+      "options": [
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२२",
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२३"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://nepalsamaya.com/detail/148787",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-source-410af0c5b63bc45ec6",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — विपद् व्यवस्थापन र बेपत्ताको मृत्यु दर्तासम्बन्धी अध्यादेश गृहमन्त्री गुरुङद्वारा प्रतिनिधिसभामा पेस [भिडियो]",
+      "options": [
+        "Nepal Samaya",
+        "Khabarhub",
+        "Himalkhabar",
+        "Ratopati"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/148787",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-cbffe13d947a46cc7a",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सूर्य नेपाल सेन्ट्रल ओपन, तेस्रो दिन पनि शुक्र शीर्षस्थानमा",
+      "options": [
+        "ई.सं. २०२६-१२-२२",
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२३"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083375/surya-nepal-central-open-venus-tops-the-rankings-for-the-third-day",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-source-cbffe13d947a46cc7a",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सूर्य नेपाल सेन्ट्रल ओपन, तेस्रो दिन पनि शुक्र शीर्षस्थानमा",
+      "options": [
+        "Himal Press",
+        "Setopati",
+        "Nepal Samaya",
+        "OnlineKhabar"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083375/surya-nepal-central-open-venus-tops-the-rankings-for-the-third-day",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-fda4e907d168eda24a",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — फौजदारी न्याय प्रणालीलाई प्रभावकारी र विश्वसनीय बनाउनुपर्छः प्रधान न्यायाधीश शर्मा",
+      "options": [
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२२",
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२४"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://gorkhapatraonline.com/news/233763",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-source-fda4e907d168eda24a",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — फौजदारी न्याय प्रणालीलाई प्रभावकारी र विश्वसनीय बनाउनुपर्छः प्रधान न्यायाधीश शर्मा",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Khabarhub",
+        "Setopati",
+        "Nepal Samaya"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/233763",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-888194932d3f63a40b",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अर्थमन्त्री वाग्लेले प्रतिनिधिसभामा पेस गरे अर्थसम्बन्धी केही नेपाल ऐन संशोधन अध्यादेश [भिडियो]",
+      "options": [
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२२",
+        "ई.सं. २०२६-१२-२१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://nepalsamaya.com/detail/148786",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-topic-888194932d3f63a40b",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अर्थमन्त्री वाग्लेले प्रतिनिधिसभामा पेस गरे अर्थसम्बन्धी केही नेपाल ऐन संशोधन अध्यादेश [भिडियो]",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalsamaya.com/detail/148786",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-888194932d3f63a40b",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अर्थमन्त्री वाग्लेले प्रतिनिधिसभामा पेस गरे अर्थसम्बन्धी केही नेपाल ऐन संशोधन अध्यादेश [भिडियो]",
+      "options": [
+        "OnlineKhabar",
+        "गोरखापत्र दैनिक",
+        "Nepal Samaya",
+        "Ratopati"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/148786",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-98d9fec48a54ba9dd2",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — प्रधानमन्त्री शाहद्वारा दिवंगत चार नेपाली शान्ति सैनिकप्रति श्रद्धाञ्जली अर्पण [भिडियो]",
+      "options": [
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२२",
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२४"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://nepalsamaya.com/detail/148784",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-topic-98d9fec48a54ba9dd2",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — प्रधानमन्त्री शाहद्वारा दिवंगत चार नेपाली शान्ति सैनिकप्रति श्रद्धाञ्जली अर्पण [भिडियो]",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalsamaya.com/detail/148784",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-98d9fec48a54ba9dd2",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — प्रधानमन्त्री शाहद्वारा दिवंगत चार नेपाली शान्ति सैनिकप्रति श्रद्धाञ्जली अर्पण [भिडियो]",
+      "options": [
+        "Khabarhub",
+        "Nepal Samaya",
+        "Ratopati",
+        "गोरखापत्र दैनिक"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/148784",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-790ce5d28b31768b9a",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — एनआरएनएलाई राजनीतिमुक्त बनाउने प्रयासमा छौं, विधानमा व्यापक सुधार हुँदैछ : डा.हेमराज शर्मा [भिडियो]",
+      "options": [
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२२"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://nepalsamaya.com/detail/148785",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-source-790ce5d28b31768b9a",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — एनआरएनएलाई राजनीतिमुक्त बनाउने प्रयासमा छौं, विधानमा व्यापक सुधार हुँदैछ : डा.हेमराज शर्मा [भिडियो]",
+      "options": [
+        "Himal Press",
+        "Setopati",
+        "Nepal Samaya",
+        "OnlineKhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/148785",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-date-23a5837a0c7fd61866",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सन्तोषीलाई रेडियन्ट रिडर्सको सम्मान",
+      "options": [
+        "ई.सं. २०२६-१२-२४",
+        "ई.सं. २०२६-१२-२३",
+        "ई.सं. २०२६-१२-२१",
+        "ई.सं. २०२६-१२-२२"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-२३ हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083371/santoshi-honored-by-radiant-readers",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-source-23a5837a0c7fd61866",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सन्तोषीलाई रेडियन्ट रिडर्सको सम्मान",
+      "options": [
+        "Nepal Samaya",
+        "Ratopati",
+        "Setopati",
+        "OnlineKhabar"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083371/santoshi-honored-by-radiant-readers",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23"
+    },
+    {
+      "id": "news-topic-db74a085a1b02a534b",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — संसद् पुगेका पत्रकारलाई बाहिर पठाइएको घटनाप्रति मिडिया लयर्स एसोसिएसनको आपत्ति",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/613825/media-lawyers-association-objects-to-the-incident-where-journalists-who-had-reached-parliament-were-sent-out",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-2910cc3ef2efce3438",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — रास्वपा छानबिन समिति संयोजकलाई प्रश्न- खगेन्द्र सुनारको अडियो प्राविधिक परीक्षण किन गर्नुभएन ?",
+      "options": [
+        "विज्ञान तथा प्रविधि",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2082890/question-to-the-coordinator-of-the-rsvp-investigation-committee-why-didnt-you-conduct-an-audio-technical-test-of-khagendra-sunar",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-72c25af43f80edd7be",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — समस्या समाधान गर्न आएका हौं, सल्टाउन खोजेजस्तो देखाउन होइन : प्रधानमन्त्री",
+      "options": [
+        "शिक्षा",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083365/we-came-to-solve-problems-not-to-appear-to-be-trying-to-solve-them-prime-minister",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-7a50f62e22b5483d0b",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘बालेन सरकारबाट दुई पटक धोका खाएँ, अब नयाँ सहमति गर्दिनँ’",
+      "options": [
+        "राजनीति तथा शासन",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083188/i-was-betrayed-twice-by-the-balen-government-i-will-not-make-a-new-agreement-now",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-768ee6d2cc7810c9fb",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — चारपटक विश्वकप खेलेको क्यानडा, ओडीआई मान्यता जोगाउन किन असफल ?",
+      "options": [
+        "स्वास्थ्य",
+        "खेलकुद",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2082988/why-has-canada-which-has-played-in-the-world-cup-four-times-failed-to-maintain-its-odi-status",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-883d20482e10ac83fd",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — लगानीमा बन्देजात्मक व्यवस्था सहित नयाँ आमसञ्चार विधेयक",
+      "options": [
+        "शिक्षा",
+        "अर्थतन्त्र तथा बजेट",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083165/new-mass-media-bill-with-investment-restrictions",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-244f97340a7ea4a7f7",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विशेष अधिवेशनअघि पार्टी सभापति र सभामुखसँग परामर्श पनि आवश्यक ठानेनन् प्रधानमन्त्रीले",
+      "options": [
+        "राजनीति तथा शासन",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2082632/the-prime-minister-did-not-consider-it-necessary-to-consult-with-the-party-president-and-the-speaker-before-the-special-convention",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-d782b123df50c80bb2",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — प्रधानमन्त्रीले भने– समस्या समाधान गर्न आएका हौँ, समस्या सल्टाउन खोजेजस्तो देखाउनलाई होइन",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/613822/the-prime-minister-said-we-have-come-to-solve-problems-not-to-appear-to-be-trying-to-solve-them",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-4ea0cdf1e2db2647b8",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शार्क ट्यांकमा ‘प्राइम हाइड्रो क्यास्केड’ ले पायो चार शार्कबाट २ करोड लगानी",
+      "options": [
+        "स्वास्थ्य",
+        "अर्थतन्त्र तथा बजेट",
+        "समाज तथा संस्कृति",
+        "शिक्षा"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083355/prime-hydro-cascade-gets-rs-20-million-investment-from-four-sharks-on-shark-tank",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-cfb1b48753d246bc81",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘इभोन इलेक्ट्रिक’ ले पायो शार्क ट्यांकमा साढे २ करोड लगानी",
+      "options": [
+        "स्वास्थ्य",
+        "शिक्षा",
+        "अर्थतन्त्र तथा बजेट",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083341/evon-electric-gets-25-million-rupees-investment-in-shark-tank",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-09639dde24aa8f3c19",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — स्वास्थ्य बीमा बोर्डको कार्यकारी निर्देशकमा बुद्धकाजी श्रेष्ठ",
+      "options": [
+        "शिक्षा",
+        "स्वास्थ्य",
+        "विज्ञान तथा प्रविधि",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/233762",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-8e3adc6b1447578447",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — भोटेकोशी बाढीमा बेपत्ता थप ५४१ जना मृत घोषित",
+      "options": [
+        "शिक्षा",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "वातावरण तथा विपद्"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/613816/541-more-people-missing-in-bhotekoshi-floods-declared-dead",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-6ed7ea0b3edbc32fcc",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘विप्रेषण लगानी मिलान कोष’ स्थापना गर्ने श्रम मन्त्रालयको तयारी",
+      "options": [
+        "अर्थतन्त्र तथा बजेट",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/613815/ministry-of-labor-prepares-to-establish-remittance-investment-matching-fund",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-6e0850c1a95db7dce5",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ठेक्का तोड्ने चेतावनीपछि तित्याङ–भकुण्डे सडक निर्माणले गति लियो",
+      "options": [
+        "स्वास्थ्य",
+        "पूर्वाधार तथा यातायात",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://khabarhub.com/2026/23/1061290/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-bae805ff41c7b667ab",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — उद्योग व्यवसायीको पक्षमा प्रदेश सरकार दृढतापूर्वक उभिएको छ : मुख्यमन्त्री आचार्य",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/613812/provincial-government-stands-firmly-in-favor-of-industrialists-chief-minister-acharya",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-3b5fbe51a5cadd19e6",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पोखरालाई वातावरणमैत्री पर्यटकीय सहर बनाउन तीनै तहबीच सहकार्य आवश्यक : मुख्यमन्त्री पाण्डे",
+      "options": [
+        "स्वास्थ्य",
+        "शिक्षा",
+        "राजनीति तथा शासन",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083342/collaboration-between-all-three-levels-is-necessary-to-make-pokhara-an-environmentally-friendly-tourist-city-chief-minister-pandey",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-b4515c73a529839528",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — महोत्सवले आर्थिक गतिविधि चलायमान बनाउँछ: मुख्यमन्त्री आचार्य",
+      "options": [
+        "शिक्षा",
+        "राजनीति तथा शासन",
+        "विज्ञान तथा प्रविधि",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/233761",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-2e77f8fb222835d9e1",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मधेशमा ब्युतिँदै पुरानै गठबन्धन, कृष्णप्रसाद फेरि मुख्यमन्त्री बन्ने!",
+      "options": [
+        "शिक्षा",
+        "राजनीति तथा शासन",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/23/the-old-political-forces-are-resurfacing-in-madhesh/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-0bc792fccd15aee8fd",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पोखरामा पुस ११ देखि अन्तर्राष्ट्रिय टेनिस प्रतियोगिता, पाँच देशका खेलाडी सहभागी हुने",
+      "options": [
+        "खेलकुद",
+        "शिक्षा",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/23/international-tennis-tournament-held-pokhara-december-11/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-2b857b88b495aca778",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विमानस्थलमा बिदेसीनेको लर्को",
+      "options": [
+        "शिक्षा",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "पूर्वाधार तथा यातायात"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/23/foreigners-queue-airport/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-31a3708baa92976c70",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शिक्षक सेवा आयोगका परीक्षा केन्द्र काठमाडौँ र हेटौँडामा पनि राख्न माग",
+      "options": [
+        "शिक्षा",
+        "विज्ञान तथा प्रविधि",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/23/demand-teacher-service-commission-examination-centers-kathmandu/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-69d145d26a862b10de",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तीन महिनामा पोखरा विमानस्थलबाट २० हजारभन्दा बढी यात्रुको आवागमन",
+      "options": [
+        "पूर्वाधार तथा यातायात",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "शिक्षा"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.setopati.com/kinmel/tourism/405543",
+      "news_source": "Setopati",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-981d235e0427efcd3f",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — आजका समाचार : संसद्‌मा विभिन्न अध्यादेश पेश, शान्ति सैनिकको शव नेपाल ल्याइयो, कांग्रेस अधिकारिकता माग्दै देउवा पक्ष सर्वोच्चमा र अफगानिस्तानमा पाकिस्तानको आक्रमण",
+      "options": [
+        "शिक्षा",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://khabarhub.com/2026/23/1061262/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-fd740079fa96e6374d",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सर्वोच्चको परमादेश- पुराना सरकारी सवारी साधन ६ महिनाभित्र व्यवस्थापन गर्नू",
+      "options": [
+        "शिक्षा",
+        "राजनीति तथा शासन",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083306/supreme-court-orders-old-government-vehicles-to-be-managed-within-6-months",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-b95ab82853864be4b1",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ऊर्जामन्त्रीको दाबी– पश्चिम सेती जलविद्युत् परियोजना निर्माण प्रक्रिया अघि बढिसक्यो",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "पूर्वाधार तथा यातायात",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083302/energy-minister-claims-west-seti-hydropower-project-construction-process-has-progressed",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-92c8cfff43fa9a96d6",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पाँच महिनामा डेढ अर्ब बढीको जिरा आयात",
+      "options": [
+        "अर्थतन्त्र तथा बजेट",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "शिक्षा"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083300/cumin-imports-exceed-1-5-billion-in-five-months",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-5a083f2591fbc12080",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ठेक्का तोड्ने चेतावनीपछि बागलुङको सडक निर्माणले लियो गति",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य",
+        "पूर्वाधार तथा यातायात"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/613802/baglung-road-construction-gains-momentum-after-threat-of-contract-termination",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-179b00fff53a64b61f",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सुदूरपश्चिममा ऊर्जा, सिँचाइ र पूर्वाधारलाई प्राथमिकता दिने ऊर्जामन्त्री श्रेष्ठको प्रतिबद्धता",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "पूर्वाधार तथा यातायात",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2083285/energy-minister-shresthas-commitment-to-prioritize-energy-irrigation-and-infrastructure-in-the-far-west",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-0194123b16a3d70749",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अध्यादेशको भारी संसद्‌मा",
+      "options": [
+        "राजनीति तथा शासन",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2026/12/23/the-parliament-is-burdened-with-ordinances/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-5333590696afb0fdac",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — स्वास्थ्य बीमा बोर्डको कार्यकारी निर्देशकमा बुद्ध काजी श्रेष्ठ नियुक्त",
+      "options": [
+        "विज्ञान तथा प्रविधि",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2026/12/23/buddha-kazi-shrestha-appointed-as-executive-director-of-health-insurance-board/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-564b1887f70596c2f5",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘विशेष अधिवेशनको सुरुमै अध्यादेश पेस गरेर सरकारले गलत बाटो अवलम्बन गर्‍यो’",
+      "options": [
+        "स्वास्थ्य",
+        "शिक्षा",
+        "राजनीति तथा शासन",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/23/government-took-wrong-path-presenting-ordinance-beginning/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-a390d3d2f8e730237a",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — प्रतिपक्षको सहमतिमै संसद्को विशेष अधिवेशनमा अध्यादेश पेस गरिएको रास्वपाको दाबी",
+      "options": [
+        "स्वास्थ्य",
+        "शिक्षा",
+        "राजनीति तथा शासन",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/23/rsp-claims-ordinance-presented-special-session-parliament/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-7a6391e59423821d94",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सरकारकै दबाबमा संसद् ४ दिन सारियो : आङ्देम्बे",
+      "options": [
+        "शिक्षा",
+        "राजनीति तथा शासन",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/23/parliament-postponed-4-days-under-pressure-government/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-2703e973286b0a90af",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — संसद्को विशेष अधिवेशन [लाइभ]",
+      "options": [
+        "स्वास्थ्य",
+        "राजनीति तथा शासन",
+        "समाज तथा संस्कृति",
+        "शिक्षा"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/23/special-session-parliament-begins/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-546a6019b836e4f1fe",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — किसुनजीको राजनीतिक संस्कार नै मेरो प्रेरणाको स्रोत हो : डा. शशांक कोइराला",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/23/kisunjis-political-culture-my-source-inspiration-dr/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-72cde9326d23766280",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शान्ति सैनिकको पार्शिव शरीरमा प्रधानमन्त्री बालेनद्वारा श्रद्धाञ्जली",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "राजनीति तथा शासन",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/23/prime-minister-balen-pays-tribute-body-peacekeeper/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-d51e91c95d7a04659e",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — राष्ट्र बैंकले २४ अर्ब रुपैयाँ बराबरको ऋणपत्र जारी गर्ने",
+      "options": [
+        "अर्थतन्त्र तथा बजेट",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "शिक्षा"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/23/nepal-rastra-bank-issue-bonds-worth-rs/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-bfc250d9180310d3a3",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — काठमाडौँ महानगरले उठायो ५अर्ब नौ करोड ५३ हजार रुपैयाँ राजस्व",
+      "options": [
+        "स्वास्थ्य",
+        "अर्थतन्त्र तथा बजेट",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/23/kathmandu-metropolitan-city-collects-rs-5-953/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-386452e2088bd21a85",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — भारतले नबुझेको ईपीजी प्रतिवेदनमाथि संसद्‌मा प्रश्न उठ्नुपर्छ",
+      "options": [
+        "राजनीति तथा शासन",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.himalkhabar.com/145048",
+      "news_source": "Himalkhabar",
+      "news_date": "2026-12-23",
+      "question_basis": "headline_keyword_classification"
     }
   ]
 }
