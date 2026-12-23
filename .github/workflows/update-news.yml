@@ -1,7 +1,7 @@
 name: Update Nepali news feeds and deploy fresh data
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
