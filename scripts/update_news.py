@@ -4,6 +4,7 @@ from email.utils import parsedate_to_datetime
 
 FEEDS = [
  ("गोरखापत्र दैनिक","https://gorkhapatraonline.com/rss"),
+ ("Google News Nepal","https://news.google.com/rss/search?q=नेपाल+समाचार+when:1d&hl=ne&gl=NP&ceid=NP:ne"),
  ("कान्तिपुर दैनिक","https://news.google.com/rss/search?q=site%3Aekantipur.com&hl=ne&gl=NP&ceid=NP%3Ane"),
  ("OnlineKhabar","https://www.onlinekhabar.com/feed"),
  ("The Kathmandu Post","https://kathmandupost.com/rss"),
