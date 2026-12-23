@@ -62,14 +62,29 @@ for source, url in FEEDS:
     except Exception as exc:
         failed.append({"source":source,"error":str(exc)[:160]})
 
+now_utc = datetime.now(timezone.utc)
+fresh_items, stale_count = [], 0
+for item in items:
+    try:
+        published_dt = datetime.fromisoformat(item["published"].replace("Z", "+00:00"))
+        age_hours = (now_utc - published_dt.astimezone(timezone.utc)).total_seconds() / 3600
+        if -6 <= age_hours <= 72:
+            fresh_items.append(item)
+        elif age_hours > 72:
+            stale_count += 1
+    except Exception:
+        pass
+
 seen, unique = set(), []
-for item in sorted(items, key=lambda x:x["published"], reverse=True):
+for item in sorted(fresh_items, key=lambda x:x["published"], reverse=True):
     key = item["url"].split("#",1)[0].rstrip("/")
     if key not in seen:
         seen.add(key)
         unique.append(item)
 payload = {
     "updated":datetime.now(timezone.utc).isoformat(),
+    "freshness_hours":72,
+    "stale_items_excluded":stale_count,
     "count":len(unique),
     "sources_total":len(FEEDS),
     "sources_ok":len(FEEDS)-len(failed),
@@ -80,7 +95,7 @@ with open("current-affairs/news.json","w",encoding="utf-8") as file:
     json.dump(payload,file,ensure_ascii=False,indent=2)
 print(f"Saved {len(payload['items'])} unique headlines from {payload['sources_ok']}/{payload['sources_total']} feeds.")
 if not payload["items"]:
-    raise SystemExit("No news feeds returned usable headlines; refusing to publish an empty feed.")
+    raise SystemExit("No headlines in the last 72 hours; refusing to publish stale news.")
 
 
 # Build a growing Loksewa MCQ bank from verified RSS metadata.
