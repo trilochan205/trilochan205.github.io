@@ -1,48 +1,42 @@
-name: Update Nepali news feeds
+name: Update Nepali news feeds and deploy fresh data
 on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
   push:
-    branches:
-      - main
+    branches: [main]
     paths:
       - ".github/workflows/update-news.yml"
       - "scripts/update_news.py"
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
 concurrency:
   group: news-feed-update
   cancel-in-progress: false
 jobs:
-  update:
+  update-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Fetch publisher RSS feeds
+      - name: Fetch publisher RSS feeds and build fresh news data
         run: python scripts/update_news.py
-      - name: Commit and safely push refreshed headlines
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Keep scraped headlines separate from the editorially verified Loksewa question bank.
-          git add current-affairs/news.json
-          if git diff --cached --quiet; then
-            echo "News feed has no changes."
-            exit 0
-          fi
-          git commit -m "Auto-update news and Loksewa MCQ bank"
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git rebase origin/main
-            if git push origin HEAD:main; then
-              exit 0
-            fi
-            echo "Push attempt $attempt failed; retrying after fetch/rebase."
-          done
-          echo "Could not push news update after three attempts."
-          exit 1
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Upload website with refreshed news data
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Publish refreshed news to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
