@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:04:48.959600+00:00",
+  "updated": "2026-12-26T22:49:42.208597+00:00",
   "total": 3202,
   "generated_from_news": 3099,
   "questions": [
@@ -51648,24 +51648,6 @@
       "news_date": "2026-12-26"
     },
     {
-      "id": "news-topic-70675b420b9fa18e07",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तस्बिरमा राष्ट्रिय घर निर्माण महोत्सव २०८३",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/234104",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-70675b420b9fa18e07",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -51834,24 +51816,6 @@
       "source": "https://gorkhapatraonline.com/news/234100",
       "news_source": "गोरखापत्र दैनिक",
       "news_date": "2026-12-26"
-    },
-    {
-      "id": "news-topic-7d01fa7bc589536c74",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मेयर कप फुटबलमा मध्यपुर थिमिको विजयी सुरुवात",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "खेलकुद"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/234100",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-7d01fa7bc589536c74",
@@ -52330,24 +52294,6 @@
       "news_date": "2026-12-26"
     },
     {
-      "id": "news-topic-5a5d9175d6f09d3b55",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एनएफएल अक्सन : ७४ खेलाडी बिक्री, ६४ खेलाडी अनसोल्ड",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "खेलकुद"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/26/nfl-auction-74-players-sold-64-unsold/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-5a5d9175d6f09d3b55",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -52450,24 +52396,6 @@
       "news_date": "2026-12-26"
     },
     {
-      "id": "news-topic-c1ce8748cdc6522d32",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एनएफएल : चितवनले खेलाडी भित्र्याउन गर्‍यो सबैभन्दा बढी खर्च, १८ खेलाडीले पाए सर्वाधिक रकम",
-      "options": [
-        "स्वास्थ्य",
-        "खेलकुद",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.setopati.com/sports/football/405731",
-      "news_source": "Setopati",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-c1ce8748cdc6522d32",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -52483,24 +52411,6 @@
       "source": "https://www.setopati.com/sports/football/405731",
       "news_source": "Setopati",
       "news_date": "2026-12-26"
-    },
-    {
-      "id": "news-topic-c9a90b232a509308e2",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — चितवनमा प्रधानमन्त्री शाह शनिबार दिनभर रिसोर्टमै",
-      "options": [
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2084971/prime-minister-shah-spends-the-entire-day-at-the-resort-in-chitwan-on-saturday",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-date-ca56acf3a5e989d5ce",
@@ -52622,24 +52532,6 @@
       "news_date": "2026-12-26"
     },
     {
-      "id": "news-topic-bd9d16382dc54e1b55",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — नीति, योजना र बजेटबिच तालमेल जरुरी : मुख्यमन्त्री भट्ट",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/234096",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-bd9d16382dc54e1b55",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -52672,24 +52564,6 @@
       "source": "https://khabarhub.com/2026/26/1062065/",
       "news_source": "Khabarhub",
       "news_date": "2026-12-26"
-    },
-    {
-      "id": "news-topic-a3741aca3e784ceaa6",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जापानमा भारी हिमपातका कारण दर्जनौँ उडान रद्द",
-      "options": [
-        "शिक्षा",
-        "वातावरण तथा विपद्",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2026/26/1062065/",
-      "news_source": "Khabarhub",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-a3741aca3e784ceaa6",
@@ -52758,24 +52632,6 @@
       "source": "https://www.ratopati.com/story/614372/nfl-auction-74-players-sold-64-unsold",
       "news_source": "Ratopati",
       "news_date": "2026-12-26"
-    },
-    {
-      "id": "news-topic-20f932bd3fca980542",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एनएफएल अक्सन : ७४ खेलाडी बिके, ६४ अनसोल्ड",
-      "options": [
-        "स्वास्थ्य",
-        "खेलकुद",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/614372/nfl-auction-74-players-sold-64-unsold",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-20f932bd3fca980542",
@@ -52948,24 +52804,6 @@
       "news_date": "2026-12-26"
     },
     {
-      "id": "news-topic-f232c07d3871ae4de1",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एक–एक आना जग्गा जोडेर फुटबल मैदान बनाउँछौं : प्रमुख महर्जन",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "खेलकुद"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2085053/we-will-build-a-football-field-by-adding-one-aana-of-land-each-chief-maharjan",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-f232c07d3871ae4de1",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -53032,24 +52870,6 @@
       "source": "https://nepalnews.com/2026/12/26/24-hour-ultimatum-to-government-to-operate-geta-university/",
       "news_source": "NepalNews",
       "news_date": "2026-12-26"
-    },
-    {
-      "id": "news-topic-1b17a17bdd81f6fbe9",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — गेटा विश्वविद्यालय सञ्चालनका लागि सरकारलाई २४ घण्टे अल्टिमेटम",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "विज्ञान तथा प्रविधि",
-        "शिक्षा"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/26/24-hour-ultimatum-to-government-to-operate-geta-university/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-1b17a17bdd81f6fbe9",
@@ -53120,24 +52940,6 @@
       "news_date": "2026-12-26"
     },
     {
-      "id": "news-topic-60787730559474f9a7",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जनताको भावना र अपेक्षालाई बेवास्ता नगर्न प्रधानमन्त्री बालेनलाई नेता लोहनीको चेतावनी",
-      "options": [
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/614369/leader-lohani-warns-prime-minister-balen-not-to-ignore-peoples-feelings-and-expectations",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-60787730559474f9a7",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -53206,24 +53008,6 @@
       "news_date": "2026-12-26"
     },
     {
-      "id": "news-topic-cd4d0f7d1bb0f4aefd",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — लामो बिदा, कुलपूजा र संयोगको ‘कन्स्पिरेसी’ : कसरी बन्यो चितवनको सामान्य भ्रमण राजनीतिक मसला?",
-      "options": [
-        "राजनीति तथा शासन",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/26/long-vacation-family-worship-conspiracy-coincidence-how/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-cd4d0f7d1bb0f4aefd",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -53256,24 +53040,6 @@
       "source": "https://www.onlinekhabar.com/2026/12/2085045/chief-ministers-of-sudurpaschim-and-karnali-said-cooperation-between-all-three-levels-of-government-is-necessary",
       "news_source": "OnlineKhabar",
       "news_date": "2026-12-26"
-    },
-    {
-      "id": "news-topic-fba23f8a78b6b348e1",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सुदूरपश्चिम र कर्णालीका मुख्यमन्त्रीले भने- तीनै तहका सरकारबीच सहकार्य आवश्यक छ",
-      "options": [
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2085045/chief-ministers-of-sudurpaschim-and-karnali-said-cooperation-between-all-three-levels-of-government-is-necessary",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-fba23f8a78b6b348e1",
@@ -53310,24 +53076,6 @@
       "news_date": "2026-12-26"
     },
     {
-      "id": "news-topic-06c3cc9a1f9636cbc7",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — नेपाल फुटबल लिगको खेलाडी अक्सन सम्पन्न, १० टोलीले पूरा गरे खेलाडी",
-      "options": [
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "खेलकुद",
-        "स्वास्थ्य"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/26/nepal-football-league-player-auction-completes-10-teams-complete-players/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-06c3cc9a1f9636cbc7",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -53360,24 +53108,6 @@
       "source": "https://www.ratopati.com/story/614368/some-went-beyond-the-essence-of-the-genji-movement-to-fulfill-their-own-interests-joint-general-secretary-chaudhary",
       "news_source": "Ratopati",
       "news_date": "2026-12-26"
-    },
-    {
-      "id": "news-topic-efcc8bf39531573256",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जेनजी आन्दोलनको मर्मभन्दा बाहिर गएर केहीले स्वार्थ पूरा गरे : सहमहामन्त्री चौधरी",
-      "options": [
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/614368/some-went-beyond-the-essence-of-the-genji-movement-to-fulfill-their-own-interests-joint-general-secretary-chaudhary",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-efcc8bf39531573256",
@@ -53550,24 +53280,6 @@
       "news_date": "2026-12-26"
     },
     {
-      "id": "news-topic-a3d652d152a51ce014",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — हात्ती पेनाल्टी फुटबल",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "खेलकुद",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/26/elephant-penalty-football/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-26",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-a3d652d152a51ce014",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -53719,6 +53431,294 @@
       "source": "https://www.onlinekhabar.com/2026/12/2085038/fc-chitwan-signs-nawayug-who-was-unsold-at-auction-through-a-wishlist",
       "news_source": "OnlineKhabar",
       "news_date": "2026-12-26"
+    },
+    {
+      "id": "news-topic-70675b420b9fa18e07",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तस्बिरमा राष्ट्रिय घर निर्माण महोत्सव २०८३",
+      "options": [
+        "विज्ञान तथा प्रविधि",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234104",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-7d01fa7bc589536c74",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मेयर कप फुटबलमा मध्यपुर थिमिको विजयी सुरुवात",
+      "options": [
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "खेलकुद"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234100",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-5a5d9175d6f09d3b55",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एनएफएल अक्सन : ७४ खेलाडी बिक्री, ६४ खेलाडी अनसोल्ड",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "खेलकुद"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2026/12/26/nfl-auction-74-players-sold-64-unsold/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-c1ce8748cdc6522d32",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एनएफएल : चितवनले खेलाडी भित्र्याउन गर्‍यो सबैभन्दा बढी खर्च, १८ खेलाडीले पाए सर्वाधिक रकम",
+      "options": [
+        "स्वास्थ्य",
+        "खेलकुद",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.setopati.com/sports/football/405731",
+      "news_source": "Setopati",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-c9a90b232a509308e2",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — चितवनमा प्रधानमन्त्री शाह शनिबार दिनभर रिसोर्टमै",
+      "options": [
+        "राजनीति तथा शासन",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "शिक्षा"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2084971/prime-minister-shah-spends-the-entire-day-at-the-resort-in-chitwan-on-saturday",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-bd9d16382dc54e1b55",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — नीति, योजना र बजेटबिच तालमेल जरुरी : मुख्यमन्त्री भट्ट",
+      "options": [
+        "शिक्षा",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234096",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-a3741aca3e784ceaa6",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जापानमा भारी हिमपातका कारण दर्जनौँ उडान रद्द",
+      "options": [
+        "शिक्षा",
+        "वातावरण तथा विपद्",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://khabarhub.com/2026/26/1062065/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-20f932bd3fca980542",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एनएफएल अक्सन : ७४ खेलाडी बिके, ६४ अनसोल्ड",
+      "options": [
+        "स्वास्थ्य",
+        "खेलकुद",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/614372/nfl-auction-74-players-sold-64-unsold",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-f232c07d3871ae4de1",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एक–एक आना जग्गा जोडेर फुटबल मैदान बनाउँछौं : प्रमुख महर्जन",
+      "options": [
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "खेलकुद"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2085053/we-will-build-a-football-field-by-adding-one-aana-of-land-each-chief-maharjan",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-1b17a17bdd81f6fbe9",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — गेटा विश्वविद्यालय सञ्चालनका लागि सरकारलाई २४ घण्टे अल्टिमेटम",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "विज्ञान तथा प्रविधि",
+        "शिक्षा"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2026/12/26/24-hour-ultimatum-to-government-to-operate-geta-university/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-60787730559474f9a7",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जनताको भावना र अपेक्षालाई बेवास्ता नगर्न प्रधानमन्त्री बालेनलाई नेता लोहनीको चेतावनी",
+      "options": [
+        "राजनीति तथा शासन",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/614369/leader-lohani-warns-prime-minister-balen-not-to-ignore-peoples-feelings-and-expectations",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-cd4d0f7d1bb0f4aefd",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — लामो बिदा, कुलपूजा र संयोगको ‘कन्स्पिरेसी’ : कसरी बन्यो चितवनको सामान्य भ्रमण राजनीतिक मसला?",
+      "options": [
+        "राजनीति तथा शासन",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/26/long-vacation-family-worship-conspiracy-coincidence-how/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-fba23f8a78b6b348e1",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सुदूरपश्चिम र कर्णालीका मुख्यमन्त्रीले भने- तीनै तहका सरकारबीच सहकार्य आवश्यक छ",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2085045/chief-ministers-of-sudurpaschim-and-karnali-said-cooperation-between-all-three-levels-of-government-is-necessary",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-06c3cc9a1f9636cbc7",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — नेपाल फुटबल लिगको खेलाडी अक्सन सम्पन्न, १० टोलीले पूरा गरे खेलाडी",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "खेलकुद",
+        "स्वास्थ्य"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2026/12/26/nepal-football-league-player-auction-completes-10-teams-complete-players/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-efcc8bf39531573256",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जेनजी आन्दोलनको मर्मभन्दा बाहिर गएर केहीले स्वार्थ पूरा गरे : सहमहामन्त्री चौधरी",
+      "options": [
+        "शिक्षा",
+        "राजनीति तथा शासन",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/614368/some-went-beyond-the-essence-of-the-genji-movement-to-fulfill-their-own-interests-joint-general-secretary-chaudhary",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-a3d652d152a51ce014",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — हात्ती पेनाल्टी फुटबल",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "खेलकुद",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/26/elephant-penalty-football/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-26",
+      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-topic-414d12fad8f6fe9371",
