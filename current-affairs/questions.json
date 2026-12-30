@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-29T23:42:54.802081+00:00",
-  "total": 5348,
-  "generated_from_news": 5245,
+  "updated": "2026-12-30T03:47:44.617500+00:00",
+  "total": 5559,
+  "generated_from_news": 5456,
   "questions": [
     {
       "id": "constitution-001",
@@ -89626,24 +89626,6 @@
       "news_date": "2026-12-29"
     },
     {
-      "id": "news-topic-8c5af6ff0d11c03228",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — वृहत् यौनिकता शिक्षाको कार्यान्वयनका लागि साझा कार्यढाँचा आवश्यक",
-      "options": [
-        "स्वास्थ्य",
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/234426",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-8c5af6ff0d11c03228",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -89678,24 +89660,6 @@
       "news_date": "2026-12-29"
     },
     {
-      "id": "news-topic-e22f0f359bf0f2f69f",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — आर्थिक असमानताको मार बालबालिकामा",
-      "options": [
-        "अर्थतन्त्र तथा बजेट",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/234425",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-e22f0f359bf0f2f69f",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -89713,10 +89677,2479 @@
       "news_date": "2026-12-29"
     },
     {
-      "id": "news-topic-08d0c8dcd40bcb5891",
+      "id": "news-date-8103171cd5810de18e",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — ‘गण्डकी प्रदेशको इतिहास, संस्कृति र पहिचान निर्माणमा तमु समुदायको योगदान विशिष्ट’",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615094/the-contribution-of-the-tamu-community-to-the-history-culture-and-identity-of-gandaki-province-is-unique",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-8103171cd5810de18e",
       "topic": "समाचार विषय पहिचान",
       "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — गैरदलीय स्थानीय तह सुनिश्चित गरेर मात्रै निर्वाचन घोषणा गर्न माग [भिडियो]",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘गण्डकी प्रदेशको इतिहास, संस्कृति र पहिचान निर्माणमा तमु समुदायको योगदान विशिष्ट’",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "विज्ञान तथा प्रविधि"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615094/the-contribution-of-the-tamu-community-to-the-history-culture-and-identity-of-gandaki-province-is-unique",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-8103171cd5810de18e",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — ‘गण्डकी प्रदेशको इतिहास, संस्कृति र पहिचान निर्माणमा तमु समुदायको योगदान विशिष्ट’",
+      "options": [
+        "NepalNews",
+        "Ratopati",
+        "गोरखापत्र दैनिक",
+        "Himalkhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615094/the-contribution-of-the-tamu-community-to-the-history-culture-and-identity-of-gandaki-province-is-unique",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-c27cb7639963827577",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — हिउँको घुम्टोमा मुक्तिनाथ",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://gorkhapatraonline.com/news/234466",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-c27cb7639963827577",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — हिउँको घुम्टोमा मुक्तिनाथ",
+      "options": [
+        "Setopati",
+        "गोरखापत्र दैनिक",
+        "Himal Press",
+        "OnlineKhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234466",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-7c14047b96888eb752",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित बज्जिका भाषा",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://gorkhapatraonline.com/news/234461",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-7c14047b96888eb752",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित बज्जिका भाषा",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Ratopati",
+        "Himal Press",
+        "Khabarhub"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234461",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-c6705a327ab11ea5fb",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — चाक्चाकुर पर्व मनाउँदै कुलुङ समुदाय, सिलिचोङमा २ दिन सार्वजनिक बिदा",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087265/kulung-community-celebrates-chakchakur-festival-2-day-public-holiday-in-silichong",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-c6705a327ab11ea5fb",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — चाक्चाकुर पर्व मनाउँदै कुलुङ समुदाय, सिलिचोङमा २ दिन सार्वजनिक बिदा",
+      "options": [
+        "Ratopati",
+        "गोरखापत्र दैनिक",
+        "Himal Press",
+        "OnlineKhabar"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087265/kulung-community-celebrates-chakchakur-festival-2-day-public-holiday-in-silichong",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-a406b7f553b577e13d",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — जुम्लामा हिमपातले किसानलाई राहत",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://khabarhub.com/2026/30/1063217/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-a406b7f553b577e13d",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जुम्लामा हिमपातले किसानलाई राहत",
+      "options": [
+        "वातावरण तथा विपद्",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://khabarhub.com/2026/30/1063217/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-a406b7f553b577e13d",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — जुम्लामा हिमपातले किसानलाई राहत",
+      "options": [
+        "Setopati",
+        "Khabarhub",
+        "Nepal Samaya",
+        "गोरखापत्र दैनिक"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2026/30/1063217/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-64cbdd2892f63b3bc6",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — इटहरीका दर्जन बढी ठेक्का तोड्ने तयारी, सात दिनभित्र स्पष्टीकरण माग",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087260/process-to-terminate-more-than-a-dozen-contracts-from-itahari-sub-metropolitan-city-moves-forward-demands-clarification-within-seven-days",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-64cbdd2892f63b3bc6",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — इटहरीका दर्जन बढी ठेक्का तोड्ने तयारी, सात दिनभित्र स्पष्टीकरण माग",
+      "options": [
+        "Khabarhub",
+        "Himal Press",
+        "OnlineKhabar",
+        "Himalkhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087260/process-to-terminate-more-than-a-dozen-contracts-from-itahari-sub-metropolitan-city-moves-forward-demands-clarification-within-seven-days",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-0bff5ed5991c50761b",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — काठमाडौँ उपत्यकामा पछिल्लाे २४ घण्टामा १ हजार ९११ सवारीसाधन कारबाहीमा",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615093/1911-vehicles-seized-in-kathmandu-valley-in-last-24-hours",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-0bff5ed5991c50761b",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — काठमाडौँ उपत्यकामा पछिल्लाे २४ घण्टामा १ हजार ९११ सवारीसाधन कारबाहीमा",
+      "options": [
+        "OnlineKhabar",
+        "Setopati",
+        "Ratopati",
+        "Khabarhub"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615093/1911-vehicles-seized-in-kathmandu-valley-in-last-24-hours",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-1ab71934ab311541f0",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — गेटाका उपकुलपतिले दिए राजीनामा, गोविन्द केसीको मागप्रति थिए असन्तुष्ट",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/geta-vice-chancellor-resigns-dissatisfied-govinda-kcs/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-1ab71934ab311541f0",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — गेटाका उपकुलपतिले दिए राजीनामा, गोविन्द केसीको मागप्रति थिए असन्तुष्ट",
+      "options": [
+        "NepalNews",
+        "Himal Press",
+        "गोरखापत्र दैनिक",
+        "Setopati"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/geta-vice-chancellor-resigns-dissatisfied-govinda-kcs/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-e03ab4709447cf9566",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — पर्यटकीय गन्तव्य बन्दै बेपत्ता स्मृति पार्क",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://gorkhapatraonline.com/news/234465",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-e03ab4709447cf9566",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — पर्यटकीय गन्तव्य बन्दै बेपत्ता स्मृति पार्क",
+      "options": [
+        "Himalkhabar",
+        "OnlineKhabar",
+        "गोरखापत्र दैनिक",
+        "Himal Press"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234465",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-669ecd7b86029d857c",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अर्घाखाँचीको प्रमुख पर्यटकीय गन्तव्य बन्दै रक गार्डेन",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615092/rock-garden-becoming-a-major-tourist-destination-in-arghakhanchi",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-669ecd7b86029d857c",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अर्घाखाँचीको प्रमुख पर्यटकीय गन्तव्य बन्दै रक गार्डेन",
+      "options": [
+        "Ratopati",
+        "गोरखापत्र दैनिक",
+        "NepalNews",
+        "Nepal Samaya"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615092/rock-garden-becoming-a-major-tourist-destination-in-arghakhanchi",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-8d724f9f5c3b0f7db9",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मदन भण्डारी राजमार्ग: नियमित भयो निर्माण",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://gorkhapatraonline.com/news/234464",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-8d724f9f5c3b0f7db9",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मदन भण्डारी राजमार्ग: नियमित भयो निर्माण",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Khabarhub",
+        "Setopati",
+        "Himal Press"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234464",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-7f080ca377de3d8960",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तस्बिरमा हेर्नुहोस् निर्माणाधीन सुपर त्रिशूली जलविद्युत् आयोजना",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615091/see-the-super-trishuli-hydropower-project-under-construction-in-the-photo",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-7f080ca377de3d8960",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तस्बिरमा हेर्नुहोस् निर्माणाधीन सुपर त्रिशूली जलविद्युत् आयोजना",
+      "options": [
+        "शिक्षा",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "पूर्वाधार तथा यातायात"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615091/see-the-super-trishuli-hydropower-project-under-construction-in-the-photo",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-7f080ca377de3d8960",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तस्बिरमा हेर्नुहोस् निर्माणाधीन सुपर त्रिशूली जलविद्युत् आयोजना",
+      "options": [
+        "Ratopati",
+        "NepalNews",
+        "Himal Press",
+        "OnlineKhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615091/see-the-super-trishuli-hydropower-project-under-construction-in-the-photo",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-666a3af76da0aad143",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — एक वर्षमै आधाभन्दा धेरै घट्यो चाँदीको भाउ, अब बढ्ला कि अझै ओरालो लाग्ला?",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.setopati.com/kinmel/jewellery/405930",
+      "news_source": "Setopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-666a3af76da0aad143",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — एक वर्षमै आधाभन्दा धेरै घट्यो चाँदीको भाउ, अब बढ्ला कि अझै ओरालो लाग्ला?",
+      "options": [
+        "Setopati",
+        "Ratopati",
+        "गोरखापत्र दैनिक",
+        "Himal Press"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Setopati हो।",
+      "source": "https://www.setopati.com/kinmel/jewellery/405930",
+      "news_source": "Setopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-b127631bdceeb733ce",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — ल्होसारले सहअस्तित्व, पारस्परिक सद्भाव र राष्ट्रिय एकताको सन्देश दिन्छ : प्रधानमन्त्री शाह",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://gorkhapatraonline.com/news/234463",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-b127631bdceeb733ce",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ल्होसारले सहअस्तित्व, पारस्परिक सद्भाव र राष्ट्रिय एकताको सन्देश दिन्छ : प्रधानमन्त्री शाह",
+      "options": [
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234463",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-b127631bdceeb733ce",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — ल्होसारले सहअस्तित्व, पारस्परिक सद्भाव र राष्ट्रिय एकताको सन्देश दिन्छ : प्रधानमन्त्री शाह",
+      "options": [
+        "Setopati",
+        "Nepal Samaya",
+        "Himal Press",
+        "गोरखापत्र दैनिक"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234463",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-eb10eb2fb6ac2cc98d",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — कांग्रेस मकवानपुरको अधिवेशन आजदेखि, सभापतिमा ४ जनाको प्रतिस्पर्धा",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087254/congress-makawanpur-convention-begins-today-4-candidates-vying-for-president",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-eb10eb2fb6ac2cc98d",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — कांग्रेस मकवानपुरको अधिवेशन आजदेखि, सभापतिमा ४ जनाको प्रतिस्पर्धा",
+      "options": [
+        "Himal Press",
+        "गोरखापत्र दैनिक",
+        "OnlineKhabar",
+        "Himalkhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087254/congress-makawanpur-convention-begins-today-4-candidates-vying-for-president",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-3d86aad6f9c79fc0d8",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — क्युबामाथि आक्रमणको उत्तर कोरियाबाट निन्दा, नेता किमले भने- अमेरिका ‘अराजक’ राष्ट्र",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087210/north-korea-condemns-attack-on-cuba-leader-kim-says-us-is-chaotic-nation",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-3d86aad6f9c79fc0d8",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — क्युबामाथि आक्रमणको उत्तर कोरियाबाट निन्दा, नेता किमले भने- अमेरिका ‘अराजक’ राष्ट्र",
+      "options": [
+        "Ratopati",
+        "OnlineKhabar",
+        "Nepal Samaya",
+        "Himal Press"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087210/north-korea-condemns-attack-on-cuba-leader-kim-says-us-is-chaotic-nation",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-98f2cbda05ba00066e",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — चराउन लगेको ४८ वटै बाख्रा हराएपछि भीमबहादुर चिन्तित",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.setopati.com/social/405983",
+      "news_source": "Setopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-98f2cbda05ba00066e",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — चराउन लगेको ४८ वटै बाख्रा हराएपछि भीमबहादुर चिन्तित",
+      "options": [
+        "Setopati",
+        "Ratopati",
+        "NepalNews",
+        "OnlineKhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Setopati हो।",
+      "source": "https://www.setopati.com/social/405983",
+      "news_source": "Setopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-f301636e9fb6a9a3ca",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — यस्तो छ आज तरकारी र फलफूलको थोक मूल्य",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615090/this-is-the-wholesale-price-of-vegetables-and-fruits-today",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-f301636e9fb6a9a3ca",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — यस्तो छ आज तरकारी र फलफूलको थोक मूल्य",
+      "options": [
+        "Ratopati",
+        "NepalNews",
+        "Himalkhabar",
+        "Himal Press"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615090/this-is-the-wholesale-price-of-vegetables-and-fruits-today",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-373e64db6b67cc8881",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — देशभर आजदेखि सञ्चालन हुँदैछ रास्वपाको ‘हामी आउँदैछौँ : टोलटोलमा रास्वपा’ अभियान",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/rashtriya-swayamsevak-sangh-rsss-we-coming-rsp/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-373e64db6b67cc8881",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — देशभर आजदेखि सञ्चालन हुँदैछ रास्वपाको ‘हामी आउँदैछौँ : टोलटोलमा रास्वपा’ अभियान",
+      "options": [
+        "NepalNews",
+        "Khabarhub",
+        "Himalkhabar",
+        "Himal Press"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/rashtriya-swayamsevak-sangh-rsss-we-coming-rsp/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-4ca84b1bb6e1dfd942",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — ६ करोडको पूरक बजेट स्वीकृत, पुँजीगत खर्च न्यून",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://gorkhapatraonline.com/news/234462",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-4ca84b1bb6e1dfd942",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ६ करोडको पूरक बजेट स्वीकृत, पुँजीगत खर्च न्यून",
+      "options": [
+        "अर्थतन्त्र तथा बजेट",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234462",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-4ca84b1bb6e1dfd942",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — ६ करोडको पूरक बजेट स्वीकृत, पुँजीगत खर्च न्यून",
+      "options": [
+        "Khabarhub",
+        "Nepal Samaya",
+        "गोरखापत्र दैनिक",
+        "NepalNews"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234462",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-1ee637530129b1ad73",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मोजाम्बिकमा चर्चमा आक्रमण, ३४ पुरुषको शव फेला",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615089/church-attack-in-mozambique-34-men-found-dead",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-1ee637530129b1ad73",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मोजाम्बिकमा चर्चमा आक्रमण, ३४ पुरुषको शव फेला",
+      "options": [
+        "Himal Press",
+        "Nepal Samaya",
+        "OnlineKhabar",
+        "Ratopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615089/church-attack-in-mozambique-34-men-found-dead",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-266bdaea9f30d4b306",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — रास्वपाको ‘हामी आउँदैछौँ : टोलटोलमा’ अभियान आजदेखि",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://khabarhub.com/2026/30/1063214/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-266bdaea9f30d4b306",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — रास्वपाको ‘हामी आउँदैछौँ : टोलटोलमा’ अभियान आजदेखि",
+      "options": [
+        "Khabarhub",
+        "Setopati",
+        "गोरखापत्र दैनिक",
+        "OnlineKhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2026/30/1063214/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-5ee78bf9a69c976ef7",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — पूर्वीनाकाबाट पाँच महिनामा सवा सात अर्बको अलैँची, चिया र अम्रिसो निर्यात",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalnews.com/2026/12/30/cardamom-tea-and-amriso-exported-from-the-eastern-border-in-five-months-worth-7-25-billion/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-5ee78bf9a69c976ef7",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पूर्वीनाकाबाट पाँच महिनामा सवा सात अर्बको अलैँची, चिया र अम्रिसो निर्यात",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "अर्थतन्त्र तथा बजेट",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2026/12/30/cardamom-tea-and-amriso-exported-from-the-eastern-border-in-five-months-worth-7-25-billion/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-5ee78bf9a69c976ef7",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — पूर्वीनाकाबाट पाँच महिनामा सवा सात अर्बको अलैँची, चिया र अम्रिसो निर्यात",
+      "options": [
+        "Himalkhabar",
+        "NepalNews",
+        "Himal Press",
+        "Ratopati"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/30/cardamom-tea-and-amriso-exported-from-the-eastern-border-in-five-months-worth-7-25-billion/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-ef537a6794664e9cc1",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — दुग्ध किसानको पसिनाको मूल्य ७३, उपभोक्ता मूल्य ११४ : ४१ रुपैयाँको ‘तर’ कसको ?",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087177/dairy-farmers-sweat-value-73-consumer-price-114-whose-but-of-41-rupees",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-ef537a6794664e9cc1",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — दुग्ध किसानको पसिनाको मूल्य ७३, उपभोक्ता मूल्य ११४ : ४१ रुपैयाँको ‘तर’ कसको ?",
+      "options": [
+        "Setopati",
+        "Himalkhabar",
+        "OnlineKhabar",
+        "NepalNews"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087177/dairy-farmers-sweat-value-73-consumer-price-114-whose-but-of-41-rupees",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-e38924f54c8fc960ad",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — विद्युत् विनिमय बजार स्थापनाका लागि ऊर्जा मन्त्रालयले अघि बढायो अध्ययन",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615088/ministry-of-energy-launches-study-to-establish-electricity-exchange-market",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-e38924f54c8fc960ad",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विद्युत् विनिमय बजार स्थापनाका लागि ऊर्जा मन्त्रालयले अघि बढायो अध्ययन",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "पूर्वाधार तथा यातायात",
+        "स्वास्थ्य"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615088/ministry-of-energy-launches-study-to-establish-electricity-exchange-market",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-e38924f54c8fc960ad",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — विद्युत् विनिमय बजार स्थापनाका लागि ऊर्जा मन्त्रालयले अघि बढायो अध्ययन",
+      "options": [
+        "Khabarhub",
+        "Himalkhabar",
+        "Himal Press",
+        "Ratopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615088/ministry-of-energy-launches-study-to-establish-electricity-exchange-market",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-5e4a22a66bb77a7137",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित कुमाल भाषा",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://gorkhapatraonline.com/news/234460",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-5e4a22a66bb77a7137",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित कुमाल भाषा",
+      "options": [
+        "Nepal Samaya",
+        "Himalkhabar",
+        "Ratopati",
+        "गोरखापत्र दैनिक"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234460",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-3af41ad7018123e21d",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — यस्तो छ आज सागसब्जी र फलफूलको थोक मूल्य",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087250/this-is-the-wholesale-price-of-vegetables-and-fruits-today-50",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-3af41ad7018123e21d",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — यस्तो छ आज सागसब्जी र फलफूलको थोक मूल्य",
+      "options": [
+        "Ratopati",
+        "Khabarhub",
+        "Himal Press",
+        "OnlineKhabar"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087250/this-is-the-wholesale-price-of-vegetables-and-fruits-today-50",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-9732d270b5e89fc8c9",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — एक सातादेखि बेपत्ता पुरुष कालीगण्डकीमा मृत फेला",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://gorkhapatraonline.com/news/234459",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-9732d270b5e89fc8c9",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — एक सातादेखि बेपत्ता पुरुष कालीगण्डकीमा मृत फेला",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Himalkhabar",
+        "Ratopati",
+        "Himal Press"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234459",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-1be5c085b41778ad7c",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — धुलिखेल–खावा सडकखण्ड आजदेखि खुला",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://khabarhub.com/2026/30/1063211/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-1be5c085b41778ad7c",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — धुलिखेल–खावा सडकखण्ड आजदेखि खुला",
+      "options": [
+        "शिक्षा",
+        "पूर्वाधार तथा यातायात",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://khabarhub.com/2026/30/1063211/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-1be5c085b41778ad7c",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — धुलिखेल–खावा सडकखण्ड आजदेखि खुला",
+      "options": [
+        "Himal Press",
+        "गोरखापत्र दैनिक",
+        "Khabarhub",
+        "NepalNews"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2026/30/1063211/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-694abbe7e375562e20",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — हिमपात र हिमपहिरोले उत्तर भारतमा जनजीवन प्रभावित, चम्बामा पाँच मजदुर बेपत्ता",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615087/snowfall-and-avalanches-disrupt-life-in-north-india-five-workers-missing-in-chamba",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-694abbe7e375562e20",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — हिमपात र हिमपहिरोले उत्तर भारतमा जनजीवन प्रभावित, चम्बामा पाँच मजदुर बेपत्ता",
+      "options": [
+        "वातावरण तथा विपद्",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615087/snowfall-and-avalanches-disrupt-life-in-north-india-five-workers-missing-in-chamba",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-694abbe7e375562e20",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — हिमपात र हिमपहिरोले उत्तर भारतमा जनजीवन प्रभावित, चम्बामा पाँच मजदुर बेपत्ता",
+      "options": [
+        "Ratopati",
+        "गोरखापत्र दैनिक",
+        "Setopati",
+        "Himalkhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615087/snowfall-and-avalanches-disrupt-life-in-north-india-five-workers-missing-in-chamba",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-6ddee1df52b8cf05a6",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — रास्वपाको ‘हामी आउँदैछौँः टोलटोलमा रास्वपा’ अभियान आजदेखि",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.setopati.com/politics/405982",
+      "news_source": "Setopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-6ddee1df52b8cf05a6",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — रास्वपाको ‘हामी आउँदैछौँः टोलटोलमा रास्वपा’ अभियान आजदेखि",
+      "options": [
+        "Himalkhabar",
+        "Khabarhub",
+        "NepalNews",
+        "Setopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Setopati हो।",
+      "source": "https://www.setopati.com/politics/405982",
+      "news_source": "Setopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-04ea17da4a4369479c",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — ‘हामी आउँदैछौं : टोलटोलमा रास्वपा’ अभियान आजदेखि",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087245/we-are-coming-rashtriya-swayamsevak-sangh-rss-in-toltol-campaign-starts-today",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-04ea17da4a4369479c",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — ‘हामी आउँदैछौं : टोलटोलमा रास्वपा’ अभियान आजदेखि",
+      "options": [
+        "OnlineKhabar",
+        "Himalkhabar",
+        "Ratopati",
+        "Nepal Samaya"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087245/we-are-coming-rashtriya-swayamsevak-sangh-rss-in-toltol-campaign-starts-today",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-aadafa50416c7ed1cc",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — बसोबास गरिरहेको स्थानबाटै व्यक्तिगत घटना दर्ता गर्न सकिने",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalnews.com/2026/12/30/personal-incidents-can-be-registered-from-the-place-of-residence/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-aadafa50416c7ed1cc",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — बसोबास गरिरहेको स्थानबाटै व्यक्तिगत घटना दर्ता गर्न सकिने",
+      "options": [
+        "NepalNews",
+        "Setopati",
+        "Himal Press",
+        "Himalkhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/30/personal-incidents-can-be-registered-from-the-place-of-residence/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-ba8ec17e376016e826",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अपाङ्गताका अदृश्य पीडा",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://gorkhapatraonline.com/news/234458",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-ba8ec17e376016e826",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अपाङ्गताका अदृश्य पीडा",
+      "options": [
+        "Himal Press",
+        "Ratopati",
+        "गोरखापत्र दैनिक",
+        "NepalNews"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234458",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-2acddf0c38fba1e348",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तमु ल्होसारले सांस्कृतिक विविधता र राष्ट्रिय एकता सुदृढ बनाओस् : सभापति थापा",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalsamaya.com/detail/148937",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-2acddf0c38fba1e348",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तमु ल्होसारले सांस्कृतिक विविधता र राष्ट्रिय एकता सुदृढ बनाओस् : सभापति थापा",
+      "options": [
+        "Himal Press",
+        "Nepal Samaya",
+        "Setopati",
+        "Himalkhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/148937",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-46568b2f2c612166c8",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तमु ल्होसारले राष्ट्रिय एकता बलियो बनाउँछ : प्रदेश प्रमुख देवकोटा",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615086/tamu-lhosar-strengthens-national-unity-provincial-chief-devkota",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-46568b2f2c612166c8",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तमु ल्होसारले राष्ट्रिय एकता बलियो बनाउँछ : प्रदेश प्रमुख देवकोटा",
+      "options": [
+        "Setopati",
+        "Ratopati",
+        "गोरखापत्र दैनिक",
+        "Himal Press"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615086/tamu-lhosar-strengthens-national-unity-provincial-chief-devkota",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-72892ebcc9e202c102",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तमू ल्होसारले राष्ट्रिय एकता र सद्भाव बलियो बनाउँछ : प्रधानमन्त्री शाह",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalsamaya.com/detail/148936",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-72892ebcc9e202c102",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तमू ल्होसारले राष्ट्रिय एकता र सद्भाव बलियो बनाउँछ : प्रधानमन्त्री शाह",
+      "options": [
+        "राजनीति तथा शासन",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalsamaya.com/detail/148936",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-72892ebcc9e202c102",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तमू ल्होसारले राष्ट्रिय एकता र सद्भाव बलियो बनाउँछ : प्रधानमन्त्री शाह",
+      "options": [
+        "Nepal Samaya",
+        "Himalkhabar",
+        "NepalNews",
+        "Ratopati"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/148936",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-4963f10db01570eb79",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — परम्परागत ज्ञानको संरक्षण तथा पुस्तान्तरण गर्न प्रधानमन्त्रीको जोड",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalnews.com/2026/12/30/prime-minister-stresses-preservation-and-transmission-of-traditional-knowledge/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-4963f10db01570eb79",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — परम्परागत ज्ञानको संरक्षण तथा पुस्तान्तरण गर्न प्रधानमन्त्रीको जोड",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2026/12/30/prime-minister-stresses-preservation-and-transmission-of-traditional-knowledge/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-4963f10db01570eb79",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — परम्परागत ज्ञानको संरक्षण तथा पुस्तान्तरण गर्न प्रधानमन्त्रीको जोड",
+      "options": [
+        "Himalkhabar",
+        "Ratopati",
+        "OnlineKhabar",
+        "NepalNews"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/30/prime-minister-stresses-preservation-and-transmission-of-traditional-knowledge/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-afe49f7512386a4de2",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तमु ल्होसारले राष्ट्रिय एकता, सद्भाव र समृद्धिको भावना बलियो बनाओस् : उपराष्ट्रपति यादव",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://gorkhapatraonline.com/news/234457",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-afe49f7512386a4de2",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तमु ल्होसारले राष्ट्रिय एकता, सद्भाव र समृद्धिको भावना बलियो बनाओस् : उपराष्ट्रपति यादव",
+      "options": [
+        "NepalNews",
+        "Himalkhabar",
+        "गोरखापत्र दैनिक",
+        "Nepal Samaya"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234457",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-59d475ba7436349c81",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — पर्यटन प्रवर्द्धन र राष्ट्रिय एकतामा जोड दिन सभामुख अर्यालको आग्रह",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615085/speaker-aryal-urges-to-promote-tourism-and-emphasize-national-unity",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-59d475ba7436349c81",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पर्यटन प्रवर्द्धन र राष्ट्रिय एकतामा जोड दिन सभामुख अर्यालको आग्रह",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "विज्ञान तथा प्रविधि"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615085/speaker-aryal-urges-to-promote-tourism-and-emphasize-national-unity",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-59d475ba7436349c81",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — पर्यटन प्रवर्द्धन र राष्ट्रिय एकतामा जोड दिन सभामुख अर्यालको आग्रह",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Himalkhabar",
+        "Ratopati",
+        "Khabarhub"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615085/speaker-aryal-urges-to-promote-tourism-and-emphasize-national-unity",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-0b4cdad6531b6eb689",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अन्तर्राष्ट्रिय मञ्चमा छायांकनकर्मी रूपेश थापालाई ‘बेस्ट म्युजिक भिडियो सिनेमाटोग्राफर’ अवार्ड",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalnews.com/2026/12/30/cinematographer-rupesh-thapa-wins-best-music-video-cinematographer-award-at-international-stage/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-0b4cdad6531b6eb689",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अन्तर्राष्ट्रिय मञ्चमा छायांकनकर्मी रूपेश थापालाई ‘बेस्ट म्युजिक भिडियो सिनेमाटोग्राफर’ अवार्ड",
+      "options": [
+        "Setopati",
+        "गोरखापत्र दैनिक",
+        "NepalNews",
+        "Nepal Samaya"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/30/cinematographer-rupesh-thapa-wins-best-music-video-cinematographer-award-at-international-stage/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-7f42a160012d576523",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — गेटा विश्वविद्यालयका उपकुलपतिले दिए राजीनामा",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615084/the-vice-chancellor-of-geta-university-has-resigned",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-7f42a160012d576523",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — गेटा विश्वविद्यालयका उपकुलपतिले दिए राजीनामा",
+      "options": [
+        "स्वास्थ्य",
+        "विज्ञान तथा प्रविधि",
+        "समाज तथा संस्कृति",
+        "शिक्षा"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615084/the-vice-chancellor-of-geta-university-has-resigned",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-7f42a160012d576523",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — गेटा विश्वविद्यालयका उपकुलपतिले दिए राजीनामा",
+      "options": [
+        "Himal Press",
+        "Setopati",
+        "Ratopati",
+        "OnlineKhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615084/the-vice-chancellor-of-geta-university-has-resigned",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-abf5b7c487e5fde4a4",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — १८ निर्माण व्यवसायी/आपूर्तिकर्ता कालोसूचीमा",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/18-construction-contractors-suppliers-blacklisted/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-abf5b7c487e5fde4a4",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — १८ निर्माण व्यवसायी/आपूर्तिकर्ता कालोसूचीमा",
+      "options": [
+        "Khabarhub",
+        "Himal Press",
+        "OnlineKhabar",
+        "Ratopati"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/18-construction-contractors-suppliers-blacklisted/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-30ff47a8bdb70995ce",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तीन तहका सरकारको अघिल्लो वर्षको खर्च साढे १८ खर्ब, सञ्चित कोष ३८ अर्बले घाटामा",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.setopati.com/kinmel/economy/405981",
+      "news_source": "Setopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-30ff47a8bdb70995ce",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तीन तहका सरकारको अघिल्लो वर्षको खर्च साढे १८ खर्ब, सञ्चित कोष ३८ अर्बले घाटामा",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.setopati.com/kinmel/economy/405981",
+      "news_source": "Setopati",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-30ff47a8bdb70995ce",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तीन तहका सरकारको अघिल्लो वर्षको खर्च साढे १८ खर्ब, सञ्चित कोष ३८ अर्बले घाटामा",
+      "options": [
+        "Himalkhabar",
+        "Setopati",
+        "Khabarhub",
+        "OnlineKhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Setopati हो।",
+      "source": "https://www.setopati.com/kinmel/economy/405981",
+      "news_source": "Setopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-ccb52562dcb6fac5ef",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मादीको सिक्लेसमा एकैपटक ४८ बाख्रा हराएपछि कृषक चिन्तित",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalnews.com/2026/12/30/farmers-worried-after-48-goats-disappear-in-madis-sickle-cell/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-ccb52562dcb6fac5ef",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मादीको सिक्लेसमा एकैपटक ४८ बाख्रा हराएपछि कृषक चिन्तित",
+      "options": [
+        "OnlineKhabar",
+        "NepalNews",
+        "Himal Press",
+        "Himalkhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/30/farmers-worried-after-48-goats-disappear-in-madis-sickle-cell/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-00e1ff9beb6673fca0",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — भारतले सफलतापूर्वक परीक्षण गर्‍यो पिनाकाको लामो दूरीसम्म मार हान्ने निर्देशित रकेट",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615083/india-successfully-test-fires-pinaka-long-range-guided-rocket",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-00e1ff9beb6673fca0",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — भारतले सफलतापूर्वक परीक्षण गर्‍यो पिनाकाको लामो दूरीसम्म मार हान्ने निर्देशित रकेट",
+      "options": [
+        "Khabarhub",
+        "NepalNews",
+        "गोरखापत्र दैनिक",
+        "Ratopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615083/india-successfully-test-fires-pinaka-long-range-guided-rocket",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-22703a76cc57d8df9d",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — क्युबामाथि अमेरिकी आक्रमणमा मार्को रुबियो र पिट हेगसेथको भूमिका के थियो ?",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615082/what-was-the-role-of-marco-rubio-and-pete-hegseth-in-the-us-invasion-of-cuba",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-22703a76cc57d8df9d",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — क्युबामाथि अमेरिकी आक्रमणमा मार्को रुबियो र पिट हेगसेथको भूमिका के थियो ?",
+      "options": [
+        "Himal Press",
+        "Ratopati",
+        "Nepal Samaya",
+        "Himalkhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615082/what-was-the-role-of-marco-rubio-and-pete-hegseth-in-the-us-invasion-of-cuba",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-c9a1b03752b0d51eff",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — क्रिसमसका बेला गुगलका दुई अत्याधुनिक एआई मोडलको कोड चोरी",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087208/code-for-two-of-googles-cutting-edge-ai-models-stolen-during-christmas",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-c9a1b03752b0d51eff",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — क्रिसमसका बेला गुगलका दुई अत्याधुनिक एआई मोडलको कोड चोरी",
+      "options": [
+        "NepalNews",
+        "Himalkhabar",
+        "OnlineKhabar",
+        "Himal Press"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087208/code-for-two-of-googles-cutting-edge-ai-models-stolen-during-christmas",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-fbbf43ddb9c61cf34a",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — विपद्बारे अध्ययन गर्न गठित संसदीय समितिको बैठक आज बस्दै",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalsamaya.com/detail/148935",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-fbbf43ddb9c61cf34a",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विपद्बारे अध्ययन गर्न गठित संसदीय समितिको बैठक आज बस्दै",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "वातावरण तथा विपद्",
+        "स्वास्थ्य"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalsamaya.com/detail/148935",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-fbbf43ddb9c61cf34a",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — विपद्बारे अध्ययन गर्न गठित संसदीय समितिको बैठक आज बस्दै",
+      "options": [
+        "Ratopati",
+        "Setopati",
+        "Nepal Samaya",
+        "Khabarhub"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/148935",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-646f56a8d3357118eb",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — दोस्रो राष्ट्रिय च्याउ दिवस मनाइँदै",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/second-national-mushroom-day-celebrated/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-646f56a8d3357118eb",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — दोस्रो राष्ट्रिय च्याउ दिवस मनाइँदै",
+      "options": [
+        "Setopati",
+        "गोरखापत्र दैनिक",
+        "NepalNews",
+        "Himal Press"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/second-national-mushroom-day-celebrated/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-3006740dabb2ed41c5",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — चकलेटमा हिमाल र जलवायुको सन्देश : विश्वमञ्चमा चम्किए सेफ नारायण श्रेष्ठ",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://khabarhub.com/2026/30/1063207/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-3006740dabb2ed41c5",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — चकलेटमा हिमाल र जलवायुको सन्देश : विश्वमञ्चमा चम्किए सेफ नारायण श्रेष्ठ",
+      "options": [
+        "शिक्षा",
+        "वातावरण तथा विपद्",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://khabarhub.com/2026/30/1063207/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-3006740dabb2ed41c5",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — चकलेटमा हिमाल र जलवायुको सन्देश : विश्वमञ्चमा चम्किए सेफ नारायण श्रेष्ठ",
+      "options": [
+        "Khabarhub",
+        "Nepal Samaya",
+        "गोरखापत्र दैनिक",
+        "Setopati"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2026/30/1063207/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-311ab63daf45e8d367",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — क्युबाका राष्ट्रपतिलाई पुटिनको फोन",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.setopati.com/social/405980",
+      "news_source": "Setopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-311ab63daf45e8d367",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — क्युबाका राष्ट्रपतिलाई पुटिनको फोन",
+      "options": [
+        "Himal Press",
+        "गोरखापत्र दैनिक",
+        "Setopati",
+        "Khabarhub"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Setopati हो।",
+      "source": "https://www.setopati.com/social/405980",
+      "news_source": "Setopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-ecc2db5e84035aa4ad",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — प्रधानमन्त्री बालेनले पनि दिए तमु ल्होसारको शुभकामना",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/prime-minister-balen-also-extended-best-wishes/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-ecc2db5e84035aa4ad",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — प्रधानमन्त्री बालेनले पनि दिए तमु ल्होसारको शुभकामना",
+      "options": [
+        "राजनीति तथा शासन",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/30/prime-minister-balen-also-extended-best-wishes/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-ecc2db5e84035aa4ad",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — प्रधानमन्त्री बालेनले पनि दिए तमु ल्होसारको शुभकामना",
+      "options": [
+        "Khabarhub",
+        "Himal Press",
+        "Himalkhabar",
+        "OnlineKhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/prime-minister-balen-also-extended-best-wishes/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-2b77288b0784360a15",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — रास्वपाकाे ‘हामी आउँदैछौँ टोलटोलमा’ अभियान आजदेखि",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615081/rashtriya-swayamsevak-sangh-rsss-we-are-coming-to-the-neighborhoods-campaign-begins-today",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-2b77288b0784360a15",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — रास्वपाकाे ‘हामी आउँदैछौँ टोलटोलमा’ अभियान आजदेखि",
+      "options": [
+        "Khabarhub",
+        "NepalNews",
+        "Ratopati",
+        "Himal Press"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615081/rashtriya-swayamsevak-sangh-rsss-we-are-coming-to-the-neighborhoods-campaign-begins-today",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-b02539f9012d826448",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आजदेखि खुल्यो धुलिखेल–खावा सडक",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/dhulikhel-khawa-road-opens-today/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-b02539f9012d826448",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — आजदेखि खुल्यो धुलिखेल–खावा सडक",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "पूर्वाधार तथा यातायात",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/30/dhulikhel-khawa-road-opens-today/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-b02539f9012d826448",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आजदेखि खुल्यो धुलिखेल–खावा सडक",
+      "options": [
+        "OnlineKhabar",
+        "Himal Press",
+        "गोरखापत्र दैनिक",
+        "Nepal Samaya"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/dhulikhel-khawa-road-opens-today/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-83d1097416c7122285",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — कालोसूचीमा परे १८ निर्माण व्यवसायी र सप्लायर्स",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087199/18-construction-entrepreneurs-and-suppliers-blacklisted",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-83d1097416c7122285",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — कालोसूचीमा परे १८ निर्माण व्यवसायी र सप्लायर्स",
+      "options": [
+        "Ratopati",
+        "Himal Press",
+        "Nepal Samaya",
+        "OnlineKhabar"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087199/18-construction-entrepreneurs-and-suppliers-blacklisted",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-e06cff418019548105",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — यसवर्षको पहिलो हिमपातले खुसी भए जुम्ली किसान",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/jumli-farmers-happy-first-snowfall-year/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-e06cff418019548105",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — यसवर्षको पहिलो हिमपातले खुसी भए जुम्ली किसान",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "वातावरण तथा विपद्",
+        "स्वास्थ्य"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/30/jumli-farmers-happy-first-snowfall-year/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-e06cff418019548105",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — यसवर्षको पहिलो हिमपातले खुसी भए जुम्ली किसान",
+      "options": [
+        "Himalkhabar",
+        "NepalNews",
+        "Nepal Samaya",
+        "Himal Press"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/jumli-farmers-happy-first-snowfall-year/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-49db279e1efd6a5f6b",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तमु ल्होसारले सांस्कृतिक जागरण र सामाजिक रूपान्तरणमा प्रेरणा देओस् : उपराष्ट्रपति यादव",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalsamaya.com/detail/148934",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-49db279e1efd6a5f6b",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तमु ल्होसारले सांस्कृतिक जागरण र सामाजिक रूपान्तरणमा प्रेरणा देओस् : उपराष्ट्रपति यादव",
+      "options": [
+        "Nepal Samaya",
+        "Ratopati",
+        "Setopati",
+        "NepalNews"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/148934",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-11e8d894a9fbc9b928",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — जुम्लामा हिमपात, किसानलाई राहत",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615080/snowfall-in-jumla-relief-for-farmers",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-11e8d894a9fbc9b928",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जुम्लामा हिमपात, किसानलाई राहत",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "वातावरण तथा विपद्",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615080/snowfall-in-jumla-relief-for-farmers",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-11e8d894a9fbc9b928",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — जुम्लामा हिमपात, किसानलाई राहत",
+      "options": [
+        "Ratopati",
+        "Himalkhabar",
+        "NepalNews",
+        "Khabarhub"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615080/snowfall-in-jumla-relief-for-farmers",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-82b70eaf048a6fc71d",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तमु ल्होसार मौलिक संस्कृति र पहिचानसँग जोडिएको पर्व होः राष्ट्रपति पौडेल",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalsamaya.com/detail/148933",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-82b70eaf048a6fc71d",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तमु ल्होसार मौलिक संस्कृति र पहिचानसँग जोडिएको पर्व होः राष्ट्रपति पौडेल",
+      "options": [
+        "स्वास्थ्य",
+        "विज्ञान तथा प्रविधि",
+        "समाज तथा संस्कृति",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalsamaya.com/detail/148933",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-82b70eaf048a6fc71d",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तमु ल्होसार मौलिक संस्कृति र पहिचानसँग जोडिएको पर्व होः राष्ट्रपति पौडेल",
+      "options": [
+        "Himal Press",
+        "Khabarhub",
+        "गोरखापत्र दैनिक",
+        "Nepal Samaya"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/148933",
+      "news_source": "Nepal Samaya",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-9a3279d2a8640f3790",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — जय ट्रफी : आर्मी जितनजिक, एपीएफले सुदूरपश्चिमलाई दियो २२८ रनको लक्ष्य",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://khabarhub.com/2026/30/1063202/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-9a3279d2a8640f3790",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — जय ट्रफी : आर्मी जितनजिक, एपीएफले सुदूरपश्चिमलाई दियो २२८ रनको लक्ष्य",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Himalkhabar",
+        "Setopati",
+        "Khabarhub"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2026/30/1063202/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-6e11fb9255c571ae8a",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — परम्परागत ज्ञानको संरक्षण तथा पुस्तान्तरण गर्नुपर्नेमा प्रधानमन्त्रीकाे जोड",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615079/prime-minister-emphasizes-the-need-to-preserve-and-pass-on-traditional-knowledge",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-6e11fb9255c571ae8a",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — परम्परागत ज्ञानको संरक्षण तथा पुस्तान्तरण गर्नुपर्नेमा प्रधानमन्त्रीकाे जोड",
       "options": [
         "स्वास्थ्य",
         "समाज तथा संस्कृति",
@@ -89725,16 +92158,566 @@
       ],
       "answer": 3,
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalsamaya.com/detail/148928",
-      "news_source": "Nepal Samaya",
-      "news_date": "2026-12-29",
+      "source": "https://www.ratopati.com/story/615079/prime-minister-emphasizes-the-need-to-preserve-and-pass-on-traditional-knowledge",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30",
       "question_basis": "headline_keyword_classification"
     },
     {
-      "id": "news-topic-52a56458d6a9043543",
+      "id": "news-source-6e11fb9255c571ae8a",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — परम्परागत ज्ञानको संरक्षण तथा पुस्तान्तरण गर्नुपर्नेमा प्रधानमन्त्रीकाे जोड",
+      "options": [
+        "Setopati",
+        "Himalkhabar",
+        "Ratopati",
+        "Nepal Samaya"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615079/prime-minister-emphasizes-the-need-to-preserve-and-pass-on-traditional-knowledge",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-fd586277fb168d0db1",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मानसिक स्वास्थ्य : निको भएर काममा फर्किन्छन्, तर कानुनले पत्याउँदैन",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087193/mental-health-they-recover-and-return-to-work-but-the-law-doesnt-believe-them",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-fd586277fb168d0db1",
       "topic": "समाचार विषय पहिचान",
       "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अपाङ्गता भएका व्यक्तिलाई सार्वजनिक यातायातमा सहुलियत दिन माग",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मानसिक स्वास्थ्य : निको भएर काममा फर्किन्छन्, तर कानुनले पत्याउँदैन",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "विज्ञान तथा प्रविधि",
+        "स्वास्थ्य"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087193/mental-health-they-recover-and-return-to-work-but-the-law-doesnt-believe-them",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-fd586277fb168d0db1",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मानसिक स्वास्थ्य : निको भएर काममा फर्किन्छन्, तर कानुनले पत्याउँदैन",
+      "options": [
+        "Setopati",
+        "OnlineKhabar",
+        "Himalkhabar",
+        "Nepal Samaya"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087193/mental-health-they-recover-and-return-to-work-but-the-law-doesnt-believe-them",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-a89b271c6f74742a79",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — झोला बुन्ने सीपले बेनीका महिला आत्मनिर्भर, मासिक लाखौँको कारोबार",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalnews.com/2026/12/30/women-of-beni-become-self-reliant-with-bag-weaving-skills-monthly-turnover-worth-lakhs/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-a89b271c6f74742a79",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — झोला बुन्ने सीपले बेनीका महिला आत्मनिर्भर, मासिक लाखौँको कारोबार",
+      "options": [
+        "Ratopati",
+        "Nepal Samaya",
+        "NepalNews",
+        "Himal Press"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/30/women-of-beni-become-self-reliant-with-bag-weaving-skills-monthly-turnover-worth-lakhs/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-ff58ea7bc22cbf62b7",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — पूर्वीनाकाबाट सात अर्बको अलैँची, चिया र अम्रिसो निर्यात",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615078/cardamom-tea-and-amriso-worth-rs-7-billion-exported-from-eastern-border",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-ff58ea7bc22cbf62b7",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पूर्वीनाकाबाट सात अर्बको अलैँची, चिया र अम्रिसो निर्यात",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "अर्थतन्त्र तथा बजेट",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615078/cardamom-tea-and-amriso-worth-rs-7-billion-exported-from-eastern-border",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-ff58ea7bc22cbf62b7",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — पूर्वीनाकाबाट सात अर्बको अलैँची, चिया र अम्रिसो निर्यात",
+      "options": [
+        "Ratopati",
+        "Setopati",
+        "गोरखापत्र दैनिक",
+        "Himal Press"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615078/cardamom-tea-and-amriso-worth-rs-7-billion-exported-from-eastern-border",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-723462fac4e672e7c7",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — धुलिखेल-खावा सडकखण्ड आजदेखि खुल्ने",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalnews.com/2026/12/30/dhulikhel-khawa-road-section-to-open-from-today/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-723462fac4e672e7c7",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — धुलिखेल-खावा सडकखण्ड आजदेखि खुल्ने",
+      "options": [
+        "समाज तथा संस्कृति",
+        "पूर्वाधार तथा यातायात",
+        "शिक्षा",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2026/12/30/dhulikhel-khawa-road-section-to-open-from-today/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-723462fac4e672e7c7",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — धुलिखेल-खावा सडकखण्ड आजदेखि खुल्ने",
+      "options": [
+        "NepalNews",
+        "Nepal Samaya",
+        "Ratopati",
+        "Khabarhub"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/30/dhulikhel-khawa-road-section-to-open-from-today/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-14d13e02c6acd231fb",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — रास्वपाले गठन गर्‍यो स्थानीय निर्वाचनका लागि सात उपसमिति गठन, कुनमा को?",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/rashtriya-swayamsevak-sangh-rss-formed-seven-subcommittees/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-14d13e02c6acd231fb",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — रास्वपाले गठन गर्‍यो स्थानीय निर्वाचनका लागि सात उपसमिति गठन, कुनमा को?",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/30/rashtriya-swayamsevak-sangh-rss-formed-seven-subcommittees/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-14d13e02c6acd231fb",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — रास्वपाले गठन गर्‍यो स्थानीय निर्वाचनका लागि सात उपसमिति गठन, कुनमा को?",
+      "options": [
+        "Khabarhub",
+        "Setopati",
+        "OnlineKhabar",
+        "Himal Press"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/rashtriya-swayamsevak-sangh-rss-formed-seven-subcommittees/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-29b5e5c9b791088a53",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — यमनमा साउदी हवाई आक्रमणमा ३५ जनाको मृत्यु, १२ घाइते",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615077/saudi-airstrikes-in-yemen-kill-35-injure-12",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-29b5e5c9b791088a53",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — यमनमा साउदी हवाई आक्रमणमा ३५ जनाको मृत्यु, १२ घाइते",
+      "options": [
+        "OnlineKhabar",
+        "NepalNews",
+        "Setopati",
+        "Ratopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615077/saudi-airstrikes-in-yemen-kill-35-injure-12",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-3b4a7be49c9de3730c",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — ५ महिनामा ७ अर्ब ४५ करोडको अलैँची, चिया र अम्रिसो निर्यात",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/cardamom-tea-amrissa-exports-worth-rs-7/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-3b4a7be49c9de3730c",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ५ महिनामा ७ अर्ब ४५ करोडको अलैँची, चिया र अम्रिसो निर्यात",
+      "options": [
+        "अर्थतन्त्र तथा बजेट",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/30/cardamom-tea-amrissa-exports-worth-rs-7/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-3b4a7be49c9de3730c",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — ५ महिनामा ७ अर्ब ४५ करोडको अलैँची, चिया र अम्रिसो निर्यात",
+      "options": [
+        "Himalkhabar",
+        "NepalNews",
+        "Himal Press",
+        "Khabarhub"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/cardamom-tea-amrissa-exports-worth-rs-7/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-39630e6163813669f6",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — क्युबामाथि अमेरिकी आक्रमणको चीन र रुसद्वारा निन्दा, सुरक्षा परिषद्को आपत्कालीन बैठकमा एक्लियो अमेरिका",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615076/china-and-russia-condemn-us-attack-on-cuba-us-alone-in-emergency-security-council-meeting",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-39630e6163813669f6",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — क्युबामाथि अमेरिकी आक्रमणको चीन र रुसद्वारा निन्दा, सुरक्षा परिषद्को आपत्कालीन बैठकमा एक्लियो अमेरिका",
+      "options": [
+        "Khabarhub",
+        "Nepal Samaya",
+        "Ratopati",
+        "NepalNews"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615076/china-and-russia-condemn-us-attack-on-cuba-us-alone-in-emergency-security-council-meeting",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-64af883319140d85ee",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — जनप्रतिनिधिविहीन पाथेकाको काम नगरप्रमुखको सिफारिसमा गर्न गृह मन्त्रालयको निर्देशन",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalnews.com/2026/12/30/ministry-of-home-affairs-directs-that-the-work-of-patheka-who-is-without-public-representatives-should-be-done-on-the-recommendation-of-the-mayor/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-64af883319140d85ee",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — जनप्रतिनिधिविहीन पाथेकाको काम नगरप्रमुखको सिफारिसमा गर्न गृह मन्त्रालयको निर्देशन",
+      "options": [
+        "OnlineKhabar",
+        "Nepal Samaya",
+        "NepalNews",
+        "Himal Press"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/30/ministry-of-home-affairs-directs-that-the-work-of-patheka-who-is-without-public-representatives-should-be-done-on-the-recommendation-of-the-mayor/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-88a1ccfbd81f346d64",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सन्दीप लामिछानेको प्रष्टीकरण : नायिका सनिशा भट्टराईसँग कुनै सम्बन्ध छैन, हल्ला निराधार",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/sandeep-lamichhane-clarifies-no-relationship-actress-sanisha/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-88a1ccfbd81f346d64",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सन्दीप लामिछानेको प्रष्टीकरण : नायिका सनिशा भट्टराईसँग कुनै सम्बन्ध छैन, हल्ला निराधार",
+      "options": [
+        "Nepal Samaya",
+        "OnlineKhabar",
+        "Khabarhub",
+        "Himal Press"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/sandeep-lamichhane-clarifies-no-relationship-actress-sanisha/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-aa2538cf4bfceabe99",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — धुलिखेल–खावा सडक आजदेखि खुला, बिहान ६ देखि साँझ ६ बजेसम्म आवागमन",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087178/dhulikhel-khawa-road-open-from-today-traffic-from-6-am-to-6-pm",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-aa2538cf4bfceabe99",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — धुलिखेल–खावा सडक आजदेखि खुला, बिहान ६ देखि साँझ ६ बजेसम्म आवागमन",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "पूर्वाधार तथा यातायात",
+        "स्वास्थ्य"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087178/dhulikhel-khawa-road-open-from-today-traffic-from-6-am-to-6-pm",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-aa2538cf4bfceabe99",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — धुलिखेल–खावा सडक आजदेखि खुला, बिहान ६ देखि साँझ ६ बजेसम्म आवागमन",
+      "options": [
+        "Himal Press",
+        "Ratopati",
+        "Khabarhub",
+        "OnlineKhabar"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087178/dhulikhel-khawa-road-open-from-today-traffic-from-6-am-to-6-pm",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-6f466b4a8c2f9ac396",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — म्याग्दीमा धानको उत्पादन बढ्यो, कोदो यथावत्",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalnews.com/2026/12/30/rice-production-increases-in-myagdi-millet-remains-unchanged/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-6f466b4a8c2f9ac396",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — म्याग्दीमा धानको उत्पादन बढ्यो, कोदो यथावत्",
+      "options": [
+        "OnlineKhabar",
+        "NepalNews",
+        "Himal Press",
+        "Khabarhub"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/30/rice-production-increases-in-myagdi-millet-remains-unchanged/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-ee8acf0d26d82e6bea",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — धुलिखेल–खावा सडकखण्ड आजदेखि खुला",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615075/dhulikhel-khawa-road-section-to-open-from-today",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-ee8acf0d26d82e6bea",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — धुलिखेल–खावा सडकखण्ड आजदेखि खुला",
       "options": [
         "स्वास्थ्य",
         "शिक्षा",
@@ -89743,64 +92726,1239 @@
       ],
       "answer": 3,
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/234423",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2026-12-29",
+      "source": "https://www.ratopati.com/story/615075/dhulikhel-khawa-road-section-to-open-from-today",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30",
       "question_basis": "headline_keyword_classification"
     },
     {
-      "id": "news-topic-a2b489a6f307295e7c",
+      "id": "news-source-ee8acf0d26d82e6bea",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — धुलिखेल–खावा सडकखण्ड आजदेखि खुला",
+      "options": [
+        "NepalNews",
+        "OnlineKhabar",
+        "Himal Press",
+        "Ratopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615075/dhulikhel-khawa-road-section-to-open-from-today",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-d2eba3ef21b536e02d",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आज गुरुङ समुदायले ‘तमु ल्होसार’ पर्व मनाउँदै",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalnews.com/2026/12/30/gurung-community-celebrating-tamu-lhosar-festival-today/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-d2eba3ef21b536e02d",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आज गुरुङ समुदायले ‘तमु ल्होसार’ पर्व मनाउँदै",
+      "options": [
+        "Himalkhabar",
+        "Nepal Samaya",
+        "Setopati",
+        "NepalNews"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/30/gurung-community-celebrating-tamu-lhosar-festival-today/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-9d451d245c7b9bb8bc",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — बुबाआमा नर्स देख्न चाहन्थे, उनी गायनमा चम्किइन्",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615074/parents-wanted-to-see-a-nurse-she-excelled-in-singing",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-9d451d245c7b9bb8bc",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — बुबाआमा नर्स देख्न चाहन्थे, उनी गायनमा चम्किइन्",
+      "options": [
+        "NepalNews",
+        "Himal Press",
+        "Ratopati",
+        "Nepal Samaya"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615074/parents-wanted-to-see-a-nurse-she-excelled-in-singing",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-ef2d156576ff09e7e9",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — रसुवा बाढीपछि अवरुद्ध जलविद्युत् आयोजनाको उत्पादन अनिश्चित",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.himalkhabar.com/145056",
+      "news_source": "Himalkhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-ef2d156576ff09e7e9",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — रसुवा बाढीपछि अवरुद्ध जलविद्युत् आयोजनाको उत्पादन अनिश्चित",
+      "options": [
+        "Ratopati",
+        "Setopati",
+        "Himalkhabar",
+        "Nepal Samaya"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Himalkhabar हो।",
+      "source": "https://www.himalkhabar.com/145056",
+      "news_source": "Himalkhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-b0f60a42927125182e",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — झोला बुन्ने सीपले बेनीका महिला आत्मनिर्भर, मासिक लाखौँको कारोबार",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://khabarhub.com/2026/30/1063199/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-b0f60a42927125182e",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — झोला बुन्ने सीपले बेनीका महिला आत्मनिर्भर, मासिक लाखौँको कारोबार",
+      "options": [
+        "Khabarhub",
+        "OnlineKhabar",
+        "Setopati",
+        "Ratopati"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2026/30/1063199/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-eb4294a03c633709c1",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तमु ल्होसार मौलिक संस्कृति र पहिचानसँग जोडिएको पर्व : राष्ट्रपति",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalnews.com/2026/12/30/tamu-lhosar-is-a-festival-linked-to-indigenous-culture-and-identity-president/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-eb4294a03c633709c1",
       "topic": "समाचार विषय पहिचान",
       "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — प्राङ्गारिक तथा जैविक मलमा ५० प्रतिशत अनुदान दिने सरकारको निर्णय [भिडियो]",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तमु ल्होसार मौलिक संस्कृति र पहिचानसँग जोडिएको पर्व : राष्ट्रपति",
       "options": [
-        "राजनीति तथा शासन",
-        "शिक्षा",
+        "समाज तथा संस्कृति",
         "स्वास्थ्य",
-        "समाज तथा संस्कृति"
+        "विज्ञान तथा प्रविधि",
+        "शिक्षा"
       ],
       "answer": 0,
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalsamaya.com/detail/148925",
-      "news_source": "Nepal Samaya",
-      "news_date": "2026-12-29",
+      "source": "https://nepalnews.com/2026/12/30/tamu-lhosar-is-a-festival-linked-to-indigenous-culture-and-identity-president/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30",
       "question_basis": "headline_keyword_classification"
     },
     {
-      "id": "news-topic-62828f3bbebd2c116a",
-      "topic": "समाचार विषय पहिचान",
+      "id": "news-source-eb4294a03c633709c1",
+      "topic": "समाचार स्रोत",
       "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — लगानीकर्ताको मनोबल बढाउन नेप्सेले कुनै कसर बाँकी राख्दैन : सीईओ सुवेदी [भिडियो]",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तमु ल्होसार मौलिक संस्कृति र पहिचानसँग जोडिएको पर्व : राष्ट्रपति",
       "options": [
-        "समाज तथा संस्कृति",
-        "अर्थतन्त्र तथा बजेट",
-        "शिक्षा",
-        "स्वास्थ्य"
+        "OnlineKhabar",
+        "Khabarhub",
+        "NepalNews",
+        "Ratopati"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/30/tamu-lhosar-is-a-festival-linked-to-indigenous-culture-and-identity-president/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-addde20a9c77db0719",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://nepalnews.com/2026/12/30/this-is-the-foreign-currency-exchange-rate-for-today/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-addde20a9c77db0719",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "options": [
+        "Ratopati",
+        "Himalkhabar",
+        "NepalNews",
+        "OnlineKhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2026/12/30/this-is-the-foreign-currency-exchange-rate-for-today/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-cedf9a8e5c7f2dffac",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — चरनमा गएका ४८ वटा बाख्रा एकैपटक हराए, चिन्तिति छन् भीमबहादुर",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/48-goats-went-pasture-disappear-once-bhim/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-cedf9a8e5c7f2dffac",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — चरनमा गएका ४८ वटा बाख्रा एकैपटक हराए, चिन्तिति छन् भीमबहादुर",
+      "options": [
+        "Nepal Samaya",
+        "Setopati",
+        "NepalNews",
+        "Himal Press"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/48-goats-went-pasture-disappear-once-bhim/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-af70f6eff3e86a3ea9",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — काठमाडौँको सामाखुसीलाई ‘वीरेन्द्र चोक’ घोषणा गरेपछि लफडा",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/clashes-erupt-after-kathmandus-samakhusi-area-declared/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-af70f6eff3e86a3ea9",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — काठमाडौँको सामाखुसीलाई ‘वीरेन्द्र चोक’ घोषणा गरेपछि लफडा",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Himalkhabar",
+        "Khabarhub",
+        "Himal Press"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/clashes-erupt-after-kathmandus-samakhusi-area-declared/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-0073bc0c2d146431d6",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — क्यन्डिडेट क्लबलाई सुझाव : लोकप्रिय अनुहार होइन, परिणाम दिने नेता छानौं",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
       ],
       "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2086772/suggestion-to-candidate-club-lets-choose-a-leader-who-delivers-results-not-a-popular-face",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-0073bc0c2d146431d6",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — क्यन्डिडेट क्लबलाई सुझाव : लोकप्रिय अनुहार होइन, परिणाम दिने नेता छानौं",
+      "options": [
+        "Nepal Samaya",
+        "Himal Press",
+        "OnlineKhabar",
+        "Ratopati"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2086772/suggestion-to-candidate-club-lets-choose-a-leader-who-delivers-results-not-a-popular-face",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-54eeb434c0279db76c",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तुम ल्होसारमा उपराष्ट्रपतिको शुभकामना, भने : प्रत्येक समुदायको मौलिकता हाम्रो साझा सम्पत्ति",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/vice-president-extends-best-wishes-tum-lhosar/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-54eeb434c0279db76c",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तुम ल्होसारमा उपराष्ट्रपतिको शुभकामना, भने : प्रत्येक समुदायको मौलिकता हाम्रो साझा सम्पत्ति",
+      "options": [
+        "Himalkhabar",
+        "Himal Press",
+        "गोरखापत्र दैनिक",
+        "Khabarhub"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/vice-president-extends-best-wishes-tum-lhosar/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-552b8af558cbe6f9d3",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तमु ल्होसार मौलिक संस्कृति र पहिचानसँग जोडिएको पर्व : राष्ट्रपति",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://khabarhub.com/2026/30/1063197/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-552b8af558cbe6f9d3",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तमु ल्होसार मौलिक संस्कृति र पहिचानसँग जोडिएको पर्व : राष्ट्रपति",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "विज्ञान तथा प्रविधि",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalsamaya.com/detail/148924",
-      "news_source": "Nepal Samaya",
-      "news_date": "2026-12-29",
+      "source": "https://khabarhub.com/2026/30/1063197/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30",
       "question_basis": "headline_keyword_classification"
     },
     {
-      "id": "news-topic-4ed969c705e0c9090e",
+      "id": "news-source-552b8af558cbe6f9d3",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तमु ल्होसार मौलिक संस्कृति र पहिचानसँग जोडिएको पर्व : राष्ट्रपति",
+      "options": [
+        "Setopati",
+        "Ratopati",
+        "Himal Press",
+        "Khabarhub"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2026/30/1063197/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-ec76f901781de68c00",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — रूपन्देहीमा भन्सार छलीका सामान बरामद",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/customs-evasion-goods-seized-rupandehi/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-ec76f901781de68c00",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — रूपन्देहीमा भन्सार छलीका सामान बरामद",
+      "options": [
+        "Himal Press",
+        "Setopati",
+        "Himalkhabar",
+        "Ratopati"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/customs-evasion-goods-seized-rupandehi/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-0ec5a484f3061af807",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — घट्यो काठमाडौँको तापक्रम, बढ्यो चिसो",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/temperatures-kathmandu-drop-colder-weather-sets/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-0ec5a484f3061af807",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — घट्यो काठमाडौँको तापक्रम, बढ्यो चिसो",
+      "options": [
+        "Himal Press",
+        "Setopati",
+        "Khabarhub",
+        "OnlineKhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/temperatures-kathmandu-drop-colder-weather-sets/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-2cc450f6314a94abbd",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मादीको सिक्लेसमा एकैपटक ४८ बाख्रा हराएपछि कृषक चिन्तित",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615073/farmers-worried-after-48-goats-disappear-in-madis-sickle-cell",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-2cc450f6314a94abbd",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मादीको सिक्लेसमा एकैपटक ४८ बाख्रा हराएपछि कृषक चिन्तित",
+      "options": [
+        "Ratopati",
+        "Nepal Samaya",
+        "Khabarhub",
+        "OnlineKhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615073/farmers-worried-after-48-goats-disappear-in-madis-sickle-cell",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-85f47b43a43b529860",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — हेटौंडा–काठमाडौँ जोड्ने विपद् प्रभावित सडकको पुनर्निर्माण सुरु",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615072/reconstruction-of-disaster-hit-road-connecting-hetauda-kathmandu-begins",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-85f47b43a43b529860",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — हेटौंडा–काठमाडौँ जोड्ने विपद् प्रभावित सडकको पुनर्निर्माण सुरु",
+      "options": [
+        "OnlineKhabar",
+        "गोरखापत्र दैनिक",
+        "NepalNews",
+        "Ratopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615072/reconstruction-of-disaster-hit-road-connecting-hetauda-kathmandu-begins",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-a8a42e4624e318c219",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — गरिब जनता चिसो भुइँमा सुत्ने, सांसदलाई बेडजस्ता कुर्सी : हर्क साम्पाङ",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087173/poor-people-sleep-on-the-floor-mps-get-chairs-like-beds-hark-sampang",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-a8a42e4624e318c219",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — गरिब जनता चिसो भुइँमा सुत्ने, सांसदलाई बेडजस्ता कुर्सी : हर्क साम्पाङ",
+      "options": [
+        "Himal Press",
+        "गोरखापत्र दैनिक",
+        "OnlineKhabar",
+        "NepalNews"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087173/poor-people-sleep-on-the-floor-mps-get-chairs-like-beds-hark-sampang",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-3103a63411ed541458",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — ‘सांस्कृतिक धरोहरको संरक्षण सम्पूर्ण नेपालीको साझा जिम्मेवारी’",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://khabarhub.com/2026/30/1063195/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-3103a63411ed541458",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — ‘सांस्कृतिक धरोहरको संरक्षण सम्पूर्ण नेपालीको साझा जिम्मेवारी’",
+      "options": [
+        "Himal Press",
+        "Ratopati",
+        "Nepal Samaya",
+        "Khabarhub"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2026/30/1063195/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-8dfc29444cae9af188",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तमु ल्होसार मौलिक संस्कृति र पहिचानसँग जोडिएको पर्व होः राष्ट्रपति पौडेल",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615071/tamu-lhosar-is-a-festival-linked-to-original-culture-and-identity-president-poudel",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-8dfc29444cae9af188",
       "topic": "समाचार विषय पहिचान",
       "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — राष्ट्रिय सेवा दलबाट ५३१ विद्यार्थी दीक्षित",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तमु ल्होसार मौलिक संस्कृति र पहिचानसँग जोडिएको पर्व होः राष्ट्रपति पौडेल",
       "options": [
         "विज्ञान तथा प्रविधि",
-        "स्वास्थ्य",
         "शिक्षा",
-        "समाज तथा संस्कृति"
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
       ],
       "answer": 2,
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/29/531-students-graduate-from-national-service-party/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-29",
+      "source": "https://www.ratopati.com/story/615071/tamu-lhosar-is-a-festival-linked-to-original-culture-and-identity-president-poudel",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30",
       "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-8dfc29444cae9af188",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तमु ल्होसार मौलिक संस्कृति र पहिचानसँग जोडिएको पर्व होः राष्ट्रपति पौडेल",
+      "options": [
+        "Ratopati",
+        "OnlineKhabar",
+        "Himal Press",
+        "NepalNews"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615071/tamu-lhosar-is-a-festival-linked-to-original-culture-and-identity-president-poudel",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-08feca1f61684657c9",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मुलुकको सुन्दरता विविधको सहअस्तित्वमा निहित छः उपराष्ट्रपति",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615070/the-beauty-of-the-country-lies-in-the-coexistence-of-diversity-vice-president",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-08feca1f61684657c9",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मुलुकको सुन्दरता विविधको सहअस्तित्वमा निहित छः उपराष्ट्रपति",
+      "options": [
+        "Khabarhub",
+        "Nepal Samaya",
+        "Ratopati",
+        "OnlineKhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615070/the-beauty-of-the-country-lies-in-the-coexistence-of-diversity-vice-president",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-c19f65a67d12d6d8bd",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तमु ल्होसारमा राष्ट्रपतिले दिए शुभकामना",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/president-extends-best-wishes-tamu-lhosar/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-c19f65a67d12d6d8bd",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तमु ल्होसारमा राष्ट्रपतिले दिए शुभकामना",
+      "options": [
+        "OnlineKhabar",
+        "गोरखापत्र दैनिक",
+        "Himal Press",
+        "Nepal Samaya"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/president-extends-best-wishes-tamu-lhosar/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-8f55a91a7f0e677e24",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आज तमु ल्होसार, सार्वजनिक बिदा",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/today-tamu-lhosar-public-holiday/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-8f55a91a7f0e677e24",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आज तमु ल्होसार, सार्वजनिक बिदा",
+      "options": [
+        "Ratopati",
+        "गोरखापत्र दैनिक",
+        "Khabarhub",
+        "Himal Press"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/today-tamu-lhosar-public-holiday/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-cce637c019de9a0f14",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आज पनि वर्षाको सम्भावना, यी स्थानमा हुनेछ हिमपात",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/chance-rain-today-snowfall-places/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-cce637c019de9a0f14",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — आज पनि वर्षाको सम्भावना, यी स्थानमा हुनेछ हिमपात",
+      "options": [
+        "वातावरण तथा विपद्",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/30/chance-rain-today-snowfall-places/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-cce637c019de9a0f14",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आज पनि वर्षाको सम्भावना, यी स्थानमा हुनेछ हिमपात",
+      "options": [
+        "Nepal Samaya",
+        "Himal Press",
+        "Setopati",
+        "OnlineKhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/chance-rain-today-snowfall-places/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-e1be4595f429916010",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — पश्चिमी न्यूनचापीय प्रणालीको प्रभाव कायमै, आज यी पाँच प्रदेशमा हल्का वर्षा र हिमपातको सम्भावना",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615069/the-influence-of-the-western-low-pressure-system-continues-with-light-rain-and-snowfall-likely-in-these-five-provinces-today",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-topic-e1be4595f429916010",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पश्चिमी न्यूनचापीय प्रणालीको प्रभाव कायमै, आज यी पाँच प्रदेशमा हल्का वर्षा र हिमपातको सम्भावना",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "वातावरण तथा विपद्"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615069/the-influence-of-the-western-low-pressure-system-continues-with-light-rain-and-snowfall-likely-in-these-five-provinces-today",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-e1be4595f429916010",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — पश्चिमी न्यूनचापीय प्रणालीको प्रभाव कायमै, आज यी पाँच प्रदेशमा हल्का वर्षा र हिमपातको सम्भावना",
+      "options": [
+        "Setopati",
+        "गोरखापत्र दैनिक",
+        "Khabarhub",
+        "Ratopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615069/the-influence-of-the-western-low-pressure-system-continues-with-light-rain-and-snowfall-likely-in-these-five-provinces-today",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-88f68513b6e6c91fef",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आजको राशिफल",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/todays-horoscope-84/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-88f68513b6e6c91fef",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आजको राशिफल",
+      "options": [
+        "OnlineKhabar",
+        "Himal Press",
+        "गोरखापत्र दैनिक",
+        "Himalkhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/todays-horoscope-84/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-2607b4f0eca033debd",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सिक्लेसमा एकैपटक ४८ बाख्रा हराएपछि कृषक चिन्तित",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087168/farmers-worried-after-48-goats-disappear-in-sicklece",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-2607b4f0eca033debd",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सिक्लेसमा एकैपटक ४८ बाख्रा हराएपछि कृषक चिन्तित",
+      "options": [
+        "Setopati",
+        "Himal Press",
+        "Nepal Samaya",
+        "OnlineKhabar"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087168/farmers-worried-after-48-goats-disappear-in-sicklece",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-656f3f7636d5cd9fdd",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — कति छ विदेशी मुद्राको विनिमय दर?",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://himalpress.com/2026/12/30/what-foreign-exchange-rate-5/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-656f3f7636d5cd9fdd",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — कति छ विदेशी मुद्राको विनिमय दर?",
+      "options": [
+        "Setopati",
+        "Himal Press",
+        "Himalkhabar",
+        "OnlineKhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2026/12/30/what-foreign-exchange-rate-5/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-2d29eee2224346b4eb",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आज पुस १५ः गुरुङ समुदायले ‘तमु ल्होसार’ पर्व मनाउँदै",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615068/today-poush-15-gurung-community-celebrating-tamu-lhosar-festival",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-2d29eee2224346b4eb",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आज पुस १५ः गुरुङ समुदायले ‘तमु ल्होसार’ पर्व मनाउँदै",
+      "options": [
+        "Ratopati",
+        "OnlineKhabar",
+        "Setopati",
+        "NepalNews"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615068/today-poush-15-gurung-community-celebrating-tamu-lhosar-festival",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-12d6c7182a8853d376",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सनिशासँग कुनै सम्बन्ध नरहेको सन्दीप लामिछानेको स्पष्टीकरण",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://khabarhub.com/2026/30/1063191/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-12d6c7182a8853d376",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सनिशासँग कुनै सम्बन्ध नरहेको सन्दीप लामिछानेको स्पष्टीकरण",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Khabarhub",
+        "NepalNews",
+        "Nepal Samaya"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2026/30/1063191/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-8e810eca089de0dea8",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "options": [
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615067/this-is-the-foreign-currency-exchange-rate-for-today",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-8e810eca089de0dea8",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "options": [
+        "Himal Press",
+        "Nepal Samaya",
+        "OnlineKhabar",
+        "Ratopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615067/this-is-the-foreign-currency-exchange-rate-for-today",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-f8bad859d54c464d7f",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — क्युबासम्बन्धी तनावलाई लिएर काठमाडौंमा प्रदर्शन हुन सक्ने भन्दै अमेरिकी दूतावासले गरायो सतर्क",
+      "options": [
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087165/us-embassy-warns-of-possible-protests-in-kathmandu-over-tensions-with-cuba",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-f8bad859d54c464d7f",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — क्युबासम्बन्धी तनावलाई लिएर काठमाडौंमा प्रदर्शन हुन सक्ने भन्दै अमेरिकी दूतावासले गरायो सतर्क",
+      "options": [
+        "OnlineKhabar",
+        "NepalNews",
+        "Khabarhub",
+        "Himalkhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087165/us-embassy-warns-of-possible-protests-in-kathmandu-over-tensions-with-cuba",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-52567ef17c5697ca77",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — कस्तो रहला तपाईँको आजको दिन ? हेर्नुहोस् राशिफल",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.ratopati.com/story/615066/how-was-your-day-today-check-your-horoscope",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-52567ef17c5697ca77",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — कस्तो रहला तपाईँको आजको दिन ? हेर्नुहोस् राशिफल",
+      "options": [
+        "NepalNews",
+        "Ratopati",
+        "Setopati",
+        "Himalkhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615066/how-was-your-day-today-check-your-horoscope",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-9d31b102fcd2ab9caa",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आज गुरुङ समुदायले ‘तमु ल्होसार’ पर्व मनाउँदै",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://khabarhub.com/2026/30/1063189/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-9d31b102fcd2ab9caa",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आज गुरुङ समुदायले ‘तमु ल्होसार’ पर्व मनाउँदै",
+      "options": [
+        "Ratopati",
+        "Khabarhub",
+        "Nepal Samaya",
+        "गोरखापत्र दैनिक"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2026/30/1063189/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-date-e581fbc3ed75e9c621",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-२८",
+        "ई.सं. २०२६-१२-२९",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३० हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087163/here-are-the-foreign-currency-exchange-rates-for-today-7",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
+    },
+    {
+      "id": "news-source-e581fbc3ed75e9c621",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "options": [
+        "OnlineKhabar",
+        "Ratopati",
+        "Khabarhub",
+        "गोरखापत्र दैनिक"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2026/12/2087163/here-are-the-foreign-currency-exchange-rates-for-today-7",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-30"
     },
     {
       "id": "news-topic-56ee7bb24fd2b23827",
@@ -89875,24 +94033,6 @@
       "question_basis": "headline_keyword_classification"
     },
     {
-      "id": "news-topic-123469b0085764724b",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जनताले प्रदेश सरकारको अनुभूति गर्न थालेका छन् : मुख्यमन्त्री पाण्डे",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "राजनीति तथा शासन",
-        "स्वास्थ्य"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615063/people-have-started-to-feel-the-provincial-government-chief-minister-pandey",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-topic-418c44dab90e930bc6",
       "topic": "समाचार विषय पहिचान",
       "level": "समसामयिक",
@@ -89947,24 +94087,6 @@
       "question_basis": "headline_keyword_classification"
     },
     {
-      "id": "news-topic-419a16575b656907dc",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — दुई महिलामाथि दुर्व्यवहारको आरोपमा इंग्ल्याण्ड क्रिकेटका चर्चित व्यक्ति प्रहरी अनुसन्धानमा",
-      "options": [
-        "शिक्षा",
-        "खेलकुद",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.setopati.com/sports/cricket/405970",
-      "news_source": "Setopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-topic-e1237357240ddd2cbb",
       "topic": "समाचार विषय पहिचान",
       "level": "समसामयिक",
@@ -89979,204 +94101,6 @@
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
       "source": "https://himalpress.com/2026/12/29/531-students-14-districts-who-completed-national/",
       "news_source": "Himal Press",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-b81fc11a4b5c7a6423",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — दक्षिण कोरियामा बैंक ब्याजदरमा वृद्धि",
-      "options": [
-        "समाज तथा संस्कृति",
-        "अर्थतन्त्र तथा बजेट",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615061/bank-interest-rates-increase-in-south-korea",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-db648e015bddec443c",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — राष्ट्रिय सेवा दलबाट ५३१ विद्यार्थी दीक्षित",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615059/531-students-graduate-from-national-service-party",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-cc7527a218073e2ac4",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — डीडीसी लुट्ने ६ तरिका : सहकारीदेखि बैंकसम्म जालो",
-      "options": [
-        "अर्थतन्त्र तथा बजेट",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615058/6-ways-to-rob-ddc-from-cooperatives-to-banks-networks",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-8ef4f3b96970e476d4",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सङ्घीयताको १० वर्षे समीक्षासहित आगामी रणनीति तय गर्दै बागमती सरकार",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615057/bagmati-government-is-deciding-on-the-upcoming-strategy-with-a-10-year-review-of-federalism",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-4faeb111e2fb3be63e",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अधिवेशन अन्त्य गर्ने सिफारिस गर्नु सरकारकाे अधिकार हाे : सभामुख अर्याल",
-      "options": [
-        "समाज तथा संस्कृति",
-        "राजनीति तथा शासन",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2026/29/1063173/",
-      "news_source": "Khabarhub",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-8e4b3d267e89e616ed",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विशेष अधिवेशन हठात् अन्त्य गर्नु सरकारको अनुदार प्रवृत्ति हो- विश्वप्रकाश शर्मा",
-      "options": [
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.setopati.com/politics/405933",
-      "news_source": "Setopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-da10727579fca7c39d",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — धानको समर्थन मूल्य बढेपछि सरकारी केन्द्रमा किसानको आकर्षण",
-      "options": [
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/29/farmers-attraction-to-government-centers-after-paddy-support-price-hike/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-eeb1cd94c51dde5ddc",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — नेपाल–भारत पर्यटन : गन्तव्य मात्रै होइन प्याकेजिङ नै चाहिन्छ",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "विज्ञान तथा प्रविधि",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615044/nepal-india-tourism-not-just-the-destination-but-also-the-packaging-is-needed",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-25211d84ff60453f6d",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पूर्वशक्तिशालीहरूमाथि अनुसन्धान सोझिँदा मात्र विधिको शासनको चर्को भाषण सुनिन्छ : गृहमन्त्री",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615053/loud-rhetoric-of-rule-of-law-can-be-heard-only-when-investigations-into-former-powerful-people-are-conducted-home-minister",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-f8dc26a3d753a73891",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अधिवेशन अन्त्य गर्ने सरकारको सिफारिस संवैधानिक अधिकार : सभामुख अर्याल",
-      "options": [
-        "राजनीति तथा शासन",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615051/governments-recommendation-to-end-session-is-constitutional-right-speaker-aryal",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-51454aec8314c3e0f7",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शिक्षामन्त्रीको राजीनामा माग्दै नेविसंघको प्रदर्शन, प्रधानमन्त्री र शिक्षामन्त्रीको पुत्ला दहन (तस्बिरहरू)",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.setopati.com/politics/405964",
-      "news_source": "Setopati",
       "news_date": "2026-12-29",
       "question_basis": "headline_keyword_classification"
     },
@@ -90199,78 +94123,6 @@
       "question_basis": "headline_keyword_classification"
     },
     {
-      "id": "news-topic-f4dfe928832f7d9320",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शीतलहर प्रभावितलाई राहत दिन सरकारको निर्देशन, जेनजी आन्दोलनमा जलेका सवारी हटाइने",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615045/government-orders-to-provide-relief-to-those-affected-by-cold-wave-vehicles-burned-during-genji-protest-to-be-removed",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-04f08eeba2f47af103",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सन् २०२६ मा नेपाली क्रिकेट : टिम औसतभन्दा माथि, व्यक्तिगत प्रदर्शनमा चम्किएको वर्ष",
-      "options": [
-        "समाज तथा संस्कृति",
-        "खेलकुद",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615009/nepali-cricket-in-2026-a-year-of-above-average-team-performance-shining-in-individual-performances",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-d1d39c362ffd5b7d3e",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — आजका समाचार : चालु अधिवेशन अन्त्य, संसद्‌मा मन्त्रीहरूको जवाफ, प्रधानमन्त्री र शिक्षामन्त्रीको पुत्ला दहन, विभिन्न ठाउँमा हिमपात र युरोपभर प्रदर्शन",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2026/29/1063160/",
-      "news_source": "Khabarhub",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-77105b09c7d602bb27",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — संसद्‌मै मागियो शिक्षामन्त्रीको राजीनामा",
-      "options": [
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615042/education-ministers-resignation-demanded-in-parliament",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-topic-a79fe7194deb15b9e2",
       "topic": "समाचार विषय पहिचान",
       "level": "समसामयिक",
@@ -90285,24 +94137,6 @@
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
       "source": "https://www.onlinekhabar.com/2026/12/2087105/when-investigations-begin-against-powerful-individuals-democracy-falls-into-a-trap-home-minister",
       "news_source": "OnlineKhabar",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-7271ae144b1ce7b290",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ५३१ जना विद्यार्थी दीक्षित",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/234418",
-      "news_source": "गोरखापत्र दैनिक",
       "news_date": "2026-12-29",
       "question_basis": "headline_keyword_classification"
     },
@@ -90339,114 +94173,6 @@
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
       "source": "https://himalpress.com/2026/12/29/what-did-minister-industry-do-100-days/",
       "news_source": "Himal Press",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-7dab8eb8d76f0a9e2e",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — हिमपातले सेताम्मे बन्यो मुक्तिनाथ क्षेत्र",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "वातावरण तथा विपद्"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2087093/muktinath-area-turns-white-due-to-snowfall",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-8852077f1dacec0628",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — लुम्बिनीका मुख्यमन्त्री भन्छन्– संघ सरकारको बजेटको आकार बढ्दा प्रदेशको अनुदान घटाइयो",
-      "options": [
-        "समाज तथा संस्कृति",
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2087076/lumbini-chief-minister-says-state-grants-were-reduced-as-the-size-of-the-federal-governments-budget-increased",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-ef010619c08018be7d",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सङ्घीय सरकारले प्रदेशमा पठाउने बजेट बढाउनुपर्छ : मुख्यमन्त्री आचार्य",
-      "options": [
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2087067/federal-government-should-increase-budget-sent-to-provinces-chief-minister-acharya",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-bf8a324749600c9d11",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — उद्योगमन्त्रीका १०० दिन : पेट्रोलियम भण्डार र पाइपलाइन विस्तारमा पहल",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2026/29/1063144/",
-      "news_source": "Khabarhub",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-eaaffbb15366dce093",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — काश्मिरमा हिमपहिरोमा परी चार सैनिकको मृत्यु",
-      "options": [
-        "वातावरण तथा विपद्",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2087039/four-soldiers-killed-in-avalanche-in-kashmir",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-b0f3cec0bde115f5f5",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ऊर्जा मन्त्रालयले ९ महिनामा के-के गर्‍यो ?, १६० बुँदे कार्यप्रगति सार्वजनिक",
-      "options": [
-        "समाज तथा संस्कृति",
-        "पूर्वाधार तथा यातायात",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2087022/what-did-the-ministry-of-energy-do-in-9-months-160-point-progress-report-made-public",
-      "news_source": "OnlineKhabar",
       "news_date": "2026-12-29",
       "question_basis": "headline_keyword_classification"
     },
@@ -90501,24 +94227,6 @@
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
       "source": "https://himalpress.com/2026/12/29/after-three-days-growth-nepse-falls-due/",
       "news_source": "Himal Press",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-2a8e46fe32ce1934f2",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — चोलेन्द्रसँग जोडिएपछि यसरी शिक्षकबाट करोडपति बने इनम",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/29/this-is-how-inam-went-from-being-a-teacher-to-a-millionaire-after-connecting-with-cholendra/",
-      "news_source": "NepalNews",
       "news_date": "2026-12-29",
       "question_basis": "headline_keyword_classification"
     },
@@ -90608,132 +94316,6 @@
       "answer": 3,
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
       "source": "https://himalpress.com/2026/12/29/term-parliamentary-special-committee-bhotekoshi-trishuli-disaster/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-d4297c7e6c7cb150f4",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शिक्षा समिति सभापति डा.शेरचन भन्छिन्- विद्यालय पाठ्यक्रममा स्वास्थ्य, खेलकुद र नैतिक शिक्षा अनिवार्य हुनुपर्छ",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "शिक्षा",
-        "वातावरण तथा विपद्",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/29/education-committee-chair-dr-sherchan-says-health/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-1358e32683adb31fe5",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विगतका सहमति कार्यान्वयन र विद्यालय शिक्षा ऐनका विषयमा मन्त्रालयको ध्यानाकर्षण",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/29/ministrys-attention-drawn-implementation-past-agreements-school/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-98231ea3c5ab43e4e1",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — उपकुलपति नियुक्ति विवादमा निष्पक्ष न्यायिक छानबिन गर्न शिक्षक संगठनको माग",
-      "options": [
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "विज्ञान तथा प्रविधि"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/29/teachers-organization-demands-impartial-judicial-investigation/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-b421030a2c51d0b3f5",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जय ट्रफीका लागि पुलिसको टोली घोषणा, आरिफ कप्तान, ऐरी फर्किए",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "पूर्वाधार तथा यातायात",
-        "स्वास्थ्य"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/29/police-team-announced-jai-trophy-arif-captain/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-19e3c2fa757051e266",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मन्त्रिपरिषद् बैठक बस्दै",
-      "options": [
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/29/cabinet-meeting-underway-10/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-f232af863a8a515676",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — रास्वपालाई लाग्दैछ निर्वाचन, ‘हामी आउँदै छौँ : टोलटोलमा रास्वपा’ अभियान आउँदै",
-      "options": [
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "स्वास्थ्य"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/29/rashtriya-swayamsevak-sangh-rss-facing-elections-campaign/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-29",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-88fc9fec7f9f6a19d6",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — आङ्देम्बेकी आमाको निधनप्रति प्रधानमन्त्रीद्वारा दुःख व्यक्त",
-      "options": [
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/29/prime-minister-expresses-grief-over-death-angdembes/",
       "news_source": "Himal Press",
       "news_date": "2026-12-29",
       "question_basis": "headline_keyword_classification"
