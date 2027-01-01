@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01T18:01:45.060933+00:00",
-  "total": 7447,
-  "generated_from_news": 7344,
+  "updated": "2027-01-01T23:45:19.201869+00:00",
+  "total": 7451,
+  "generated_from_news": 7348,
   "questions": [
     {
       "id": "constitution-001",
@@ -121586,24 +121586,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-bc75c79f4b73097514",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सडक खन्ने क्रममा ढुङ्गाले च्यापेर कामदारको मृत्यु",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "पूर्वाधार तथा यातायात",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/234694",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-bc75c79f4b73097514",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -121808,24 +121790,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-78613193b18728a643",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विपद् व्यवस्थापनमा स्थायी संरचना र समन्वयको अभाव, एनडीआरआरएमएलाई सशक्त बनाउनुपर्ने समितिको निष्कर्ष [भिडियो]",
-      "options": [
-        "शिक्षा",
-        "वातावरण तथा विपद्",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalsamaya.com/detail/149046",
-      "news_source": "Nepal Samaya",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-78613193b18728a643",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -121962,24 +121926,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-2e21bf491790751401",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — १० बजे १० समाचार : पूर्वमन्त्री र पूर्वमुख्यसचिव थुनामा, सुन्धारा घटनामा यस्तो छ प्रहरीको अनुसन्धान निष्कर्ष",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "राजनीति तथा शासन",
-        "स्वास्थ्य"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615745/10-news-at-10",
-      "news_source": "Ratopati",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-2e21bf491790751401",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -121997,24 +121943,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-8db9f2166310f42a8b",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — दुई महिनादेखि मन्त्रीविहीन मधेश सरकार",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2088823/madhesh-government-without-ministers-for-two-months",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-date-93397edd23e559d55c",
       "topic": "समाचारको मिति",
       "level": "समसामयिक",
@@ -122030,24 +121958,6 @@
       "source": "https://www.ratopati.com/story/615746/bangladesh-prime-minister-wishes-balen-a-happy-english-new-year-and-says-lets-work-together",
       "news_source": "Ratopati",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-93397edd23e559d55c",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — बङ्गलादेशका प्रधानमन्त्रीले बालेनलाई अंग्रेजी नयाँ वर्षकाे शुभकामना दिँदै भने– मिलेर काम गराैँ",
-      "options": [
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615746/bangladesh-prime-minister-wishes-balen-a-happy-english-new-year-and-says-lets-work-together",
-      "news_source": "Ratopati",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-93397edd23e559d55c",
@@ -122084,24 +121994,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-c5c54a9bc46d4d5db5",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सार्वजनिक यातायात क्षेत्रको वार्षिक नाफा ३ खर्ब, सबैभन्दा ठूलो समस्या सडक",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "पूर्वाधार तथा यातायात",
-        "स्वास्थ्य"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089119/public-transport-sectors-annual-profit-is-3-trillion-biggest-problem-is-roads",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-c5c54a9bc46d4d5db5",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -122134,24 +122026,6 @@
       "source": "https://himalpress.com/2027/01/01/after-sp-pandit-found-drunk-government-vehicle/",
       "news_source": "Himal Press",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-f0d2bb37eab30bca37",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मदिरा सेवन गरेका एसपी पण्डित सरकारी गाडीमा भेटिएपछि…",
-      "options": [
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2027/01/01/after-sp-pandit-found-drunk-government-vehicle/",
-      "news_source": "Himal Press",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-f0d2bb37eab30bca37",
@@ -122188,24 +122062,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-8bc349ca8dd5254fc1",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — कश्मीर हिमपहिरो : ६७ जनाको मृत्यु भएको पुष्टि, केही अझै बेपत्ता",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "वातावरण तथा विपद्"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089127/kashmir-avalanche-67-confirmed-dead-some-still-missing",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-8bc349ca8dd5254fc1",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -122238,24 +122094,6 @@
       "source": "https://www.onlinekhabar.com/2027/01/2088995/malaysia-labor-fraud-case-5-people-including-former-minister-and-former-chief-secretary-sent-to-prison",
       "news_source": "OnlineKhabar",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-69589b71e5ade8828f",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पूर्वमन्त्री र पूर्वमुख्यसचिवसहित ५ जना कारागार चलान",
-      "options": [
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2088995/malaysia-labor-fraud-case-5-people-including-former-minister-and-former-chief-secretary-sent-to-prison",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-69589b71e5ade8828f",
@@ -122394,24 +122232,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-7af2265d41e73bba1d",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मदन भण्डारी विश्वविद्यालय : छात्रवृत्तिमा पढाइ, मासिक निर्वाह भत्ता पनि पाइने",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2088728/madan-bhandari-university-scholarships-for-education-monthly-living-allowance-also-available",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-7af2265d41e73bba1d",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -122444,24 +122264,6 @@
       "source": "https://nepalsamaya.com/detail/149044",
       "news_source": "Nepal Samaya",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-59ada3122988a4eded",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विपद् राहत कोषमा २० अर्ब १४ करोड बढी जम्मा, बाढी प्रभावितको पुनःस्थापनाका लागि एकीकृत योजना बनाइने [भिडियो]",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "वातावरण तथा विपद्",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalsamaya.com/detail/149044",
-      "news_source": "Nepal Samaya",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-59ada3122988a4eded",
@@ -122530,24 +122332,6 @@
       "source": "https://www.onlinekhabar.com/2027/01/2089148/industrial-trade-fair-held-in-butwal-generates-turnover-of-rs-400-million-1-2-million-visitors",
       "news_source": "OnlineKhabar",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-30af1ddbf6c024949c",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — बुटवलमा आयोजित औद्योगिक व्यापार मेलामा ४० करोडको कारोबार, १२ लाख दर्शक",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "अर्थतन्त्र तथा बजेट"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089148/industrial-trade-fair-held-in-butwal-generates-turnover-of-rs-400-million-1-2-million-visitors",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-30af1ddbf6c024949c",
@@ -122907,24 +122691,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-74410da6c4973670b2",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — काठमाडौंको फुटबल एकाधिकार तोड्ने प्रयास, धरानबाट सुरु हुँदै एनएफएल",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "खेलकुद",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2088783/nfl-to-start-in-dharan-attempt-to-break-kathmandus-football-monopoly",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-date-28f314a9274c50c7f8",
       "topic": "समाचारको मिति",
       "level": "समसामयिक",
@@ -123110,24 +122876,6 @@
       "source": "https://gorkhapatraonline.com/news/234691",
       "news_source": "गोरखापत्र दैनिक",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-6947f187854b52b911",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — कृषि, पशुपन्छी, वन तथा वातावरण मन्त्रालयको भवन उद्घाटन",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "वातावरण तथा विपद्",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/234691",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-6947f187854b52b911",
@@ -123470,24 +123218,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-20fe1d751cca8ae4d8",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पूर्वप्रधानमन्त्री माधवकुमार नेपालको दुई वटा भ्रष्टाचार मुद्दामा के भइरहेको छ ?",
-      "options": [
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615697/what-is-happening-in-the-two-corruption-cases-involving-former-prime-minister-madhav-kumar-nepal",
-      "news_source": "Ratopati",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-20fe1d751cca8ae4d8",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -123590,24 +123320,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-dd1fcd4148ea7b0980",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — रसुवाका भोटेकोशी बाढी प्रभावितलाई २८ करोड भन्दा बढी राहत वितरण",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "वातावरण तथा विपद्",
-        "स्वास्थ्य"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615734/more-than-280-million-rupees-in-relief-distributed-to-flood-victims-in-bhotekoshi-rasuwa",
-      "news_source": "Ratopati",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-dd1fcd4148ea7b0980",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -123640,24 +123352,6 @@
       "source": "https://nepalnews.com/2027/01/01/%e0%a4%b0%e0%a4%b8%e0%a5%81%e0%a4%b5%e0%a4%be%e0%a4%95%e0%a4%be-%e0%a4%ad%e0%a5%8b%e0%a4%9f%e0%a5%87%e0%a4%95%e0%a5%8b%e0%a4%b6%e0%a5%80-%e0%a4%ac%e0%a4%be%e0%a4%a2%e0%a5%80-%e0%a4%aa%e0%a5%8d/",
       "news_source": "NepalNews",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-b6bbdaceb0196802b4",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — रसुवाका भोटेकोशी बाढी प्रभावितलाई २८ करोड भन्दा बढी राहत वितरण",
-      "options": [
-        "समाज तथा संस्कृति",
-        "वातावरण तथा विपद्",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2027/01/01/%e0%a4%b0%e0%a4%b8%e0%a5%81%e0%a4%b5%e0%a4%be%e0%a4%95%e0%a4%be-%e0%a4%ad%e0%a5%8b%e0%a4%9f%e0%a5%87%e0%a4%95%e0%a5%8b%e0%a4%b6%e0%a5%80-%e0%a4%ac%e0%a4%be%e0%a4%a2%e0%a5%80-%e0%a4%aa%e0%a5%8d/",
-      "news_source": "NepalNews",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-b6bbdaceb0196802b4",
@@ -123728,24 +123422,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-25bafc4fef107053e2",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ग्लोबल आइएमई बैंकको वार्षिकोत्सवमा ६४१ जनाले गरे रक्तदान",
-      "options": [
-        "स्वास्थ्य",
-        "अर्थतन्त्र तथा बजेट",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615736/641-people-donated-blood-at-global-ime-banks-anniversary-celebration",
-      "news_source": "Ratopati",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-25bafc4fef107053e2",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -123778,24 +123454,6 @@
       "source": "https://khabarhub.com/2027/01/1064136/",
       "news_source": "Khabarhub",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-641437da98008da942",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — रसुवाका भोटेकोशी बाढी प्रभावितलाई २८ करोड भन्दा बढी राहत वितरण",
-      "options": [
-        "शिक्षा",
-        "स्वास्थ्य",
-        "वातावरण तथा विपद्",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2027/01/1064136/",
-      "news_source": "Khabarhub",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-641437da98008da942",
@@ -124308,24 +123966,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-7273ac1f849f994b64",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — साप्ताहिक ब्रिफिङ : अङ्ग्रेजी नयाँ वर्ष सुरु, राष्ट्रपतिद्वारा संसद् आह्वान, हेलिकप्टर दुर्घटनामा चारको मृत्यु, स्वदेश फर्किन पाइनन् हसिना र क्युबामा अमेरिकी हमला",
-      "options": [
-        "समाज तथा संस्कृति",
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2027/01/1064103/",
-      "news_source": "Khabarhub",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-7273ac1f849f994b64",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -124394,24 +124034,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-c518c01cd3c0635da7",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — फोहोर भेटिएपछि वीर अस्पतालको क्यान्टिन बन्द",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "विज्ञान तथा प्रविधि"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2027/01/1064130/",
-      "news_source": "Khabarhub",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-c518c01cd3c0635da7",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -124446,24 +124068,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-b63dcb1854bd435449",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — डिसहोम इन्टरनेट नयाँ वर्ष अफर : वार्षिक रिचार्ज ८९९९ रुपैयाँमै",
-      "options": [
-        "शिक्षा",
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089114/dishhome-internet-new-year-offer-annual-recharge-at-rs-8999",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-b63dcb1854bd435449",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -124496,24 +124100,6 @@
       "source": "https://nepalnews.com/2027/01/01/%e0%a4%86%e0%a4%af%e0%a4%be%e0%a4%a4-%e0%a4%85%e0%a4%a8%e0%a5%81%e0%a4%ae%e0%a4%a4%e0%a4%bf-%e0%a4%a8%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a4%b0%e0%a4%a3-%e0%a4%a4%e0%a4%b0-%e0%a4%aa%e0%a4%bf%e0%a4%95/",
       "news_source": "NepalNews",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-214f740b355c69d4f6",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — आयात अनुमति नवीकरण, तर ‘पिक आवर’मा बिजुली आयात गर्न निषेध",
-      "options": [
-        "शिक्षा",
-        "अर्थतन्त्र तथा बजेट",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2027/01/01/%e0%a4%86%e0%a4%af%e0%a4%be%e0%a4%a4-%e0%a4%85%e0%a4%a8%e0%a5%81%e0%a4%ae%e0%a4%a4%e0%a4%bf-%e0%a4%a8%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a4%b0%e0%a4%a3-%e0%a4%a4%e0%a4%b0-%e0%a4%aa%e0%a4%bf%e0%a4%95/",
-      "news_source": "NepalNews",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-214f740b355c69d4f6",
@@ -124584,24 +124170,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-8627e3dfc0f4ecf6ef",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पूर्वमन्त्री यादव र पूर्वमुख्यसचिव अर्याल जेल चलान",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2027/01/01/former-minister-yadav-former-chief-secretary-aryal/",
-      "news_source": "Himal Press",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-8627e3dfc0f4ecf6ef",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -124668,24 +124236,6 @@
       "source": "https://www.ratopati.com/story/615727/we-are-making-drug-regulation-more-effective",
       "news_source": "Ratopati",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-d657a614e9707fe369",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘औषधि नियमनलाई थप प्रभावकारी बनाउँदैछौँ’",
-      "options": [
-        "समाज तथा संस्कृति",
-        "विज्ञान तथा प्रविधि",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615727/we-are-making-drug-regulation-more-effective",
-      "news_source": "Ratopati",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-d657a614e9707fe369",
@@ -124824,24 +124374,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-c7c32238af544f3507",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अब घरबाटै स्वास्थ्यकर्मीहरूको दर्ता प्रमाणपत्र नवीकरण",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615724/now-renew-the-registration-certificate-of-healthcare-workers-from-home",
-      "news_source": "Ratopati",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-c7c32238af544f3507",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -124874,24 +124406,6 @@
       "source": "https://www.onlinekhabar.com/2027/01/2089101/global-ime-bank-20th-anniversary-blood-donation-in-all-seven-provinces-641-participants",
       "news_source": "OnlineKhabar",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-3372aa88f5ff4bfb7d",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ग्लोबल आईएमई बैंक २०औं वार्षिकोत्सव : सातै प्रदेशमा रक्तदान, ६४१ सहभागी",
-      "options": [
-        "शिक्षा",
-        "अर्थतन्त्र तथा बजेट",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089101/global-ime-bank-20th-anniversary-blood-donation-in-all-seven-provinces-641-participants",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-3372aa88f5ff4bfb7d",
@@ -124960,24 +124474,6 @@
       "source": "https://www.onlinekhabar.com/2027/01/2089103/us-tariffs-on-vehicles-imported-from-canada-increased-from-25-to-35-percent",
       "news_source": "OnlineKhabar",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-ca5d207f5514387ea2",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — क्यानडाबाट आयात हुने सवारीसाधनमा अमेरिकी कर २५ बाट बढाएर ३५ प्रतिशत पुर्‍याइयो",
-      "options": [
-        "समाज तथा संस्कृति",
-        "अर्थतन्त्र तथा बजेट",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089103/us-tariffs-on-vehicles-imported-from-canada-increased-from-25-to-35-percent",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-ca5d207f5514387ea2",
@@ -125184,24 +124680,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-ecf6269cd2c8cbfe5b",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जाडो मौसमलाई लक्षित गर्दै सीजीद्वारा वासिङ मेसिनमा विशेष अफर",
-      "options": [
-        "स्वास्थ्य",
-        "वातावरण तथा विपद्",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2027/01/01/cg-offers-special-offers-washing-machines-targeting/",
-      "news_source": "Himal Press",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-ecf6269cd2c8cbfe5b",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -125234,24 +124712,6 @@
       "source": "https://www.onlinekhabar.com/2027/01/2089082/dog-house-set-up-in-singha-durbar-premises-to-protect-street-dogs-from-cold",
       "news_source": "OnlineKhabar",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-1f7dea6321d7273f29",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — चिसोबाट सडक कुकुर जोगाउन सिंहदरबार परिसरमा राखियो ‘डग हाउस’",
-      "options": [
-        "स्वास्थ्य",
-        "पूर्वाधार तथा यातायात",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089082/dog-house-set-up-in-singha-durbar-premises-to-protect-street-dogs-from-cold",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-1f7dea6321d7273f29",
@@ -125354,24 +124814,6 @@
       "source": "https://www.ratopati.com/story/615673/import-permit-renewed-but-peak-hour-ban-remains-in-place",
       "news_source": "Ratopati",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-c8bd0a3cbb43b5ce5d",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — आयात अनुमति नवीकरण, तर ‘पिक आवर’मा निषेध कायमै",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "अर्थतन्त्र तथा बजेट"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615673/import-permit-renewed-but-peak-hour-ban-remains-in-place",
-      "news_source": "Ratopati",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-c8bd0a3cbb43b5ce5d",
@@ -125578,24 +125020,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-ed6d0576d67fb7eed9",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — गृहमन्त्री गुरुङसँग भारतीय राजदूत दलेलाको भेट",
-      "options": [
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089065/indian-ambassador-dalela-meets-home-minister-gurung",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-ed6d0576d67fb7eed9",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -125732,24 +125156,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-2e0723b7e8ec6098b9",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — वैकल्पिक ऊर्जा प्रवर्द्धन केन्द्रका खरिद प्रक्रियामाथि ऊर्जा मन्त्रालयको सूक्ष्म निगरानी",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "पूर्वाधार तथा यातायात"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089043/ministry-of-energy-closely-monitors-procurement-process-of-alternative-energy-promotion-center",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-2e0723b7e8ec6098b9",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -125782,24 +125188,6 @@
       "source": "https://www.onlinekhabar.com/2027/01/2089042/everest-womens-volleyball-league-sudurpaschim-royal-warriors-trophy-tour-begins-from-dhangadhi",
       "news_source": "OnlineKhabar",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-05cfa8ded266554c1f",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एभरेस्ट महिला भलिबल लिग : धनगढीबाट सुरु भयो सुदूरपश्चिम रोयल वारियर्सको ट्रफी टुर",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "खेलकुद"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089042/everest-womens-volleyball-league-sudurpaschim-royal-warriors-trophy-tour-begins-from-dhangadhi",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-05cfa8ded266554c1f",
@@ -125836,24 +125224,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-94385904521a465087",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — वीर अस्पतालको क्यान्टिनमा बासी खाना र फोहोर भेटिएपछि सञ्चालनमा रोक",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089034/operations-suspended-after-stale-food-and-garbage-found-in-bir-hospital-canteen",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-94385904521a465087",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -125886,24 +125256,6 @@
       "source": "https://www.onlinekhabar.com/2027/01/2089037/bhotekoshi-flood-a-mans-body-was-found-while-clearing-debris-from-trishuli-bazaar",
       "news_source": "OnlineKhabar",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-06286a884e8aa9135a",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — भोटेकोशी बाढी : त्रिशूली बजारमा भग्नावशेष हटाउँदा एक पुरुषको शव भेटियो",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "वातावरण तथा विपद्"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089037/bhotekoshi-flood-a-mans-body-was-found-while-clearing-debris-from-trishuli-bazaar",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-06286a884e8aa9135a",
@@ -125974,24 +125326,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-8a2668560639aef664",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — हेटौंडा कपडा उद्योग पुन: सञ्चालन गर्ने प्रस्ताव मन्त्रिपरिषद्मा पेस",
-      "options": [
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2089033/proposal-to-re-open-hetauda-textile-industry-submitted-to-the-council-of-ministers",
-      "news_source": "OnlineKhabar",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-8a2668560639aef664",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -126024,24 +125358,6 @@
       "source": "https://gorkhapatraonline.com/news/234689",
       "news_source": "गोरखापत्र दैनिक",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-9a57c6c8a956e8aaf1",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — प्रधानमन्त्री कार्यालयद्वारा दुई साताको प्रगति विवरण सार्वजनिक",
-      "options": [
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/234689",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-9a57c6c8a956e8aaf1",
@@ -126110,24 +125426,6 @@
       "source": "https://gorkhapatraonline.com/news/234688",
       "news_source": "गोरखापत्र दैनिक",
       "news_date": "2027-01-01"
-    },
-    {
-      "id": "news-topic-afeb4d049392cb9331",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — भोटेकोशी बाढीमा बेपत्ता थप एक जनाको पहिचान खुल्यो",
-      "options": [
-        "वातावरण तथा विपद्",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/234688",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-afeb4d049392cb9331",
@@ -126266,24 +125564,6 @@
       "news_date": "2027-01-01"
     },
     {
-      "id": "news-topic-99537570a9c2779475",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — यस्ता छन् प्रधानमन्त्री कार्यालयका दुई साताका काम",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2027/01/01/two-week-tasks-prime-ministers-office/",
-      "news_source": "Himal Press",
-      "news_date": "2027-01-01",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-99537570a9c2779475",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -126318,6 +125598,811 @@
       "news_date": "2027-01-01"
     },
     {
+      "id": "news-source-0505c13d58d52d65c7",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — युनिफिलको बिदाइ, गोलन हाइट्सको झट्का र नेपालको शान्ति कूटनीति",
+      "options": [
+        "Himal Press",
+        "Khabarhub",
+        "गोरखापत्र दैनिक",
+        "Ratopati"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2027/01/01/unifils-farewell-golan-heights-shock-nepals-peace/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-6e64b5ff045f1ada05",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — महिला आयोगकी अध्यक्ष पराजुलीले भ्रष्टाचार गरेको संसदीय उपसमितिको निष्कर्ष, महाभियोग लगाउन सिफारिस",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.setopati.com/politics/406199",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-6e64b5ff045f1ada05",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — महिला आयोगकी अध्यक्ष पराजुलीले भ्रष्टाचार गरेको संसदीय उपसमितिको निष्कर्ष, महाभियोग लगाउन सिफारिस",
+      "options": [
+        "Ratopati",
+        "Khabarhub",
+        "Himal Press",
+        "Setopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Setopati हो।",
+      "source": "https://www.setopati.com/politics/406199",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-9daf65f887b10ecde8",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — १२ बजे १२ समाचार : एमालेमा ५० वर्षे ‘मापदण्ड’प्रति असन्तुष्टि, रोकिएन देश छाड्नेको लर्को",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615749/12-oclock-12-news-dissatisfaction-with-50-year-old-standards-in-uml-the-rush-to-leave-the-country-has-not-stopped",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-9daf65f887b10ecde8",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — १२ बजे १२ समाचार : एमालेमा ५० वर्षे ‘मापदण्ड’प्रति असन्तुष्टि, रोकिएन देश छाड्नेको लर्को",
+      "options": [
+        "Khabarhub",
+        "Ratopati",
+        "NepalNews",
+        "Nepal Samaya"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615749/12-oclock-12-news-dissatisfaction-with-50-year-old-standards-in-uml-the-rush-to-leave-the-country-has-not-stopped",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-bc75c79f4b73097514",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सडक खन्ने क्रममा ढुङ्गाले च्यापेर कामदारको मृत्यु",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "पूर्वाधार तथा यातायात",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234694",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-78613193b18728a643",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विपद् व्यवस्थापनमा स्थायी संरचना र समन्वयको अभाव, एनडीआरआरएमएलाई सशक्त बनाउनुपर्ने समितिको निष्कर्ष [भिडियो]",
+      "options": [
+        "शिक्षा",
+        "वातावरण तथा विपद्",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalsamaya.com/detail/149046",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-2e21bf491790751401",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — १० बजे १० समाचार : पूर्वमन्त्री र पूर्वमुख्यसचिव थुनामा, सुन्धारा घटनामा यस्तो छ प्रहरीको अनुसन्धान निष्कर्ष",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "राजनीति तथा शासन",
+        "स्वास्थ्य"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615745/10-news-at-10",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-8db9f2166310f42a8b",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — दुई महिनादेखि मन्त्रीविहीन मधेश सरकार",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088823/madhesh-government-without-ministers-for-two-months",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-93397edd23e559d55c",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — बङ्गलादेशका प्रधानमन्त्रीले बालेनलाई अंग्रेजी नयाँ वर्षकाे शुभकामना दिँदै भने– मिलेर काम गराैँ",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615746/bangladesh-prime-minister-wishes-balen-a-happy-english-new-year-and-says-lets-work-together",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-c5c54a9bc46d4d5db5",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सार्वजनिक यातायात क्षेत्रको वार्षिक नाफा ३ खर्ब, सबैभन्दा ठूलो समस्या सडक",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "पूर्वाधार तथा यातायात",
+        "स्वास्थ्य"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089119/public-transport-sectors-annual-profit-is-3-trillion-biggest-problem-is-roads",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-f0d2bb37eab30bca37",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मदिरा सेवन गरेका एसपी पण्डित सरकारी गाडीमा भेटिएपछि…",
+      "options": [
+        "राजनीति तथा शासन",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "शिक्षा"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2027/01/01/after-sp-pandit-found-drunk-government-vehicle/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-8bc349ca8dd5254fc1",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — कश्मीर हिमपहिरो : ६७ जनाको मृत्यु भएको पुष्टि, केही अझै बेपत्ता",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "वातावरण तथा विपद्"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089127/kashmir-avalanche-67-confirmed-dead-some-still-missing",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-69589b71e5ade8828f",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पूर्वमन्त्री र पूर्वमुख्यसचिवसहित ५ जना कारागार चलान",
+      "options": [
+        "स्वास्थ्य",
+        "राजनीति तथा शासन",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088995/malaysia-labor-fraud-case-5-people-including-former-minister-and-former-chief-secretary-sent-to-prison",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-7af2265d41e73bba1d",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मदन भण्डारी विश्वविद्यालय : छात्रवृत्तिमा पढाइ, मासिक निर्वाह भत्ता पनि पाइने",
+      "options": [
+        "शिक्षा",
+        "स्वास्थ्य",
+        "विज्ञान तथा प्रविधि",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088728/madan-bhandari-university-scholarships-for-education-monthly-living-allowance-also-available",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-59ada3122988a4eded",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विपद् राहत कोषमा २० अर्ब १४ करोड बढी जम्मा, बाढी प्रभावितको पुनःस्थापनाका लागि एकीकृत योजना बनाइने [भिडियो]",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "वातावरण तथा विपद्",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalsamaya.com/detail/149044",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-30af1ddbf6c024949c",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — बुटवलमा आयोजित औद्योगिक व्यापार मेलामा ४० करोडको कारोबार, १२ लाख दर्शक",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "अर्थतन्त्र तथा बजेट"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089148/industrial-trade-fair-held-in-butwal-generates-turnover-of-rs-400-million-1-2-million-visitors",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-74410da6c4973670b2",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — काठमाडौंको फुटबल एकाधिकार तोड्ने प्रयास, धरानबाट सुरु हुँदै एनएफएल",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "खेलकुद",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088783/nfl-to-start-in-dharan-attempt-to-break-kathmandus-football-monopoly",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-6947f187854b52b911",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — कृषि, पशुपन्छी, वन तथा वातावरण मन्त्रालयको भवन उद्घाटन",
+      "options": [
+        "शिक्षा",
+        "स्वास्थ्य",
+        "वातावरण तथा विपद्",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234691",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-20fe1d751cca8ae4d8",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पूर्वप्रधानमन्त्री माधवकुमार नेपालको दुई वटा भ्रष्टाचार मुद्दामा के भइरहेको छ ?",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615697/what-is-happening-in-the-two-corruption-cases-involving-former-prime-minister-madhav-kumar-nepal",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-dd1fcd4148ea7b0980",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — रसुवाका भोटेकोशी बाढी प्रभावितलाई २८ करोड भन्दा बढी राहत वितरण",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "वातावरण तथा विपद्",
+        "स्वास्थ्य"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615734/more-than-280-million-rupees-in-relief-distributed-to-flood-victims-in-bhotekoshi-rasuwa",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-b6bbdaceb0196802b4",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — रसुवाका भोटेकोशी बाढी प्रभावितलाई २८ करोड भन्दा बढी राहत वितरण",
+      "options": [
+        "समाज तथा संस्कृति",
+        "वातावरण तथा विपद्",
+        "स्वास्थ्य",
+        "शिक्षा"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2027/01/01/%e0%a4%b0%e0%a4%b8%e0%a5%81%e0%a4%b5%e0%a4%be%e0%a4%95%e0%a4%be-%e0%a4%ad%e0%a5%8b%e0%a4%9f%e0%a5%87%e0%a4%95%e0%a5%8b%e0%a4%b6%e0%a5%80-%e0%a4%ac%e0%a4%be%e0%a4%a2%e0%a5%80-%e0%a4%aa%e0%a5%8d/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-25bafc4fef107053e2",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ग्लोबल आइएमई बैंकको वार्षिकोत्सवमा ६४१ जनाले गरे रक्तदान",
+      "options": [
+        "स्वास्थ्य",
+        "अर्थतन्त्र तथा बजेट",
+        "समाज तथा संस्कृति",
+        "शिक्षा"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615736/641-people-donated-blood-at-global-ime-banks-anniversary-celebration",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-641437da98008da942",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — रसुवाका भोटेकोशी बाढी प्रभावितलाई २८ करोड भन्दा बढी राहत वितरण",
+      "options": [
+        "शिक्षा",
+        "स्वास्थ्य",
+        "वातावरण तथा विपद्",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://khabarhub.com/2027/01/1064136/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-7273ac1f849f994b64",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — साप्ताहिक ब्रिफिङ : अङ्ग्रेजी नयाँ वर्ष सुरु, राष्ट्रपतिद्वारा संसद् आह्वान, हेलिकप्टर दुर्घटनामा चारको मृत्यु, स्वदेश फर्किन पाइनन् हसिना र क्युबामा अमेरिकी हमला",
+      "options": [
+        "समाज तथा संस्कृति",
+        "राजनीति तथा शासन",
+        "स्वास्थ्य",
+        "शिक्षा"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://khabarhub.com/2027/01/1064103/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-c518c01cd3c0635da7",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — फोहोर भेटिएपछि वीर अस्पतालको क्यान्टिन बन्द",
+      "options": [
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "विज्ञान तथा प्रविधि"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://khabarhub.com/2027/01/1064130/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-b63dcb1854bd435449",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — डिसहोम इन्टरनेट नयाँ वर्ष अफर : वार्षिक रिचार्ज ८९९९ रुपैयाँमै",
+      "options": [
+        "शिक्षा",
+        "विज्ञान तथा प्रविधि",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089114/dishhome-internet-new-year-offer-annual-recharge-at-rs-8999",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-214f740b355c69d4f6",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — आयात अनुमति नवीकरण, तर ‘पिक आवर’मा बिजुली आयात गर्न निषेध",
+      "options": [
+        "शिक्षा",
+        "अर्थतन्त्र तथा बजेट",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2027/01/01/%e0%a4%86%e0%a4%af%e0%a4%be%e0%a4%a4-%e0%a4%85%e0%a4%a8%e0%a5%81%e0%a4%ae%e0%a4%a4%e0%a4%bf-%e0%a4%a8%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a4%b0%e0%a4%a3-%e0%a4%a4%e0%a4%b0-%e0%a4%aa%e0%a4%bf%e0%a4%95/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-8627e3dfc0f4ecf6ef",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पूर्वमन्त्री यादव र पूर्वमुख्यसचिव अर्याल जेल चलान",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2027/01/01/former-minister-yadav-former-chief-secretary-aryal/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-d657a614e9707fe369",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘औषधि नियमनलाई थप प्रभावकारी बनाउँदैछौँ’",
+      "options": [
+        "समाज तथा संस्कृति",
+        "विज्ञान तथा प्रविधि",
+        "स्वास्थ्य",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615727/we-are-making-drug-regulation-more-effective",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-c7c32238af544f3507",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अब घरबाटै स्वास्थ्यकर्मीहरूको दर्ता प्रमाणपत्र नवीकरण",
+      "options": [
+        "विज्ञान तथा प्रविधि",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615724/now-renew-the-registration-certificate-of-healthcare-workers-from-home",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-3372aa88f5ff4bfb7d",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ग्लोबल आईएमई बैंक २०औं वार्षिकोत्सव : सातै प्रदेशमा रक्तदान, ६४१ सहभागी",
+      "options": [
+        "शिक्षा",
+        "अर्थतन्त्र तथा बजेट",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089101/global-ime-bank-20th-anniversary-blood-donation-in-all-seven-provinces-641-participants",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-ca5d207f5514387ea2",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — क्यानडाबाट आयात हुने सवारीसाधनमा अमेरिकी कर २५ बाट बढाएर ३५ प्रतिशत पुर्‍याइयो",
+      "options": [
+        "समाज तथा संस्कृति",
+        "अर्थतन्त्र तथा बजेट",
+        "शिक्षा",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089103/us-tariffs-on-vehicles-imported-from-canada-increased-from-25-to-35-percent",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-ecf6269cd2c8cbfe5b",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जाडो मौसमलाई लक्षित गर्दै सीजीद्वारा वासिङ मेसिनमा विशेष अफर",
+      "options": [
+        "स्वास्थ्य",
+        "वातावरण तथा विपद्",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2027/01/01/cg-offers-special-offers-washing-machines-targeting/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-1f7dea6321d7273f29",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — चिसोबाट सडक कुकुर जोगाउन सिंहदरबार परिसरमा राखियो ‘डग हाउस’",
+      "options": [
+        "स्वास्थ्य",
+        "पूर्वाधार तथा यातायात",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089082/dog-house-set-up-in-singha-durbar-premises-to-protect-street-dogs-from-cold",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-c8bd0a3cbb43b5ce5d",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — आयात अनुमति नवीकरण, तर ‘पिक आवर’मा निषेध कायमै",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "अर्थतन्त्र तथा बजेट"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615673/import-permit-renewed-but-peak-hour-ban-remains-in-place",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-ed6d0576d67fb7eed9",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — गृहमन्त्री गुरुङसँग भारतीय राजदूत दलेलाको भेट",
+      "options": [
+        "राजनीति तथा शासन",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "शिक्षा"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089065/indian-ambassador-dalela-meets-home-minister-gurung",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-2e0723b7e8ec6098b9",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — वैकल्पिक ऊर्जा प्रवर्द्धन केन्द्रका खरिद प्रक्रियामाथि ऊर्जा मन्त्रालयको सूक्ष्म निगरानी",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "पूर्वाधार तथा यातायात"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089043/ministry-of-energy-closely-monitors-procurement-process-of-alternative-energy-promotion-center",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-05cfa8ded266554c1f",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एभरेस्ट महिला भलिबल लिग : धनगढीबाट सुरु भयो सुदूरपश्चिम रोयल वारियर्सको ट्रफी टुर",
+      "options": [
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "खेलकुद"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089042/everest-womens-volleyball-league-sudurpaschim-royal-warriors-trophy-tour-begins-from-dhangadhi",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-94385904521a465087",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — वीर अस्पतालको क्यान्टिनमा बासी खाना र फोहोर भेटिएपछि सञ्चालनमा रोक",
+      "options": [
+        "विज्ञान तथा प्रविधि",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089034/operations-suspended-after-stale-food-and-garbage-found-in-bir-hospital-canteen",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-06286a884e8aa9135a",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — भोटेकोशी बाढी : त्रिशूली बजारमा भग्नावशेष हटाउँदा एक पुरुषको शव भेटियो",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "वातावरण तथा विपद्"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089037/bhotekoshi-flood-a-mans-body-was-found-while-clearing-debris-from-trishuli-bazaar",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-8a2668560639aef664",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — हेटौंडा कपडा उद्योग पुन: सञ्चालन गर्ने प्रस्ताव मन्त्रिपरिषद्मा पेस",
+      "options": [
+        "स्वास्थ्य",
+        "राजनीति तथा शासन",
+        "समाज तथा संस्कृति",
+        "शिक्षा"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2089033/proposal-to-re-open-hetauda-textile-industry-submitted-to-the-council-of-ministers",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-9a57c6c8a956e8aaf1",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — प्रधानमन्त्री कार्यालयद्वारा दुई साताको प्रगति विवरण सार्वजनिक",
+      "options": [
+        "स्वास्थ्य",
+        "राजनीति तथा शासन",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234689",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-afeb4d049392cb9331",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — भोटेकोशी बाढीमा बेपत्ता थप एक जनाको पहिचान खुल्यो",
+      "options": [
+        "वातावरण तथा विपद्",
+        "शिक्षा",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234688",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-99537570a9c2779475",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — यस्ता छन् प्रधानमन्त्री कार्यालयका दुई साताका काम",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2027/01/01/two-week-tasks-prime-ministers-office/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
       "id": "news-topic-0505c13d58d52d65c7",
       "topic": "समाचार विषय पहिचान",
       "level": "समसामयिक",
@@ -126334,23 +126419,6 @@
       "news_source": "Himal Press",
       "news_date": "2027-01-01",
       "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-source-0505c13d58d52d65c7",
-      "topic": "समाचार स्रोत",
-      "level": "समसामयिक",
-      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — युनिफिलको बिदाइ, गोलन हाइट्सको झट्का र नेपालको शान्ति कूटनीति",
-      "options": [
-        "Himal Press",
-        "Khabarhub",
-        "गोरखापत्र दैनिक",
-        "Ratopati"
-      ],
-      "answer": 0,
-      "explanation": "यो समाचारको स्रोत Himal Press हो।",
-      "source": "https://himalpress.com/2027/01/01/unifils-farewell-golan-heights-shock-nepals-peace/",
-      "news_source": "Himal Press",
-      "news_date": "2027-01-01"
     },
     {
       "id": "news-topic-feb4b79590d87d236b",
