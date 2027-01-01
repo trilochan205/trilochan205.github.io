@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T21:18:49.579320+00:00",
-  "total": 6775,
-  "generated_from_news": 6672,
+  "updated": "2027-01-01T02:02:15.276321+00:00",
+  "total": 6923,
+  "generated_from_news": 6820,
   "questions": [
     {
       "id": "constitution-001",
@@ -112678,24 +112678,6 @@
       "news_date": "2026-12-31"
     },
     {
-      "id": "news-topic-cd00c5d8762b5ad6fb",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शार्क ट्यांकबाट ‘लेकबेसी’ ले पायो डेढ करोड लगानी",
-      "options": [
-        "अर्थतन्त्र तथा बजेट",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2027/01/2088589/lekbase-receives-rs-15-million-investment-from-shark-tank",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-cd00c5d8762b5ad6fb",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -112796,24 +112778,6 @@
       "source": "https://gorkhapatraonline.com/news/234613",
       "news_source": "गोरखापत्र दैनिक",
       "news_date": "2026-12-31"
-    },
-    {
-      "id": "news-topic-fb5b38c1eac2fb2bc2",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — क्वारेन्टाइन स्थापनाका लागि प्रधानमन्त्रीलाई ज्ञापनपत्र",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://gorkhapatraonline.com/news/234613",
-      "news_source": "गोरखापत्र दैनिक",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-fb5b38c1eac2fb2bc2",
@@ -112918,24 +112882,6 @@
       "news_date": "2026-12-31"
     },
     {
-      "id": "news-topic-c06f0178fc1082ab7b",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सरकारको रवैया लोकतान्त्रिक ढंगको देखिएको छैन : विश्वप्रकाश शर्मा [भिडियो]",
-      "options": [
-        "राजनीति तथा शासन",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalsamaya.com/detail/149007",
-      "news_source": "Nepal Samaya",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-c06f0178fc1082ab7b",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -112968,24 +112914,6 @@
       "source": "https://nepalsamaya.com/detail/149006",
       "news_source": "Nepal Samaya",
       "news_date": "2026-12-31"
-    },
-    {
-      "id": "news-topic-a93db7a597a99a67ce",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मेलमिलापसम्बन्धी विधेयकमा आठ विषय टुङ्ग्याउनुपर्ने छ : मन्त्री गौतम [भिडियो]",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalsamaya.com/detail/149006",
-      "news_source": "Nepal Samaya",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-a93db7a597a99a67ce",
@@ -113022,24 +112950,6 @@
       "news_date": "2026-12-31"
     },
     {
-      "id": "news-topic-35f51e7440356a27a8",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘हिप्पी स्टे’ ले पायो शार्क ट्यांकबाट २ करोड लगानी",
-      "options": [
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य",
-        "अर्थतन्त्र तथा बजेट"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2088586/hippie-stay-gets-20-million-rupees-investment-from-shark-tank",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-35f51e7440356a27a8",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -113072,24 +112982,6 @@
       "source": "https://nepalsamaya.com/detail/149005",
       "news_source": "Nepal Samaya",
       "news_date": "2026-12-31"
-    },
-    {
-      "id": "news-topic-3444147aa7d81d7dfd",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सिंहदरबार नजिक डिल्लीबजारमा सरकारविरुद्ध विप्लव समूहका युवाहरूको मसाल जुलुस [भिडियो]",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "शिक्षा"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalsamaya.com/detail/149005",
-      "news_source": "Nepal Samaya",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-3444147aa7d81d7dfd",
@@ -113364,24 +113256,6 @@
       "news_date": "2026-12-31"
     },
     {
-      "id": "news-topic-3e2143bbdeae114fc5",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एक करोडको बैंक ग्यारेन्टी बुझाएर रिहा भए माधवकुमार नेपाल",
-      "options": [
-        "अर्थतन्त्र तथा बजेट",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/31/madhav-kumar-nepal-released-after-paying-a-bank-guarantee-of-rs-10-million/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-3e2143bbdeae114fc5",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -113414,24 +113288,6 @@
       "source": "https://www.setopati.com/sports/cricket/406117",
       "news_source": "Setopati",
       "news_date": "2026-12-31"
-    },
-    {
-      "id": "news-topic-18db34c0fe4cf38432",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — लस एन्जलस ओलम्पिकमा क्रिकेट : पाँच टोली पक्का, एक स्थानका लागि आठ टोली भिड्ने",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "खेलकुद"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.setopati.com/sports/cricket/406117",
-      "news_source": "Setopati",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-18db34c0fe4cf38432",
@@ -113500,24 +113356,6 @@
       "source": "https://himalpress.com/2026/12/31/we-complete-construction-expressway-per-governments-commitment/",
       "news_source": "Himal Press",
       "news_date": "2026-12-31"
-    },
-    {
-      "id": "news-topic-0c825da63fbf446437",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सरकारको प्रतिबद्धताअनुसार द्रुतमार्ग निर्माण सम्पन्न गर्छौँ : प्रधानसेनापति",
-      "options": [
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/31/we-complete-construction-expressway-per-governments-commitment/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-0c825da63fbf446437",
@@ -113707,42 +113545,6 @@
       "news_date": "2026-12-31"
     },
     {
-      "id": "news-topic-d60aaf7076901e11f6",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अमेरिकी नाकाबन्दीले कसरी ध्वस्त भए क्युबाका नमुना विद्यालय ?",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "शिक्षा",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2088007/how-did-the-us-embargo-destroy-cubas-model-schools",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-0943e7649862f6f353",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ओरालो सेयर बजारलाई बैंकिङले कति थेग्ला ?",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "अर्थतन्त्र तथा बजेट"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2088441/how-much-will-banking-bear-the-fall-in-the-stock-market",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-date-1956ca861f1d53aea1",
       "topic": "समाचारको मिति",
       "level": "समसामयिक",
@@ -113758,24 +113560,6 @@
       "source": "https://nepalnews.com/2026/12/31/pokhara-baglung-road-repair-work-in-full-swing/",
       "news_source": "NepalNews",
       "news_date": "2026-12-31"
-    },
-    {
-      "id": "news-topic-1956ca861f1d53aea1",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पोखरा–बागलुङ सडक मर्मत कार्य तीव्र",
-      "options": [
-        "पूर्वाधार तथा यातायात",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/31/pokhara-baglung-road-repair-work-in-full-swing/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-1956ca861f1d53aea1",
@@ -113982,24 +113766,6 @@
       "news_date": "2026-12-31"
     },
     {
-      "id": "news-topic-a1c88baf7c2a01aa81",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — रातोपाटी प्रभाव : पिडारी चोकको रेल्वे समपार मर्मत, सीता चोकको गेट आधिकारिक बनाइँदै",
-      "options": [
-        "पूर्वाधार तथा यातायात",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615515/ratopati-effect-railway-level-crossing-at-pidari-chowk-being-repaired-sita-chowk-gate-being-made-official",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-a1c88baf7c2a01aa81",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -114204,24 +113970,6 @@
       "news_date": "2026-12-31"
     },
     {
-      "id": "news-topic-fefc16ce95707d4678",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विद्यालय कर्मचारी, राहत, ईसीडी शिक्षकबारे सरकारले गर्‍यो यस्तो निर्णय",
-      "options": [
-        "समाज तथा संस्कृति",
-        "विज्ञान तथा प्रविधि",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://himalpress.com/2026/12/31/government-such-decision-regarding-school-employees-relief/",
-      "news_source": "Himal Press",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-source-fefc16ce95707d4678",
       "topic": "समाचार स्रोत",
       "level": "समसामयिक",
@@ -114288,24 +114036,6 @@
       "source": "https://nepalnews.com/2026/12/31/teacher-transfer-made-easy-one-stop-facility-for-special-education-teachers-and-staff/",
       "news_source": "NepalNews",
       "news_date": "2026-12-31"
-    },
-    {
-      "id": "news-topic-1568bb3653d424b289",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शिक्षक सरुवा सहज, विशेष शिक्षाका शिक्षक-कर्मचारीलाई एकमुष्ट सुविधा",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "विज्ञान तथा प्रविधि",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/31/teacher-transfer-made-easy-one-stop-facility-for-special-education-teachers-and-staff/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
     },
     {
       "id": "news-source-1568bb3653d424b289",
@@ -114495,6 +114225,3024 @@
       "news_date": "2026-12-31"
     },
     {
+      "id": "news-date-cee12fbb3131200e38",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सन् २०२७ को पहिलो सूर्योदय, तस्बिरहरू",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615545/first-sunrise-of-2027-photos",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-cee12fbb3131200e38",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सन् २०२७ को पहिलो सूर्योदय, तस्बिरहरू",
+      "options": [
+        "Himalkhabar",
+        "Ratopati",
+        "गोरखापत्र दैनिक",
+        "Nepal Samaya"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615545/first-sunrise-of-2027-photos",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-872f8121b110870ba6",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — कति पुग्यो इन्धनको मूल्य ? आयो नयाँ सूचना !",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://khabarhub.com/2027/01/1063876/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-872f8121b110870ba6",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — कति पुग्यो इन्धनको मूल्य ? आयो नयाँ सूचना !",
+      "options": [
+        "OnlineKhabar",
+        "NepalNews",
+        "Nepal Samaya",
+        "Khabarhub"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2027/01/1063876/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-2149f5248952823eed",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — गगन थापाले दिए अङ्ग्रेजी नयाँ वर्षको शुभकामना",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalnews.com/2027/01/01/gagan-thapa-wishes-new-year-in-english/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-2149f5248952823eed",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — गगन थापाले दिए अङ्ग्रेजी नयाँ वर्षको शुभकामना",
+      "options": [
+        "NepalNews",
+        "Ratopati",
+        "Setopati",
+        "Himal Press"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2027/01/01/gagan-thapa-wishes-new-year-in-english/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-db9f7cbd15516dbc09",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — १०२ वर्ष अघिको गोर्खापत्र",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://gorkhapatraonline.com/news/234640",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-db9f7cbd15516dbc09",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — १०२ वर्ष अघिको गोर्खापत्र",
+      "options": [
+        "Khabarhub",
+        "Himal Press",
+        "गोरखापत्र दैनिक",
+        "Himalkhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234640",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-f5dbc52a1ff25ebb2b",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — चार्टर्ड उडानमार्फत नेपालमा बैठक",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://gorkhapatraonline.com/news/234639",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-f5dbc52a1ff25ebb2b",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — चार्टर्ड उडानमार्फत नेपालमा बैठक",
+      "options": [
+        "Nepal Samaya",
+        "OnlineKhabar",
+        "गोरखापत्र दैनिक",
+        "Himalkhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234639",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-71847ec6568ce2b7ee",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तराई र उपत्यकामा बाक्लो हुस्सु, कोशी र गण्डकीका उच्च भेगमा हल्का हिमपातको सम्भावना",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088608/dense-fog-in-the-terai-and-valley-light-snowfall-possible-in-the-higher-reaches-of-koshi-and-gandaki",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-71847ec6568ce2b7ee",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तराई र उपत्यकामा बाक्लो हुस्सु, कोशी र गण्डकीका उच्च भेगमा हल्का हिमपातको सम्भावना",
+      "options": [
+        "समाज तथा संस्कृति",
+        "वातावरण तथा विपद्",
+        "स्वास्थ्य",
+        "शिक्षा"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088608/dense-fog-in-the-terai-and-valley-light-snowfall-possible-in-the-higher-reaches-of-koshi-and-gandaki",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-71847ec6568ce2b7ee",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तराई र उपत्यकामा बाक्लो हुस्सु, कोशी र गण्डकीका उच्च भेगमा हल्का हिमपातको सम्भावना",
+      "options": [
+        "Nepal Samaya",
+        "Himalkhabar",
+        "NepalNews",
+        "OnlineKhabar"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088608/dense-fog-in-the-terai-and-valley-light-snowfall-possible-in-the-higher-reaches-of-koshi-and-gandaki",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-3d9efbf3e2977b82ed",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आजको राशिफल",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://gorkhapatraonline.com/news/234638",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-3d9efbf3e2977b82ed",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आजको राशिफल",
+      "options": [
+        "NepalNews",
+        "Khabarhub",
+        "Ratopati",
+        "गोरखापत्र दैनिक"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234638",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-99908fce569b7323f4",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अंग्रेजी नयाँ वर्ष २०२७ को स्वागतमा झुम्यो ठमेल",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088605/thamel-shines-to-welcome-english-new-year-2027",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-99908fce569b7323f4",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अंग्रेजी नयाँ वर्ष २०२७ को स्वागतमा झुम्यो ठमेल",
+      "options": [
+        "Ratopati",
+        "Khabarhub",
+        "OnlineKhabar",
+        "गोरखापत्र दैनिक"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088605/thamel-shines-to-welcome-english-new-year-2027",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-fd890e8ada7f98a390",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सत्ता फेरियो, देश छाड्नेको लर्को रोकिएन",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615544/the-government-changed-but-the-flow-of-people-leaving-the-country-did-not-stop",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-fd890e8ada7f98a390",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सत्ता फेरियो, देश छाड्नेको लर्को रोकिएन",
+      "options": [
+        "Himal Press",
+        "Ratopati",
+        "NepalNews",
+        "Himalkhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615544/the-government-changed-but-the-flow-of-people-leaving-the-country-did-not-stop",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-63a102269280e3013d",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — जीतपुर-सिमरामा मेयरका आकांक्षीको दौडधुप",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088250/mayoral-aspirants-race-in-jitpur-simra",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-63a102269280e3013d",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — जीतपुर-सिमरामा मेयरका आकांक्षीको दौडधुप",
+      "options": [
+        "OnlineKhabar",
+        "गोरखापत्र दैनिक",
+        "Himal Press",
+        "Nepal Samaya"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088250/mayoral-aspirants-race-in-jitpur-simra",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-20c4c13e00bbdb4f3b",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अंग्रेजी नयाँ वर्षमा सौराहाका होटल भरिभराउ, व्यवसायी उत्साहित",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalnews.com/2027/01/01/sauraha-hotels-are-full-on-new-years-eve-businessmen-are-excited/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-20c4c13e00bbdb4f3b",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अंग्रेजी नयाँ वर्षमा सौराहाका होटल भरिभराउ, व्यवसायी उत्साहित",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "NepalNews",
+        "Setopati",
+        "OnlineKhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2027/01/01/sauraha-hotels-are-full-on-new-years-eve-businessmen-are-excited/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-9d4e022d20d8c0994b",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — जनादेशसँगै सरकारप्रतिको भरोसा",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://gorkhapatraonline.com/news/234637",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-9d4e022d20d8c0994b",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जनादेशसँगै सरकारप्रतिको भरोसा",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234637",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-9d4e022d20d8c0994b",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — जनादेशसँगै सरकारप्रतिको भरोसा",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Setopati",
+        "NepalNews",
+        "Nepal Samaya"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234637",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-c547cacca12b52b8d3",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आज टोपी दिवस",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://himalpress.com/2027/01/01/today-hat-day/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-c547cacca12b52b8d3",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आज टोपी दिवस",
+      "options": [
+        "Setopati",
+        "Himal Press",
+        "Himalkhabar",
+        "OnlineKhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2027/01/01/today-hat-day/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-6fbb95fd73d8e7f4e8",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मोटरसाइकलको ठक्करबाट एक महिलाको मृत्यु",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://gorkhapatraonline.com/news/234636",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-6fbb95fd73d8e7f4e8",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मोटरसाइकलको ठक्करबाट एक महिलाको मृत्यु",
+      "options": [
+        "Setopati",
+        "गोरखापत्र दैनिक",
+        "NepalNews",
+        "Himal Press"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234636",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-462c0d263c255913c3",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — तराईमा हुस्सु र हिमाली क्षेत्रमा हिमपातको सम्भावना",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalsamaya.com/detail/149014",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-462c0d263c255913c3",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — तराईमा हुस्सु र हिमाली क्षेत्रमा हिमपातको सम्भावना",
+      "options": [
+        "स्वास्थ्य",
+        "वातावरण तथा विपद्",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalsamaya.com/detail/149014",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-462c0d263c255913c3",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — तराईमा हुस्सु र हिमाली क्षेत्रमा हिमपातको सम्भावना",
+      "options": [
+        "Nepal Samaya",
+        "Khabarhub",
+        "Ratopati",
+        "Setopati"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/149014",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-66738cb76ecfa13398",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अर्थ मन्त्रालयका सबै कागजात अब हुलाकमार्फत देशभर पुर्‍याइने",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://himalpress.com/2027/01/01/all-documents-ministry-finance-now-delivered-nationwide/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-66738cb76ecfa13398",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अर्थ मन्त्रालयका सबै कागजात अब हुलाकमार्फत देशभर पुर्‍याइने",
+      "options": [
+        "Himal Press",
+        "OnlineKhabar",
+        "Ratopati",
+        "Khabarhub"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2027/01/01/all-documents-ministry-finance-now-delivered-nationwide/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-3b460d366025a425d8",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — पेट्रोलियम पदार्थ र एलपी ग्यासको मूल्य यथावत",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://gorkhapatraonline.com/news/234635",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-3b460d366025a425d8",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — पेट्रोलियम पदार्थ र एलपी ग्यासको मूल्य यथावत",
+      "options": [
+        "Ratopati",
+        "Khabarhub",
+        "Himalkhabar",
+        "गोरखापत्र दैनिक"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234635",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-b9da16bbc1703f5295",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अङ्ग्रेजी नयाँ वर्ष : उपत्यकामा २४सै घण्टा ट्राफिक परिचालन",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalnews.com/2027/01/01/english-new-year-24-hour-traffic-operation-in-the-valley/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-b9da16bbc1703f5295",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अङ्ग्रेजी नयाँ वर्ष : उपत्यकामा २४सै घण्टा ट्राफिक परिचालन",
+      "options": [
+        "OnlineKhabar",
+        "NepalNews",
+        "Himalkhabar",
+        "Setopati"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2027/01/01/english-new-year-24-hour-traffic-operation-in-the-valley/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-28ce1a0fd899e92664",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — दुई निर्माण व्यवसायी तथा आपूर्तिकर्ता कालोसूचीमा",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalsamaya.com/detail/149013",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-28ce1a0fd899e92664",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — दुई निर्माण व्यवसायी तथा आपूर्तिकर्ता कालोसूचीमा",
+      "options": [
+        "Himalkhabar",
+        "Khabarhub",
+        "NepalNews",
+        "Nepal Samaya"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/149013",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-849eaeed48b877b57d",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मेलम्चीका किशोरीलाई आत्मसुरक्षा तालिम",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088602/self-defense-training-for-melamchi-girls",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-849eaeed48b877b57d",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मेलम्चीका किशोरीलाई आत्मसुरक्षा तालिम",
+      "options": [
+        "Khabarhub",
+        "OnlineKhabar",
+        "Nepal Samaya",
+        "Setopati"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088602/self-defense-training-for-melamchi-girls",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-6867e7894abaa98dde",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — जलवायु जोखिम न्यूनीकरण",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://gorkhapatraonline.com/news/234634",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-6867e7894abaa98dde",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — जलवायु जोखिम न्यूनीकरण",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "वातावरण तथा विपद्",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234634",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-6867e7894abaa98dde",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — जलवायु जोखिम न्यूनीकरण",
+      "options": [
+        "Nepal Samaya",
+        "NepalNews",
+        "गोरखापत्र दैनिक",
+        "Himalkhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234634",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-1988841782e0fb1d46",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मिस मंगोल नेपाल २०२७ को प्रमुख कार्यकारी अधिकृतमा जाङ्मु एन शेर्पा नियुक्त",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615543/jangmu-n-sherpa-appointed-as-ceo-of-miss-mongol-nepal-2027",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-1988841782e0fb1d46",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मिस मंगोल नेपाल २०२७ को प्रमुख कार्यकारी अधिकृतमा जाङ्मु एन शेर्पा नियुक्त",
+      "options": [
+        "Himal Press",
+        "Ratopati",
+        "Khabarhub",
+        "Nepal Samaya"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615543/jangmu-n-sherpa-appointed-as-ceo-of-miss-mongol-nepal-2027",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-144a0e17b92c13c976",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — नयाँ वर्षमा रंगियो सौराह, पर्यटकको भीड",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://himalpress.com/2027/01/01/sauraha-turns-colorful-new-years-eve-crowds/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-144a0e17b92c13c976",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — नयाँ वर्षमा रंगियो सौराह, पर्यटकको भीड",
+      "options": [
+        "Nepal Samaya",
+        "Ratopati",
+        "Himal Press",
+        "OnlineKhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2027/01/01/sauraha-turns-colorful-new-years-eve-crowds/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-29b94e0a11ea4db8ca",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सेताम्मे मुक्तिनाथ, तापक्रम माइनस १२ डिग्री",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://himalpress.com/2027/01/01/muktinath-setam-temperature-minus-12-degrees/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-29b94e0a11ea4db8ca",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सेताम्मे मुक्तिनाथ, तापक्रम माइनस १२ डिग्री",
+      "options": [
+        "Himalkhabar",
+        "Ratopati",
+        "Himal Press",
+        "Setopati"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2027/01/01/muktinath-setam-temperature-minus-12-degrees/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-3400c5d30307895e8f",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — युद्धका लागि पहिलेभन्दा बढी तयार रहेको ट्रम्पलाई इरानको चेतावनी",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.setopati.com/politics/406121",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-3400c5d30307895e8f",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — युद्धका लागि पहिलेभन्दा बढी तयार रहेको ट्रम्पलाई इरानको चेतावनी",
+      "options": [
+        "Setopati",
+        "Nepal Samaya",
+        "गोरखापत्र दैनिक",
+        "Khabarhub"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Setopati हो।",
+      "source": "https://www.setopati.com/politics/406121",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-5d29830e7413e85fbd",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — बाढी प्रभावित बालबालिकाको संरक्षण",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://gorkhapatraonline.com/news/234633",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-5d29830e7413e85fbd",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — बाढी प्रभावित बालबालिकाको संरक्षण",
+      "options": [
+        "शिक्षा",
+        "वातावरण तथा विपद्",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234633",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-5d29830e7413e85fbd",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — बाढी प्रभावित बालबालिकाको संरक्षण",
+      "options": [
+        "Ratopati",
+        "Khabarhub",
+        "OnlineKhabar",
+        "गोरखापत्र दैनिक"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234633",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-658e95c44a3c6e427e",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — नयाँ वर्षमा उल्लासमय रह्यो ठमेल",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://himalpress.com/2027/01/01/thamel-joyous-place-new-year/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-658e95c44a3c6e427e",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — नयाँ वर्षमा उल्लासमय रह्यो ठमेल",
+      "options": [
+        "Setopati",
+        "Himal Press",
+        "Himalkhabar",
+        "गोरखापत्र दैनिक"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2027/01/01/thamel-joyous-place-new-year/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-d2f301d2c3173d35ed",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सिड्नीमा नयाँ वर्षको आतिशबाजी हेर्न ११ लाखभन्दा बढी दर्शकको भीड",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalsamaya.com/detail/149012",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-d2f301d2c3173d35ed",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सिड्नीमा नयाँ वर्षको आतिशबाजी हेर्न ११ लाखभन्दा बढी दर्शकको भीड",
+      "options": [
+        "OnlineKhabar",
+        "Nepal Samaya",
+        "Setopati",
+        "Himal Press"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/149012",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-633d70c790428418b0",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अमेरिकी डलरसहित अधिकांश विदेशी मुद्राको भाउ घट्यो, आज कति छ?",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.setopati.com/social/406120",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-633d70c790428418b0",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अमेरिकी डलरसहित अधिकांश विदेशी मुद्राको भाउ घट्यो, आज कति छ?",
+      "options": [
+        "Nepal Samaya",
+        "NepalNews",
+        "Ratopati",
+        "Setopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Setopati हो।",
+      "source": "https://www.setopati.com/social/406120",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-cd83e1ce5e58fece77",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आजदेखि इस्वी संवत् २०२७ सुरु",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalnews.com/2027/01/01/the-year-2027-ad-begins-today/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-cd83e1ce5e58fece77",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आजदेखि इस्वी संवत् २०२७ सुरु",
+      "options": [
+        "Himalkhabar",
+        "गोरखापत्र दैनिक",
+        "NepalNews",
+        "Nepal Samaya"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2027/01/01/the-year-2027-ad-begins-today/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-2b377ebec3c42abd3c",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — नेपालमा प्रेस स्वतन्त्रता उल्लंघनका घटना घटे पनि पत्रकारमाथि धम्की र अवरोध कायमै",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalsamaya.com/detail/149011",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-2b377ebec3c42abd3c",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — नेपालमा प्रेस स्वतन्त्रता उल्लंघनका घटना घटे पनि पत्रकारमाथि धम्की र अवरोध कायमै",
+      "options": [
+        "Himal Press",
+        "Himalkhabar",
+        "Nepal Samaya",
+        "NepalNews"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/149011",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-8d9395b6f162879fea",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सन् २०२७ मा उडेर २०२६ मै अवतरण हुने ३७ उडान : यात्रुले दुईपटक मनाउन पाउनेछन् नयाँ वर्ष",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088599/37-flights-departing-in-2027-and-landing-in-2026-passengers-will-be-able-to-celebrate-the-new-year-twice",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-8d9395b6f162879fea",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सन् २०२७ मा उडेर २०२६ मै अवतरण हुने ३७ उडान : यात्रुले दुईपटक मनाउन पाउनेछन् नयाँ वर्ष",
+      "options": [
+        "Himalkhabar",
+        "Himal Press",
+        "Khabarhub",
+        "OnlineKhabar"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088599/37-flights-departing-in-2027-and-landing-in-2026-passengers-will-be-able-to-celebrate-the-new-year-twice",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-7eed42570c136c7df4",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalsamaya.com/detail/149010",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-7eed42570c136c7df4",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "options": [
+        "NepalNews",
+        "Khabarhub",
+        "Nepal Samaya",
+        "OnlineKhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Nepal Samaya हो।",
+      "source": "https://nepalsamaya.com/detail/149010",
+      "news_source": "Nepal Samaya",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-dd0440261cd046bd62",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सन् २०२६ मा नेपाली खेलकुद",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://gorkhapatraonline.com/news/234632",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-dd0440261cd046bd62",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सन् २०२६ मा नेपाली खेलकुद",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य",
+        "खेलकुद"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234632",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-dd0440261cd046bd62",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सन् २०२६ मा नेपाली खेलकुद",
+      "options": [
+        "Himalkhabar",
+        "Himal Press",
+        "गोरखापत्र दैनिक",
+        "Ratopati"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234632",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-b0c5567ae9813a1f88",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — रुस-युक्रेन युद्धविराम",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalnews.com/2027/01/01/russia-ukraine-ceasefire/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-b0c5567ae9813a1f88",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — रुस-युक्रेन युद्धविराम",
+      "options": [
+        "NepalNews",
+        "OnlineKhabar",
+        "गोरखापत्र दैनिक",
+        "Khabarhub"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2027/01/01/russia-ukraine-ceasefire/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-6f7a4114dd13c30242",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — गर्मीको तुलनामा जाडोमा किन धेरै गर्नुपर्छ छालाको हेरचाह ?",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615468/why-do-you-need-to-take-more-care-of-your-skin-in-winter-than-in-summer",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-6f7a4114dd13c30242",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — गर्मीको तुलनामा जाडोमा किन धेरै गर्नुपर्छ छालाको हेरचाह ?",
+      "options": [
+        "Ratopati",
+        "गोरखापत्र दैनिक",
+        "Nepal Samaya",
+        "OnlineKhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615468/why-do-you-need-to-take-more-care-of-your-skin-in-winter-than-in-summer",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-2fc02fd699e604be71",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — पत्नीसँगको सेल्फी पोस्ट गर्दै गगन थापाले दिए नयाँ वर्षको शुभकामना",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://khabarhub.com/2027/01/1063873/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-2fc02fd699e604be71",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — पत्नीसँगको सेल्फी पोस्ट गर्दै गगन थापाले दिए नयाँ वर्षको शुभकामना",
+      "options": [
+        "Ratopati",
+        "Setopati",
+        "गोरखापत्र दैनिक",
+        "Khabarhub"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2027/01/1063873/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-fcf962067f816e4168",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — कश्मिरमा भीषण हिमपहिरो : कम्तीमा ३१ जनाको मृत्यु, २५ बेपत्ता",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalnews.com/2027/01/01/massive-avalanche-in-kashmir-at-least-31-dead-25-missing/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-fcf962067f816e4168",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — कश्मिरमा भीषण हिमपहिरो : कम्तीमा ३१ जनाको मृत्यु, २५ बेपत्ता",
+      "options": [
+        "वातावरण तथा विपद्",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "शिक्षा"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2027/01/01/massive-avalanche-in-kashmir-at-least-31-dead-25-missing/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-fcf962067f816e4168",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — कश्मिरमा भीषण हिमपहिरो : कम्तीमा ३१ जनाको मृत्यु, २५ बेपत्ता",
+      "options": [
+        "Himal Press",
+        "NepalNews",
+        "Nepal Samaya",
+        "OnlineKhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2027/01/01/massive-avalanche-in-kashmir-at-least-31-dead-25-missing/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-63d70f961b71c1cf5e",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मधेसको ‘लाइफलाइन’ हुलाकी राजमार्ग निर्माण वर्षौंदेखि अधुरै",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615542/construction-of-the-postal-highway-the-lifeline-of-madhes-has-been-incomplete-for-years",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-63d70f961b71c1cf5e",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मधेसको ‘लाइफलाइन’ हुलाकी राजमार्ग निर्माण वर्षौंदेखि अधुरै",
+      "options": [
+        "Ratopati",
+        "Setopati",
+        "Khabarhub",
+        "Himal Press"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615542/construction-of-the-postal-highway-the-lifeline-of-madhes-has-been-incomplete-for-years",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-5df7c97bc6d4c95fe9",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — पन्थलाई भेषजविन्दु साहित्यिक पुरस्कार",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://gorkhapatraonline.com/news/234631",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-5df7c97bc6d4c95fe9",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पन्थलाई भेषजविन्दु साहित्यिक पुरस्कार",
+      "options": [
+        "समाज तथा संस्कृति",
+        "विज्ञान तथा प्रविधि",
+        "स्वास्थ्य",
+        "शिक्षा"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://gorkhapatraonline.com/news/234631",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-5df7c97bc6d4c95fe9",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — पन्थलाई भेषजविन्दु साहित्यिक पुरस्कार",
+      "options": [
+        "Ratopati",
+        "गोरखापत्र दैनिक",
+        "NepalNews",
+        "Himal Press"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत गोरखापत्र दैनिक हो।",
+      "source": "https://gorkhapatraonline.com/news/234631",
+      "news_source": "गोरखापत्र दैनिक",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-6f027f59c40fbf09c8",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — कश्मिरमा भीषण हिमपहिरो : कम्तीमा ३१ जनाको मृत्यु, २५ बेपत्ता",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://khabarhub.com/2027/01/1063870/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-6f027f59c40fbf09c8",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — कश्मिरमा भीषण हिमपहिरो : कम्तीमा ३१ जनाको मृत्यु, २५ बेपत्ता",
+      "options": [
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "वातावरण तथा विपद्",
+        "शिक्षा"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://khabarhub.com/2027/01/1063870/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-6f027f59c40fbf09c8",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — कश्मिरमा भीषण हिमपहिरो : कम्तीमा ३१ जनाको मृत्यु, २५ बेपत्ता",
+      "options": [
+        "OnlineKhabar",
+        "Khabarhub",
+        "NepalNews",
+        "Nepal Samaya"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2027/01/1063870/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-06aa6bf6f99537beba",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मेची भन्सारको राजस्व संकलन लक्ष्यभन्दा बढी",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalnews.com/2027/01/01/mechi-customs-revenue-collection-exceeds-target/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-06aa6bf6f99537beba",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मेची भन्सारको राजस्व संकलन लक्ष्यभन्दा बढी",
+      "options": [
+        "शिक्षा",
+        "स्वास्थ्य",
+        "समाज तथा संस्कृति",
+        "अर्थतन्त्र तथा बजेट"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2027/01/01/mechi-customs-revenue-collection-exceeds-target/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-06aa6bf6f99537beba",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मेची भन्सारको राजस्व संकलन लक्ष्यभन्दा बढी",
+      "options": [
+        "NepalNews",
+        "Khabarhub",
+        "Nepal Samaya",
+        "OnlineKhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2027/01/01/mechi-customs-revenue-collection-exceeds-target/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-876ee847af7f41af3c",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — विपद् प्रभावितको आवास पुनर्निर्माण अनुदान कार्यविधि स्वीकृत",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615541/housing-reconstruction-grant-procedure-for-disaster-affected-people-approved",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-876ee847af7f41af3c",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विपद् प्रभावितको आवास पुनर्निर्माण अनुदान कार्यविधि स्वीकृत",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "वातावरण तथा विपद्",
+        "स्वास्थ्य"
+      ],
+      "answer": 2,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615541/housing-reconstruction-grant-procedure-for-disaster-affected-people-approved",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-876ee847af7f41af3c",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — विपद् प्रभावितको आवास पुनर्निर्माण अनुदान कार्यविधि स्वीकृत",
+      "options": [
+        "Himal Press",
+        "Khabarhub",
+        "Ratopati",
+        "OnlineKhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615541/housing-reconstruction-grant-procedure-for-disaster-affected-people-approved",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-e0ed94ef72a469c22e",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — परराष्ट्रमन्त्री खनालमार्फत सिरियाली राष्ट्रपतिले पठाए इजरायललाई सुरक्षा वार्ताको सन्देश",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615540/syrian-president-sends-message-of-security-talks-to-israel-through-foreign-minister-khanal",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-e0ed94ef72a469c22e",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — परराष्ट्रमन्त्री खनालमार्फत सिरियाली राष्ट्रपतिले पठाए इजरायललाई सुरक्षा वार्ताको सन्देश",
+      "options": [
+        "स्वास्थ्य",
+        "राजनीति तथा शासन",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615540/syrian-president-sends-message-of-security-talks-to-israel-through-foreign-minister-khanal",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-e0ed94ef72a469c22e",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — परराष्ट्रमन्त्री खनालमार्फत सिरियाली राष्ट्रपतिले पठाए इजरायललाई सुरक्षा वार्ताको सन्देश",
+      "options": [
+        "Ratopati",
+        "Khabarhub",
+        "Nepal Samaya",
+        "Setopati"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615540/syrian-president-sends-message-of-security-talks-to-israel-through-foreign-minister-khanal",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-8d574f91bbfa24939a",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — घट्यो काठमाडौँको न्यूनतम तापक्रम",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://himalpress.com/2027/01/01/kathmandus-minimum-temperature-drops-3/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-8d574f91bbfa24939a",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — घट्यो काठमाडौँको न्यूनतम तापक्रम",
+      "options": [
+        "Himal Press",
+        "Ratopati",
+        "Setopati",
+        "Himalkhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2027/01/01/kathmandus-minimum-temperature-drops-3/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-e5a98aa32e54784b02",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — बङ्गलादेशः सन् २०२६ मा भीडजन्य हिंसाबाट २२८ जनाको मृत्यु",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615539/bangladesh-228-people-died-in-mob-violence-in-2026",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-e5a98aa32e54784b02",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — बङ्गलादेशः सन् २०२६ मा भीडजन्य हिंसाबाट २२८ जनाको मृत्यु",
+      "options": [
+        "Ratopati",
+        "Khabarhub",
+        "Himalkhabar",
+        "OnlineKhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615539/bangladesh-228-people-died-in-mob-violence-in-2026",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-602a8d2a3082e2c5dc",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — हिमपातपछि ‘गुल्जार’ मुक्तिनाथ, पर्यटन व्यवसायी उत्साहित",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalnews.com/2027/01/01/muktinath-glorious-after-snowfall-tourism-entrepreneurs-excited/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-602a8d2a3082e2c5dc",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — हिमपातपछि ‘गुल्जार’ मुक्तिनाथ, पर्यटन व्यवसायी उत्साहित",
+      "options": [
+        "Setopati",
+        "गोरखापत्र दैनिक",
+        "Khabarhub",
+        "NepalNews"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2027/01/01/muktinath-glorious-after-snowfall-tourism-entrepreneurs-excited/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-ce7e11e6e0fa4f6b8b",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — दिल्लीमा कराते प्रतियोगिता जित्ने नेपाली टोली सम्मानित",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615538/nepali-team-honored-for-winning-karate-competition-in-delhi",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-ce7e11e6e0fa4f6b8b",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — दिल्लीमा कराते प्रतियोगिता जित्ने नेपाली टोली सम्मानित",
+      "options": [
+        "Ratopati",
+        "Nepal Samaya",
+        "Himalkhabar",
+        "OnlineKhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615538/nepali-team-honored-for-winning-karate-competition-in-delhi",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-08c2eed6e6784bf9f1",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — हिमपातपछि ‘गुल्जार’ मुक्तिनाथ, पर्यटन व्यवसायी उत्साहित",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615537/muktinath-glorious-after-snowfall-tourism-entrepreneurs-excited",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-08c2eed6e6784bf9f1",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — हिमपातपछि ‘गुल्जार’ मुक्तिनाथ, पर्यटन व्यवसायी उत्साहित",
+      "options": [
+        "Khabarhub",
+        "NepalNews",
+        "Ratopati",
+        "Nepal Samaya"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615537/muktinath-glorious-after-snowfall-tourism-entrepreneurs-excited",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-439dcca017ccff28f3",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — नयाँ वर्ष मनाउन उपत्यकामा २४सै घण्टा ट्राफिक परिचालन, मापसे जाँचमा कडाइ",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://khabarhub.com/2027/01/1063868/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-439dcca017ccff28f3",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — नयाँ वर्ष मनाउन उपत्यकामा २४सै घण्टा ट्राफिक परिचालन, मापसे जाँचमा कडाइ",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Ratopati",
+        "Nepal Samaya",
+        "Khabarhub"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2027/01/1063868/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-e1fdffa570b9b71251",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अंग्रेजी नयाँ वर्षमा भरिभराउ सौराहाका होटल, अकुपेन्सी ९० प्रतिशत नाघ्यो",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088593/sauraha-hotels-packed-for-english-new-year-occupancy-exceeds-90-percent",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-e1fdffa570b9b71251",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अंग्रेजी नयाँ वर्षमा भरिभराउ सौराहाका होटल, अकुपेन्सी ९० प्रतिशत नाघ्यो",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Ratopati",
+        "Himal Press",
+        "OnlineKhabar"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088593/sauraha-hotels-packed-for-english-new-year-occupancy-exceeds-90-percent",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-cb9ffafaa1cc4352c1",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मेची भन्सारको राजस्व सङ्कलन लक्ष्यभन्दा बढी",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615536/mechi-customs-revenue-collection-exceeds-target",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-cb9ffafaa1cc4352c1",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — मेची भन्सारको राजस्व सङ्कलन लक्ष्यभन्दा बढी",
+      "options": [
+        "समाज तथा संस्कृति",
+        "अर्थतन्त्र तथा बजेट",
+        "शिक्षा",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615536/mechi-customs-revenue-collection-exceeds-target",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-cb9ffafaa1cc4352c1",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मेची भन्सारको राजस्व सङ्कलन लक्ष्यभन्दा बढी",
+      "options": [
+        "Nepal Samaya",
+        "Setopati",
+        "Ratopati",
+        "Himal Press"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615536/mechi-customs-revenue-collection-exceeds-target",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-12fff4e0cec858cfc3",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — हिमपातपछि गुल्जार मुक्तिनाथ, अफसिजनमै पर्यटक बढ्ने आशा",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.setopati.com/social/406119",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-12fff4e0cec858cfc3",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — हिमपातपछि गुल्जार मुक्तिनाथ, अफसिजनमै पर्यटक बढ्ने आशा",
+      "options": [
+        "वातावरण तथा विपद्",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "शिक्षा"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.setopati.com/social/406119",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-12fff4e0cec858cfc3",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — हिमपातपछि गुल्जार मुक्तिनाथ, अफसिजनमै पर्यटक बढ्ने आशा",
+      "options": [
+        "Himalkhabar",
+        "Setopati",
+        "Khabarhub",
+        "Himal Press"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Setopati हो।",
+      "source": "https://www.setopati.com/social/406119",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-f9f3e0000f63961951",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — कांग्रेसको बारा जिल्ला पदाधिकारीमा यादव समूह निर्वाचित",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615535/yadav-group-elected-as-congress-bara-district-office-bearer",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-f9f3e0000f63961951",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — कांग्रेसको बारा जिल्ला पदाधिकारीमा यादव समूह निर्वाचित",
+      "options": [
+        "Setopati",
+        "NepalNews",
+        "Ratopati",
+        "OnlineKhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615535/yadav-group-elected-as-congress-bara-district-office-bearer",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-d05d4ac789ba781c5a",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — ढोरवाराही मन्दिरको सुरक्षामा आधुनिक प्रविधि",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615534/modern-technology-in-the-security-of-dhorbarahi-temple",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-d05d4ac789ba781c5a",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ढोरवाराही मन्दिरको सुरक्षामा आधुनिक प्रविधि",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "विज्ञान तथा प्रविधि"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615534/modern-technology-in-the-security-of-dhorbarahi-temple",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-d05d4ac789ba781c5a",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — ढोरवाराही मन्दिरको सुरक्षामा आधुनिक प्रविधि",
+      "options": [
+        "Nepal Samaya",
+        "Ratopati",
+        "OnlineKhabar",
+        "Khabarhub"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615534/modern-technology-in-the-security-of-dhorbarahi-temple",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-2d8fdc8f3ffa6cd189",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आज अंग्रेजी नयाँ वर्ष",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.setopati.com/social/406118",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-2d8fdc8f3ffa6cd189",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आज अंग्रेजी नयाँ वर्ष",
+      "options": [
+        "Khabarhub",
+        "Setopati",
+        "Ratopati",
+        "Himal Press"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Setopati हो।",
+      "source": "https://www.setopati.com/social/406118",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-936b7e2ee18ac0c3d5",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अङ्ग्रेजी नयाँ वर्षमा सौराहाका होटल भरिभराउ, व्यवसायी उत्साहित",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615533/sauraha-hotels-are-full-on-the-english-new-year-businessmen-are-excited",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-936b7e2ee18ac0c3d5",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अङ्ग्रेजी नयाँ वर्षमा सौराहाका होटल भरिभराउ, व्यवसायी उत्साहित",
+      "options": [
+        "Himalkhabar",
+        "गोरखापत्र दैनिक",
+        "Ratopati",
+        "Nepal Samaya"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615533/sauraha-hotels-are-full-on-the-english-new-year-businessmen-are-excited",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-118e4838a8f0850911",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://nepalnews.com/2027/01/01/this-is-the-foreign-currency-exchange-rate-for-today/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-118e4838a8f0850911",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "options": [
+        "NepalNews",
+        "Nepal Samaya",
+        "Himalkhabar",
+        "OnlineKhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत NepalNews हो।",
+      "source": "https://nepalnews.com/2027/01/01/this-is-the-foreign-currency-exchange-rate-for-today/",
+      "news_source": "NepalNews",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-3ce9204cb1b352dfe0",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — ३ प्रदेशमा बाक्लो हुस्सु लाग्ने, केही स्थानमा वर्षा पनि हुने",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://himalpress.com/2027/01/01/dense-fog-expected-3-provinces-rain-expected/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-3ce9204cb1b352dfe0",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — ३ प्रदेशमा बाक्लो हुस्सु लाग्ने, केही स्थानमा वर्षा पनि हुने",
+      "options": [
+        "Himal Press",
+        "गोरखापत्र दैनिक",
+        "Nepal Samaya",
+        "NepalNews"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2027/01/01/dense-fog-expected-3-provinces-rain-expected/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-24c01e4ac205af1702",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — ठमेलमा उल्लासमय रूपमा स्वागत गरियो अंग्रेजी नयाँ वर्ष २०२७",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 0,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615532/english-new-years-eve-celebrations-in-thamel",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-24c01e4ac205af1702",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — ठमेलमा उल्लासमय रूपमा स्वागत गरियो अंग्रेजी नयाँ वर्ष २०२७",
+      "options": [
+        "Himal Press",
+        "Setopati",
+        "Ratopati",
+        "Himalkhabar"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615532/english-new-years-eve-celebrations-in-thamel",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-b94993ed0adcb0d8b4",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — पश्चिमी वायुको प्रभाव : आज यी दुई प्रदेशमा हल्का वर्षा र हिमपातको सम्भावना",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615531/impact-of-westerly-winds-light-rain-and-snowfall-likely-in-these-two-provinces-today",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-b94993ed0adcb0d8b4",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पश्चिमी वायुको प्रभाव : आज यी दुई प्रदेशमा हल्का वर्षा र हिमपातको सम्भावना",
+      "options": [
+        "वातावरण तथा विपद्",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "शिक्षा"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615531/impact-of-westerly-winds-light-rain-and-snowfall-likely-in-these-two-provinces-today",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-b94993ed0adcb0d8b4",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — पश्चिमी वायुको प्रभाव : आज यी दुई प्रदेशमा हल्का वर्षा र हिमपातको सम्भावना",
+      "options": [
+        "OnlineKhabar",
+        "Nepal Samaya",
+        "गोरखापत्र दैनिक",
+        "Ratopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615531/impact-of-westerly-winds-light-rain-and-snowfall-likely-in-these-two-provinces-today",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-7ec40282be9485bf21",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अंग्रेजी नयाँ वर्षका दिन कस्तो छ त भाग्यफल?",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://himalpress.com/2027/01/01/what-english-new-years-day-fortune/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-7ec40282be9485bf21",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अंग्रेजी नयाँ वर्षका दिन कस्तो छ त भाग्यफल?",
+      "options": [
+        "Ratopati",
+        "Himal Press",
+        "OnlineKhabar",
+        "NepalNews"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2027/01/01/what-english-new-years-day-fortune/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-d635f6212c0116c0bb",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — चिसो मौसममा ठमेलको राप : अङ्ग्रेजी नयाँ वर्षको उल्लास",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://khabarhub.com/2027/01/1063865/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-topic-d635f6212c0116c0bb",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — चिसो मौसममा ठमेलको राप : अङ्ग्रेजी नयाँ वर्षको उल्लास",
+      "options": [
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "वातावरण तथा विपद्"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://khabarhub.com/2027/01/1063865/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-source-d635f6212c0116c0bb",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — चिसो मौसममा ठमेलको राप : अङ्ग्रेजी नयाँ वर्षको उल्लास",
+      "options": [
+        "Khabarhub",
+        "Himalkhabar",
+        "Nepal Samaya",
+        "Himal Press"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2027/01/1063865/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-2e252eb9ce882f0eb4",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आजबाट सन् २०२७ सुरु",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://himalpress.com/2027/01/01/2027-starts-today/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-2e252eb9ce882f0eb4",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आजबाट सन् २०२७ सुरु",
+      "options": [
+        "Himal Press",
+        "Setopati",
+        "NepalNews",
+        "Khabarhub"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2027/01/01/2027-starts-today/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-e4597ab1acec2000f6",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — इस्वी संवतको नयाँ वर्ष आजदेखि सुरु",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615530/the-new-year-of-the-christian-era-begins-today",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-e4597ab1acec2000f6",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — इस्वी संवतको नयाँ वर्ष आजदेखि सुरु",
+      "options": [
+        "Setopati",
+        "Himal Press",
+        "Ratopati",
+        "Nepal Samaya"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615530/the-new-year-of-the-christian-era-begins-today",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-438a20fc6a45191f81",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आजका लागि विदेशी मुद्राको विनिमयदर, कुन देशको कति ?",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615529/what-is-the-foreign-currency-exchange-rate-for-today-for-which-country",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-438a20fc6a45191f81",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आजका लागि विदेशी मुद्राको विनिमयदर, कुन देशको कति ?",
+      "options": [
+        "Setopati",
+        "Ratopati",
+        "Himalkhabar",
+        "OnlineKhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615529/what-is-the-foreign-currency-exchange-rate-for-today-for-which-country",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-15f3970d0affc6767b",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — अंग्रेजी नयाँ वर्षका दिन विदेशी मुद्राको मूल्य घट्यो कि बढ्यो? हेर्नुस्",
+      "options": [
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://himalpress.com/2027/01/01/did-value-foreign-currencies-decrease-increase-new/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-15f3970d0affc6767b",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — अंग्रेजी नयाँ वर्षका दिन विदेशी मुद्राको मूल्य घट्यो कि बढ्यो? हेर्नुस्",
+      "options": [
+        "OnlineKhabar",
+        "Khabarhub",
+        "Himal Press",
+        "NepalNews"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Himal Press हो।",
+      "source": "https://himalpress.com/2027/01/01/did-value-foreign-currencies-decrease-increase-new/",
+      "news_source": "Himal Press",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-84032418c00c781642",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — मुक्तिनाथको तापक्रम माइनस १२ डिग्री : रमाउँदै दर्शनार्थी",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://khabarhub.com/2027/01/1063861/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-84032418c00c781642",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — मुक्तिनाथको तापक्रम माइनस १२ डिग्री : रमाउँदै दर्शनार्थी",
+      "options": [
+        "Khabarhub",
+        "Nepal Samaya",
+        "गोरखापत्र दैनिक",
+        "Himalkhabar"
+      ],
+      "answer": 0,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2027/01/1063861/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-fdb25484b7439db1eb",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — एक वर्षमा ९२ हजार रूपैयाँ घट्यो सुनको भाउ, चाँदीको ४३ सय!",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१"
+      ],
+      "answer": 3,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.setopati.com/kinmel/jewellery/406109",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-fdb25484b7439db1eb",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — एक वर्षमा ९२ हजार रूपैयाँ घट्यो सुनको भाउ, चाँदीको ४३ सय!",
+      "options": [
+        "OnlineKhabar",
+        "Setopati",
+        "Ratopati",
+        "Himal Press"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Setopati हो।",
+      "source": "https://www.setopati.com/kinmel/jewellery/406109",
+      "news_source": "Setopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-a4f19602e3707cb823",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — कस्तो रहला तपाईँको आजको दिन ? हेर्नुहोस् राशिफल",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.ratopati.com/story/615528/how-was-your-day-today-check-your-horoscope",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-a4f19602e3707cb823",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — कस्तो रहला तपाईँको आजको दिन ? हेर्नुहोस् राशिफल",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "NepalNews",
+        "Khabarhub",
+        "Ratopati"
+      ],
+      "answer": 3,
+      "explanation": "यो समाचारको स्रोत Ratopati हो।",
+      "source": "https://www.ratopati.com/story/615528/how-was-your-day-today-check-your-horoscope",
+      "news_source": "Ratopati",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-61c5e37ae4fc010d54",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — हत्कडीको त्रासमा निजी क्षेत्र : ७ महिनामा ५८ व्यवसायी पक्राउ",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२७-०१-०२"
+      ],
+      "answer": 2,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088545/private-sector-under-threat-of-handcuffs-58-businessmen-arrested-in-7-months",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-61c5e37ae4fc010d54",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — हत्कडीको त्रासमा निजी क्षेत्र : ७ महिनामा ५८ व्यवसायी पक्राउ",
+      "options": [
+        "Setopati",
+        "Khabarhub",
+        "OnlineKhabar",
+        "Nepal Samaya"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत OnlineKhabar हो।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088545/private-sector-under-threat-of-handcuffs-58-businessmen-arrested-in-7-months",
+      "news_source": "OnlineKhabar",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-73fc87559a8bb47fa2",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — सन् २०२७ सुरु : अङ्ग्रेजी नयाँ वर्षको उत्साह के छ ?",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://khabarhub.com/2027/01/1063857/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-73fc87559a8bb47fa2",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — सन् २०२७ सुरु : अङ्ग्रेजी नयाँ वर्षको उत्साह के छ ?",
+      "options": [
+        "Ratopati",
+        "Khabarhub",
+        "Himalkhabar",
+        "OnlineKhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2027/01/1063857/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-fec40057e0f25f3393",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — शुक्रबारका लागि कुन विदेशी मुद्राको विनिमय दर कति ?",
+      "options": [
+        "ई.सं. २०२७-०१-०२",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२७-०१-०१ हो।",
+      "source": "https://khabarhub.com/2027/01/1063855/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-source-fec40057e0f25f3393",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — शुक्रबारका लागि कुन विदेशी मुद्राको विनिमय दर कति ?",
+      "options": [
+        "Himalkhabar",
+        "Nepal Samaya",
+        "Khabarhub",
+        "Setopati"
+      ],
+      "answer": 2,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2027/01/1063855/",
+      "news_source": "Khabarhub",
+      "news_date": "2027-01-01"
+    },
+    {
+      "id": "news-date-45a373a3902c38940f",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — शुक्रबार, सन्तोषी माता र वैभवलक्ष्मीको पूजा",
+      "options": [
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३१ हो।",
+      "source": "https://khabarhub.com/2027/01/1063853/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-31"
+    },
+    {
+      "id": "news-source-45a373a3902c38940f",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — शुक्रबार, सन्तोषी माता र वैभवलक्ष्मीको पूजा",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Khabarhub",
+        "Setopati",
+        "OnlineKhabar"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2027/01/1063853/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-31"
+    },
+    {
+      "id": "news-date-ab6d69774ecbe0806e",
+      "topic": "समाचारको मिति",
+      "level": "समसामयिक",
+      "question": "तलको समाचार कहिले प्रकाशित भएको थियो? — आज २०८३ साल पुस १७ गते शुक्रबारको राशिफल",
+      "options": [
+        "ई.सं. २०२६-१२-३०",
+        "ई.सं. २०२६-१२-३१",
+        "ई.सं. २०२७-०१-०१",
+        "ई.सं. २०२६-१२-२९"
+      ],
+      "answer": 1,
+      "explanation": "RSS मा उपलब्ध प्रकाशन मिति ई.सं. २०२६-१२-३१ हो।",
+      "source": "https://khabarhub.com/2027/01/1063849/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-31"
+    },
+    {
+      "id": "news-source-ab6d69774ecbe0806e",
+      "topic": "समाचार स्रोत",
+      "level": "समसामयिक",
+      "question": "यो समाचार कुन सञ्चारमाध्यममा प्रकाशित भएको हो? — आज २०८३ साल पुस १७ गते शुक्रबारको राशिफल",
+      "options": [
+        "गोरखापत्र दैनिक",
+        "Khabarhub",
+        "Himalkhabar",
+        "Setopati"
+      ],
+      "answer": 1,
+      "explanation": "यो समाचारको स्रोत Khabarhub हो।",
+      "source": "https://khabarhub.com/2027/01/1063849/",
+      "news_source": "Khabarhub",
+      "news_date": "2026-12-31"
+    },
+    {
+      "id": "news-topic-cd00c5d8762b5ad6fb",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शार्क ट्यांकबाट ‘लेकबेसी’ ले पायो डेढ करोड लगानी",
+      "options": [
+        "अर्थतन्त्र तथा बजेट",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2027/01/2088589/lekbase-receives-rs-15-million-investment-from-shark-tank",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-31",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-35f51e7440356a27a8",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ‘हिप्पी स्टे’ ले पायो शार्क ट्यांकबाट २ करोड लगानी",
+      "options": [
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य",
+        "अर्थतन्त्र तथा बजेट"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2088586/hippie-stay-gets-20-million-rupees-investment-from-shark-tank",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-31",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-3e2143bbdeae114fc5",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — एक करोडको बैंक ग्यारेन्टी बुझाएर रिहा भए माधवकुमार नेपाल",
+      "options": [
+        "अर्थतन्त्र तथा बजेट",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2026/12/31/madhav-kumar-nepal-released-after-paying-a-bank-guarantee-of-rs-10-million/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-31",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-0c825da63fbf446437",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सरकारको प्रतिबद्धताअनुसार द्रुतमार्ग निर्माण सम्पन्न गर्छौँ : प्रधानसेनापति",
+      "options": [
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "राजनीति तथा शासन"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/31/we-complete-construction-expressway-per-governments-commitment/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-31",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-d60aaf7076901e11f6",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अमेरिकी नाकाबन्दीले कसरी ध्वस्त भए क्युबाका नमुना विद्यालय ?",
+      "options": [
+        "विज्ञान तथा प्रविधि",
+        "शिक्षा",
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य"
+      ],
+      "answer": 1,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2088007/how-did-the-us-embargo-destroy-cubas-model-schools",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-31",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-0943e7649862f6f353",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ओरालो सेयर बजारलाई बैंकिङले कति थेग्ला ?",
+      "options": [
+        "समाज तथा संस्कृति",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "अर्थतन्त्र तथा बजेट"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.onlinekhabar.com/2026/12/2088441/how-much-will-banking-bear-the-fall-in-the-stock-market",
+      "news_source": "OnlineKhabar",
+      "news_date": "2026-12-31",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-1956ca861f1d53aea1",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पोखरा–बागलुङ सडक मर्मत कार्य तीव्र",
+      "options": [
+        "पूर्वाधार तथा यातायात",
+        "समाज तथा संस्कृति",
+        "शिक्षा",
+        "स्वास्थ्य"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://nepalnews.com/2026/12/31/pokhara-baglung-road-repair-work-in-full-swing/",
+      "news_source": "NepalNews",
+      "news_date": "2026-12-31",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-a1c88baf7c2a01aa81",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — रातोपाटी प्रभाव : पिडारी चोकको रेल्वे समपार मर्मत, सीता चोकको गेट आधिकारिक बनाइँदै",
+      "options": [
+        "पूर्वाधार तथा यातायात",
+        "स्वास्थ्य",
+        "शिक्षा",
+        "समाज तथा संस्कृति"
+      ],
+      "answer": 0,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://www.ratopati.com/story/615515/ratopati-effect-railway-level-crossing-at-pidari-chowk-being-repaired-sita-chowk-gate-being-made-official",
+      "news_source": "Ratopati",
+      "news_date": "2026-12-31",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
+      "id": "news-topic-fefc16ce95707d4678",
+      "topic": "समाचार विषय पहिचान",
+      "level": "समसामयिक",
+      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विद्यालय कर्मचारी, राहत, ईसीडी शिक्षकबारे सरकारले गर्‍यो यस्तो निर्णय",
+      "options": [
+        "समाज तथा संस्कृति",
+        "विज्ञान तथा प्रविधि",
+        "स्वास्थ्य",
+        "शिक्षा"
+      ],
+      "answer": 3,
+      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
+      "source": "https://himalpress.com/2026/12/31/government-such-decision-regarding-school-employees-relief/",
+      "news_source": "Himal Press",
+      "news_date": "2026-12-31",
+      "question_basis": "headline_keyword_classification"
+    },
+    {
       "id": "news-topic-48822fee65430d3eb3",
       "topic": "समाचार विषय पहिचान",
       "level": "समसामयिक",
@@ -114513,60 +117261,6 @@
       "question_basis": "headline_keyword_classification"
     },
     {
-      "id": "news-topic-c3048a9357ab819c8a",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग के आधारमा मागियाे एक करोड धरौटी ?",
-      "options": [
-        "स्वास्थ्य",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615508/on-what-basis-was-a-bail-of-rs-10-million-demanded-from-former-prime-minister-madhav-kumar-nepal",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-0c8c1f8628ac801500",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — भिजिट भिसामा जानेलाई रोक्न विमानस्थलमा प्रहरीको कडाइ",
-      "options": [
-        "समाज तथा संस्कृति",
-        "पूर्वाधार तथा यातायात",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.ratopati.com/story/615507/police-tighten-security-at-airport-to-stop-people-traveling-on-visit-visas",
-      "news_source": "Ratopati",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-a67f9361988b725dc1",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पूर्वप्रधानमन्त्री माधव नेपालसँग एक करोड धरौटी माग",
-      "options": [
-        "समाज तथा संस्कृति",
-        "राजनीति तथा शासन",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/31/former-prime-minister-madhav-nepal-demands-rs-10-million-bail/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-topic-8135bb22d4a3f5d024",
       "topic": "समाचार विषय पहिचान",
       "level": "समसामयिक",
@@ -114581,42 +117275,6 @@
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
       "source": "https://www.onlinekhabar.com/2026/12/2088543/troubled-cooperative-management-committee-chairman-resigns-after-minister-rawal-says-quit",
       "news_source": "OnlineKhabar",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-901a438e0733e04afe",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — सरकारको नौ महिनाको काम सन्तोषजनक छैन: विश्वप्रकाश शर्मा",
-      "options": [
-        "स्वास्थ्य",
-        "शिक्षा",
-        "राजनीति तथा शासन",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 2,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/31/governments-nine-month-work-is-not-satisfactory-bishwa-prakash-sharma/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-164c8e6ae77cb91c2d",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — आजका समाचार : विपद् पूर्वतयारी र पुनःस्थापनाको योजना सार्वजनिक, पार्टी एकताका लागि प्रयासरत शशांक, भिजिट भिसामा थप कडाइ र कश्मीरमा भीषण हिमपहिरो",
-      "options": [
-        "स्वास्थ्य",
-        "वातावरण तथा विपद्",
-        "समाज तथा संस्कृति",
-        "शिक्षा"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2026/31/1063841/",
-      "news_source": "Khabarhub",
       "news_date": "2026-12-31",
       "question_basis": "headline_keyword_classification"
     },
@@ -114657,42 +117315,6 @@
       "question_basis": "headline_keyword_classification"
     },
     {
-      "id": "news-topic-01aad042b790a94157",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विधेयक छलफलमा समय नदिएको भन्दै कानुन मन्त्री सोविता गौतमप्रति सांसदहरूको गुनासो",
-      "options": [
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "राजनीति तथा शासन"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.setopati.com/politics/406111",
-      "news_source": "Setopati",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-1d389dd2267d0c483a",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — पर्यटन प्रवर्द्धनका लागि बोर्डको ‘फोर-सी’ रणनीति, २०२६ मा उच्च पर्यटक",
-      "options": [
-        "विज्ञान तथा प्रविधि",
-        "स्वास्थ्य",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://nepalnews.com/2026/12/31/boards-four-c-strategy-for-tourism-promotion-high-tourist-arrivals-in-2026/",
-      "news_source": "NepalNews",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-topic-d3d6da5160aa4487ed",
       "topic": "समाचार विषय पहिचान",
       "level": "समसामयिक",
@@ -114707,24 +117329,6 @@
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
       "source": "https://www.onlinekhabar.com/2026/12/2088492/honda-elevate-launched-in-nepali-market-with-cutting-edge-technology-and-safety",
       "news_source": "OnlineKhabar",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-dffdac453f454a5c6f",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — कश्मीरमा भीषण हिमपहिरो, २८ जनाको मृत्यु, ६० जना बेपत्ता",
-      "options": [
-        "शिक्षा",
-        "वातावरण तथा विपद्",
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2026/31/1063836/",
-      "news_source": "Khabarhub",
       "news_date": "2026-12-31",
       "question_basis": "headline_keyword_classification"
     },
@@ -114747,78 +117351,6 @@
       "question_basis": "headline_keyword_classification"
     },
     {
-      "id": "news-topic-e10880a0edf184f9e3",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — इरानी राष्ट्रपतिको अडान- पूर्णस्तरको आर्थिक युद्ध चल्दा पनि झुक्दैनौं",
-      "options": [
-        "स्वास्थ्य",
-        "अर्थतन्त्र तथा बजेट",
-        "शिक्षा",
-        "समाज तथा संस्कृति"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2088471/iranian-presidents-stance-we-will-not-bow-down-even-in-the-face-of-a-full-scale-economic-war",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-04e9344955bf98c2eb",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — ओलम्पिक २०२८ : पुरुष क्रिकेटमा पाँच टोली छनोट, छैटौं टोली छनोटबाट छानिने",
-      "options": [
-        "खेलकुद",
-        "समाज तथा संस्कृति",
-        "शिक्षा",
-        "स्वास्थ्य"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://www.onlinekhabar.com/2026/12/2088448/olympics-2028-five-teams-selected-in-mens-cricket-sixth-team-to-be-selected-through-qualifiers",
-      "news_source": "OnlineKhabar",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-082f9a267aaafca742",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — अर्थ समाचार : भारतबाट विद्युत् आयातको बाटो खुल्यो, एनआईसी एशियाको आईटच इन्टरनेट बैंकिङ सेवा बन्द, मेची भन्सारबाट ३६ अर्बको आयात र १७ अंकले घट्यो नेप्से",
-      "options": [
-        "शिक्षा",
-        "अर्थतन्त्र तथा बजेट",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य"
-      ],
-      "answer": 1,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2026/31/1063779/",
-      "news_source": "Khabarhub",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-4a7e9ca07153505a9b",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — शिक्षा नियमावलीको एघारौँ संशोधन राजपत्रमा प्रकाशित",
-      "options": [
-        "स्वास्थ्य",
-        "समाज तथा संस्कृति",
-        "विज्ञान तथा प्रविधि",
-        "शिक्षा"
-      ],
-      "answer": 3,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2026/31/1063828/",
-      "news_source": "Khabarhub",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
       "id": "news-topic-988c6158a4818be37b",
       "topic": "समाचार विषय पहिचान",
       "level": "समसामयिक",
@@ -114833,24 +117365,6 @@
       "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
       "source": "https://himalpress.com/2026/12/31/government-only-given-birth-fetus-despair-9/",
       "news_source": "Himal Press",
-      "news_date": "2026-12-31",
-      "question_basis": "headline_keyword_classification"
-    },
-    {
-      "id": "news-topic-d3a64822e34c29a9b0",
-      "topic": "समाचार विषय पहिचान",
-      "level": "समसामयिक",
-      "question": "समाचारको शीर्षकका आधारमा यसको मुख्य विषय कुन हो? — विपद्सम्बन्धी संसदीय समितिलाई निष्पक्ष प्रतिवेदन तयार गर्न सभामुखको सुझाव",
-      "options": [
-        "वातावरण तथा विपद्",
-        "समाज तथा संस्कृति",
-        "स्वास्थ्य",
-        "शिक्षा"
-      ],
-      "answer": 0,
-      "explanation": "शीर्षकमा स्पष्ट देखिएको विषयगत संकेतका आधारमा वर्गीकरण गरिएको हो। सन्दर्भ पुष्टि गर्न मूल समाचार पढ्नुहोस्।",
-      "source": "https://khabarhub.com/2026/31/1063826/",
-      "news_source": "Khabarhub",
       "news_date": "2026-12-31",
       "question_basis": "headline_keyword_classification"
     },
